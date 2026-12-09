@@ -1,4 +1,4 @@
-import { CallConnection, VideoFrameHealth, HEARTBEAT_INTERVAL_MS } from '../lib/call-connection';
+import { CallConnection, HEARTBEAT_INTERVAL_MS } from '../lib/call-connection';
 import { LocalCameraPreview } from "./LocalCameraPreview";
 import { CallFarewell, FAREWELL_INSTRUCTION } from "../lib/call-farewell";
 import "../call.css";
@@ -18,7 +18,7 @@ import { MIN_CALL_SECONDS, microphoneErrorKey, remainingCallSeconds } from '../l
 import { CallCaptionTracker, type CallCaptions } from '../lib/call-captions';
 import { SpeechActivity, type CallRingback } from '../lib/call-audio';
 import { RequestError } from '../lib/api-client';
-import type { IAgoraRTCClient, IMicrophoneAudioTrack, IRemoteVideoTrack } from 'agora-rtc-sdk-ng';
+import type { IAgoraRTCClient, IMicrophoneAudioTrack } from 'agora-rtc-sdk-ng';
 export type CallOutcome = { seconds: number; confirmed: boolean; connected: boolean; reason: 'ended' | 'limit' | 'failed' };
 export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback, participants }: {
   mode?: 'voice' | 'video';
@@ -63,8 +63,8 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
     let pulse: ReturnType<typeof setInterval> | undefined, timer: ReturnType<typeof setInterval> | undefined;
     let audioMeter: ReturnType<typeof setInterval> | undefined;
     let videoWait: ReturnType<typeof setTimeout> | undefined;
-    let videoTrack: IRemoteVideoTrack | undefined;
-    let decodedVideo = false;
+    let closeAvatar: (() => Promise<void>) | undefined;
+    let renderedAvatar = false;
     let removeAutoplayListener: (() => void) | undefined;
     let connectedAt = 0, deadline = 0;
     let connection: CallConnection | undefined;
@@ -72,7 +72,6 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
     let heartbeat: (() => Promise<void>) | undefined;
     let removeRtmListener: (() => void) | undefined;
     let wasRecovering = false;
-    const frames = new VideoFrameHealth();
     const problem = (source: string) => {
       if (disposed || finished) return;
       connection?.problem(source, Date.now());
@@ -96,13 +95,6 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
       }
       wasRecovering = recovering;
       setReconnecting(connection?.visible(Date.now()) ?? false);
-      if (videoTrack && decodedVideo) {
-        const stats = videoTrack.getStats();
-        const state = frames.sample(stats.renderFrameRate ?? stats.decodeFrameRate, Date.now(), document.hidden);
-        if (state === 'missing') {
-          setVideoReady(false); setVideoMissing(true);
-        } else if (state === 'live') { setVideoReady(true); setVideoMissing(false); }
-      }
       const problem = watchdog.check(Date.now());
       setReplyDelayed(problem === 'slow_reply');
       if (problem && problem !== 'slow_reply') {
@@ -114,14 +106,15 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
       if (stopPromise) return stopPromise;
       finished = true;
       clearTimeout(startup); clearInterval(healthCheck); clearInterval(pulse); clearInterval(timer); clearInterval(audioMeter);
-      clearTimeout(videoWait); videoTrack?.stop();
+      clearTimeout(videoWait);
       ringback?.stop(); removeAutoplayListener?.(); removeRtmListener?.();
       try { mic?.stop(); mic?.close(); } catch {}
       try { ai?.unsubscribe(); ai?.destroy(); } catch {}
       client?.removeAllListeners();
       if (!disposed) { setConnected(false); setVideoReady(false); setPhase('silent'); setAudible(false); setReconnecting(false); setReplyDelayed(false); }
       // Stop billing independently of RTC/RTM logout, which can stall offline.
-      void Promise.allSettled([client?.leave(), rtm?.logout()]);
+      const leaving = closeAvatar ? closeAvatar().finally(() => client?.leave()) : client?.leave();
+      void Promise.allSettled([leaving, rtm?.logout()]);
       const estimated = live ? Math.min(session?.maxSeconds ?? 0, Math.ceil((Date.now() - connectedAt) / 1000)) : 0;
       stopPromise = (async () => {
         let result: CallOutcome = { seconds: estimated, confirmed: !session, connected: live, reason: failed ? 'failed' : 'ended' };
@@ -171,6 +164,8 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
         }
         if (availability.seconds < MIN_CALL_SECONDS) throw new RequestError('errors.youNeedMoreCallMinutes', t('errors.youNeedMoreCallMinutes'), 402);
         if (availability.active) throw new RequestError('errors.aCallIsAlreadyOpenEndIt', t('errors.aCallIsAlreadyOpenEndIt'), 409);
+        const avatar = mode === 'video' ? availability.santaVideo?.spatius : undefined;
+        if (mode === 'video' && !avatar) throw new RequestError('errors.videoUnavailable', t('errors.videoUnavailable'), 503);
         setStatus(t('voice.preparingMicrophone'));
         const [{ default: AgoraRTC }, { default: AgoraRTM }, kit] = await loadVoiceSDK();
         if (disposed || finished) return;
@@ -193,6 +188,16 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
         mic.on('track-ended', () => fail(t('voice.microphoneDisconnected')));
         if (disposed || finished) { mic.close(); return; }
         setStatus(t('voice.openingALineToTheNorthPole'));
+        const prepareAvatar = async (config: NonNullable<CallSession['spatius']>) => {
+          try {
+            const { prepareSpatius } = await import('../lib/spatius-video');
+            return await prepareSpatius(config);
+          } catch {
+            throw new RequestError('errors.videoUnavailable', t('errors.videoUnavailable'), 503);
+          }
+        };
+        const prepared = avatar ? await prepareAvatar(avatar) : undefined;
+        if (disposed || finished) return;
         session = await request<CallSession>('/call/start', { character, mode, children: participants, language: prefs.language });
         if (disposed || finished) { await request('/call/stop', { id: session.id }); mic.close(); return; }
         const s = session;
@@ -227,34 +232,35 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
           setVideoReady(false); setVideoMissing(true);
         };
         setRemaining(s.maxSeconds);
-        client = AgoraRTC.createClient({ mode: 'rtc', codec: 'vp8' });
+        client = AgoraRTC.createClient({ mode: 'rtc', codec: s.spatius ? 'h264' : 'vp8' });
         const rtc = client;
+        if (s.mode === 'video') {
+          if (!s.spatius || !videoSurface.current) throw new RequestError('errors.videoUnavailable', t('errors.videoUnavailable'), 503);
+          const attach = prepared && avatar?.appId === s.spatius.appId && avatar.avatarId === s.spatius.avatarId
+            ? prepared : await prepareAvatar(s.spatius);
+          if (disposed || finished) return;
+          const close = await attach(rtc, videoSurface.current, () => {
+            if (disposed || finished) return;
+            renderedAvatar = true;
+            clearTimeout(videoWait);
+            setVideoReady(true); setVideoMissing(false);
+          }).catch(() => { throw new RequestError('errors.videoUnavailable', t('errors.videoUnavailable'), 503); });
+          if (disposed || finished) { await close(); return; }
+          closeAvatar = close;
+        }
         controls.current.playAudio = () => {
           watchdog.playbackResumed(Date.now());
           audioBlockedRef.current = false; setAudioBlocked(false); toast.dismiss('call-audio');
           try {
             AgoraRTC.resumeAudioContext();
             rtc.remoteUsers.filter(user => String(user.uid) === mediaUid).forEach(user => user.audioTrack?.play());
-            if (videoTrack && videoSurface.current) videoTrack.play(videoSurface.current, { fit: 'cover' });
           } catch { blocked(); }
         };
         rtc.on('user-published', async (user, type) => {
-          if (String(user.uid) !== mediaUid || disposed || finished || (type !== 'audio' && type !== 'video')) return;
+          if (String(user.uid) !== mediaUid || disposed || finished || type !== 'audio') return;
           try {
-            await rtc.subscribe(user, type);
+            await rtc.subscribe(user, 'audio');
             if (disposed || finished) return;
-            if (type === 'video') {
-              if (s.mode !== 'video' || !user.videoTrack || !videoSurface.current) return;
-              videoTrack?.stop(); videoTrack = user.videoTrack;
-              const playingTrack = videoTrack;
-              videoTrack.on('first-frame-decoded', () => {
-                if (disposed || finished || videoTrack !== playingTrack) return;
-                clearTimeout(videoWait); setVideoReady(true); setVideoMissing(false);
-                decodedVideo = true;
-              });
-              videoTrack.play(videoSurface.current, { fit: 'cover' });
-              return;
-            }
             connection?.restored('audio'); connection?.restored('peer');
             // A published track can still be silent while the greeting is generated.
             try { user.audioTrack?.play(); } catch { blocked(); }
@@ -276,16 +282,15 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
             }, 80);
             if (!live) {
               live = true; connectedAt = Date.now(); syncRemaining(s.maxSeconds);
-              if (s.mode === 'video' && !decodedVideo) videoWait = setTimeout(missingVideo, 15000);
+              if (s.mode === 'video' && !renderedAvatar) videoWait = setTimeout(missingVideo, 15000);
               watchdog.connected(Date.now());
               clearTimeout(startup); setConnected(true); setStatus(t('voice.connectedToTheNorthPole'));
               void heartbeat?.();
             }
-          } catch { if (type === 'video') missingVideo(); else fail(t('voice.audioCouldNotStartPleaseEndThe')); }
+          } catch { fail(t('voice.audioCouldNotStartPleaseEndThe')); }
         });
         rtc.on('user-unpublished', (user, type) => {
           if (disposed || finished || String(user.uid) !== mediaUid) return;
-          if (type === 'video') { videoTrack?.stop(); videoTrack = undefined; missingVideo(); }
           if (type === 'audio') { clearInterval(audioMeter); setAudible(false); problem('audio'); }
         });
         rtc.on('connection-state-change', current => {
@@ -400,7 +405,7 @@ export function VoiceCall({ character, mode = 'voice', onEnd, onRetry, ringback,
     finally { setMicBusy(false); }
   }
   const liveStatus = audioBlocked ? t('voice.audioBlocked') : audible ? t('voice.speaking', { name: c.short }) : phase === 'thinking' ? t('voice.thinking', { name: c.short }) : muted ? t('voice.yourMicrophoneIsMuted') : t('voice.listening', { name: c.short });
-  return <div className="voice-call phone-call" data-video={mode === 'video'} data-framing="portrait" data-live={videoReady} data-problem={!!error}>
+  return <div className="voice-call phone-call" data-video={mode === 'video'} data-framing={mode === 'video' ? 'scene' : 'portrait'} data-live={videoReady} data-problem={!!error}>
     <header className="phone-identity">
       <h3>{c.short}</h3>
     </header>

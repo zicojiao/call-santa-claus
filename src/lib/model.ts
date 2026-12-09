@@ -49,7 +49,7 @@ export type Receipt = {
   seconds: number;
 };
 export type Account = {
-  santaVideo?: { maxSeconds: number };
+  santaVideo?: { maxSeconds: number; spatius: NonNullable<CallSession["spatius"]> };
   callLimit?: import("./call-quota").CallLimit;
   seconds: number;
   history: Receipt[];
@@ -58,6 +58,7 @@ export type Account = {
 };
 export type CallSession = {
   mode?: "voice" | "video";
+  spatius?: { appId: string; avatarId: string };
   mediaUid?: string;
   id: string;
   appId: string;

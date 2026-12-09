@@ -4,15 +4,15 @@
 
 [![Agora Conversational AI](https://img.shields.io/badge/Agora-Conversational%20AI-00B4E5)](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 
-I made a website where you can call Santa. The calls use Agora Conversational AI. If you want to add video, you can connect Heygen's LiveAvatar.
+I made a website where you can call Santa. It uses Agora Conversational AI for real-time calls and Spatius for the video avatar.
 
 [Try the app](https://callsantaclaus.app) · [Explore Agora Recipes](https://recipes.agora.io/recipes/call-santa-claus?utm_source=santa-readme) · [Call lifecycle guide](docs/ai/RECIPE.md)
 
 <table>
   <thead>
     <tr>
-      <th width="50%">Video call</th>
-      <th width="50%">Voice call</th>
+      <th width="50%">Hosted site · Video call</th>
+      <th width="50%">Open-source example · Voice call</th>
     </tr>
   </thead>
   <tbody>
@@ -29,6 +29,8 @@ I made a website where you can call Santa. The calls use Agora Conversational AI
 2. Create an [ElevenLabs API key](https://elevenlabs.io/app/developers/api-keys) with text-to-speech access and copy the ID of a voice your account can use from the [voice library](https://elevenlabs.io/app/voice-library). Start with Santa's voice. Each additional character needs its own voice setting.
 
 ## 2. Run a voice call locally
+
+Use Node.js 22.12 or later in the Node.js 22 series and npm.
 
 ```sh
 git clone https://github.com/zicojiao/call-santa-claus.git
@@ -60,27 +62,28 @@ If you hear silence after connecting, check the Agora project's managed model ac
 
 ## 3. Add Santa video
 
-After voice works, create a [LiveAvatar](https://app.liveavatar.com/) API key and make sure your account has credits. Copy the ID of a real-time avatar your account can use. Keep the ElevenLabs key and Santa voice ID in `.dev.vars`, add these settings, and restart the dev server.
+After voice works, open [Spatius Studio](https://app.spatius.ai/). Use a project and avatar that you can run with Agora Conversational AI in the US region. Copy the project App ID, Avatar ID and API Key into `.dev.vars`, keep your ElevenLabs settings, then restart the dev server.
 
 ```dotenv
-LIVEAVATAR_API_KEY="your-liveavatar-api-key"
-SANTA_AVATAR_ID="your-liveavatar-id"
+SPATIUS_APP_ID="your-spatius-app-id"
+SPATIUS_AVATAR_ID="your-spatius-avatar-id"
+SPATIUS_API_KEY="your-spatius-api-key"
 SANTA_VIDEO_ENABLED="true"
 ```
 
-Choose **Video** in Santa's call setup and click **Start video call**. Check that the avatar moves and you can hear Santa. Video mode uses 24 kHz speech from ElevenLabs to drive the LiveAvatar character. [Agora LiveAvatar integration (Platform Preview)](https://docs.agora.io/en/ai/platform/models/avatar/heygen?utm_source=santa-readme)
+Choose **Video** in Santa's call setup and click **Start video call**. Check that the avatar moves and you hear Santa. Agora sends 24 kHz ElevenLabs speech and Spatius avatar data into the RTC channel, and AvatarKit renders the character in the browser. The screenshot shows the hosted site. Your instance renders the avatar configured in `SPATIUS_AVATAR_ID`. [Spatius integration guide](https://docs.spatius.ai/agora-convoai/client)
 
 ## Where to change things
 
 - [Agent setup](src/server/agora.ts) wires speech recognition, the language model and voice synthesis together. Change Santa's role in [character-conversation.ts](src/server/character-conversation.ts) or set `SANTA_SYSTEM_PROMPT` and `SANTA_GREETING` on the server.
 - [VoiceCall.tsx](src/components/VoiceCall.tsx) handles microphone capture, Agora media playback and transcripts. Transcripts help track conversation turns. The call screen has no subtitles. The optional camera preview in video calls stays on the device.
-- [family.ts](src/server/family.ts) uses a Cloudflare Durable Object to track time and end sessions on hang-up or heartbeat expiry. [avatar.ts](src/server/avatar.ts) adds the separate video media stream.
+- [family.ts](src/server/family.ts) uses a Cloudflare Durable Object to track time and end sessions on hang-up or heartbeat expiry. [avatar.ts](src/server/avatar.ts) configures the separate Spatius publisher. [spatius-video.ts](src/lib/spatius-video.ts) attaches AvatarKit to the browser’s Agora client.
 
 For your own deployment, set your origin in [site.json](src/lib/site.json), configure your Cloudflare account and Worker in [wrangler.jsonc](wrangler.jsonc), and use Wrangler secrets for server credentials. See the [configuration guide](docs/configuration.md) for environment variables and migration details.
 
 ## Related links
 
-[Agora Website](https://www.agora.io/) · [LiveAvatar](https://www.liveavatar.com/) · [LINUX DO Community](https://linux.do/)
+[Agora Website](https://www.agora.io/) · [Spatius](https://www.spatius.ai/) · [LINUX DO Community](https://linux.do/)
 
 ## License
 

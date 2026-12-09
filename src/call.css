@@ -158,6 +158,7 @@ dialog.call-dialog.phone-dialog::before { display: none; }
 @media (prefers-reduced-motion: reduce) { .call-mode-option .call-mode-surface { transition: none; } }
 .santa-video { position: absolute; inset: 0; opacity: 0; overflow: hidden; border-radius: inherit; background: #0a1c19; }
 [data-video-ready=true] .santa-video { opacity: 1; }
+.spatius-avatar { width: 100%; height: 100%; }
 /* Video is the entire call surface; controls stay readable above the live scene. */
 dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(940px, calc(100% - 40px)); max-width: min(940px, calc(100% - 40px)); background: #101917; border-color: #ffffff22; }
 .call-dialog.phone-dialog:has(.phone-call[data-video=true]) .modal-inner { padding: 0; border-top: 0; }

@@ -1,5 +1,4 @@
 import policy from "../lib/demo-policy.json";
-import { liveAvatarReadiness } from "./avatar-readiness";
 import { BROWSER_DAILY_CALLS, NETWORK_DAILY_CALLS, dailyQuota, callLimit, reserveCall, finishReservation, type DailyQuota } from "../lib/call-quota";
 import { MIN_CALL_SECONDS } from "../lib/call-runtime";
 import { callSchema } from "../lib/schema";
@@ -12,7 +11,7 @@ import {
   type CallSession,
 } from "../lib/model";
 import { startAgent, stopAgent, type Secrets } from "./agora";
-import { santaVideoAvailable, VIDEO_MAX_SECONDS } from "./avatar";
+import { spatiusSanta, VIDEO_MAX_SECONDS } from "./avatar";
 import { SerialQueue } from "./serial-queue";
 type Active = {
   session: CallSession;
@@ -107,12 +106,13 @@ export class Family extends DurableObject<Secrets> {
       try {
         if (path === "/account") {
           const quota = dailyQuota(await this.ctx.storage.get<DailyQuota>("callQuota"));
+          const spatius = spatiusSanta(this.env);
           return Response.json({
             seconds: s.seconds,
             history: s.history,
             active: !!s.active,
             paymentAvailable: false,
-            santaVideo: santaVideoAvailable(this.env) ? { maxSeconds: VIDEO_MAX_SECONDS } : undefined,
+            santaVideo: spatius ? { maxSeconds: VIDEO_MAX_SECONDS, spatius } : undefined,
             callLimit: callLimit(quota, BROWSER_DAILY_CALLS, "browser"),
           });
         }
@@ -156,12 +156,8 @@ export class Family extends DurableObject<Secrets> {
               characters.find((c) => c.id === input.character)!.limit,
               input.mode === "video" ? VIDEO_MAX_SECONDS : Infinity,
             );
-          if (input.mode === "video" && (input.character !== "santa" || !santaVideoAvailable(this.env))) {
+          if (input.mode === "video" && (input.character !== "santa" || !spatiusSanta(this.env))) {
             return Response.json({ errorKey: "errors.videoUnavailable" }, { status: 503 });
-          }
-          if (input.mode === "video") {
-            const readiness = await liveAvatarReadiness(this.env.LIVEAVATAR_API_KEY!);
-            if (readiness !== 'ready') return Response.json({ errorKey: readiness === 'credits' ? 'errors.videoCapacityUnavailable' : 'errors.videoUnavailable' }, { status: 503 });
           }
           const quota = dailyQuota(await this.ctx.storage.get<DailyQuota>("callQuota"));
           const attemptId = crypto.randomUUID();
@@ -250,7 +246,7 @@ export class Family extends DurableObject<Secrets> {
           name: e instanceof Error ? e.name : "Unknown",
           status: typeof upstream.statusCode === "number" ? upstream.statusCode : undefined,
           // Fixed categories only; never log credentials, prompts, transcripts or raw errors.
-          categories: ["timeout", "timed out", "dns", "fetch", "network", "token", "certificate", "auth", "avatar", "liveavatar", "credit", "concurr", "rate", "quota", "tts", "websocket", "invalid", "not supported", "expired", "abort"].filter(word => description.includes(word)),
+          categories: ["timeout", "timed out", "dns", "fetch", "network", "token", "certificate", "auth", "avatar", "spatius", "credit", "concurr", "rate", "quota", "tts", "websocket", "invalid", "not supported", "expired", "abort"].filter(word => description.includes(word)),
         });
         return Response.json(
           {

@@ -12,7 +12,7 @@ import { modelChoice, agentSettings, type AgentSettings } from "./agent-settings
 import type { ConversationSettings } from "./character-conversation";
 import { characterConversation } from "./character-conversation";
 import { characterTts, elevenLabsTts, type TtsSecrets } from "./tts";
-import { AGENT_UID, AVATAR_UID, callerUid, santaAvatar, type AvatarSecrets } from "./avatar";
+import { AGENT_UID, AVATAR_UID, callerUid, santaAvatar, spatiusSanta, type AvatarSecrets } from "./avatar";
 export interface Secrets extends TtsSecrets, ConversationSettings, AgentSettings, Omit<AvatarSecrets, "TTS_PROVIDER"> {
   AGORA_APP_ID: string;
   AGORA_APP_CERTIFICATE: string;
@@ -67,6 +67,7 @@ export async function startAgent(
         params: settings.llmParams,
       }),
     );
+  const spatius = input.mode === "video" ? spatiusSanta(env) : undefined;
   const configured = input.mode === "video"
     ? agent.withTts(elevenLabsTts(env, input.character)).withAvatar(santaAvatar(env))
     : agent.withTts(characterTts(env, input.character));
@@ -100,6 +101,7 @@ export async function startAgent(
       character: input.character,
       mode: input.mode ?? "voice",
       mediaUid: input.mode === "video" ? AVATAR_UID : AGENT_UID,
+      ...(spatius ? { spatius } : {}),
     };
   } catch (e) {
     await agora(env)

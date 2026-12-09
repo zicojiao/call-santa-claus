@@ -1,12 +1,12 @@
-# 用 Agora Conversational AI 和 LiveAvatar 实现 Santa 视频通话
+# 用 Agora Conversational AI 和 Spatius 实现 Santa 视频通话
 
 [English](RECIPE.md) · **简体中文**
 
 圣诞节快到了，为自己的孩子做一个能和圣诞老人通话的小应用，让他们说出圣诞愿望，听到 Santa 的回应。
 
-本教程使用 **Agora Conversational AI** 实现实时对话，再通过 **LiveAvatar** 让 Santa 出现在屏幕上。我们沿着实际代码，从创建 Agent 讲到媒体播放与会话安全结束。
+本教程使用 **Agora Conversational AI** 实现实时对话，再通过 **Spatius** 让 Santa 出现在屏幕上。我们沿着实际代码，从创建 Agent 讲到媒体播放与会话安全结束。
 
-[体验 Call Santa Claus](https://callsantaclaus.app/) · [获取源码](https://github.com/zicojiao/call-santa-claus) · [账号配置与安装](https://github.com/zicojiao/call-santa-claus/blob/main/README.zh-CN.md#1-需要注册和配置哪些账号)
+[体验 Call Santa Claus](https://callsantaclaus.app/) · [获取源码](https://github.com/zicojiao/call-santa-claus) · [账号配置与安装](https://github.com/zicojiao/call-santa-claus/blob/main/README.zh-CN.md#1-配置账号)
 
 <p align="center"><img src="https://raw.githubusercontent.com/zicojiao/call-santa-claus/main/docs/images/call-santa-claus.webp" alt="手机上的 Santa 视频通话，包含静音与挂断按钮" width="300" /></p>
 
@@ -14,7 +14,7 @@
 
 用户可以告诉 Santa 圣诞愿望、听到简短回复、打断他说话并告别。视频是在同一段对话上增加会动的 Santa，不是再启动一套独立对话。本机摄像头小窗可选，且不发布到频道。
 
-请先配置好仓库再跟随本文：需要可用 Conversational AI 的 Agora 项目；当前音色配置还需要 ElevenLabs key；视频另外需要 LiveAvatar key、可访问的实时数字人和额度。[README](https://github.com/zicojiao/call-santa-claus/blob/main/README.zh-CN.md#1-需要注册和配置哪些账号)负责账号与安装命令，本文重点解释实现。代码片段对应仓库锁定的 `agora-agents` 2.9.0 API。
+请先配置好仓库再跟随本文：需要可用 Conversational AI 的 Agora 项目；当前音色配置还需要 ElevenLabs key；视频另外需要 Spatius 的 App ID、Avatar ID 和 API Key。[README](https://github.com/zicojiao/call-santa-claus/blob/main/README.zh-CN.md#1-配置账号)负责账号与安装命令，本文重点解释实现。代码片段对应仓库锁定的 `agora-agents` 2.9.0 API。
 
 **验证点：**先用自己的凭证跑通本地语音。页面出现、API 返回成功、真正听到回复、视频首帧解码，是四个不同结果。
 
@@ -25,7 +25,7 @@ sequenceDiagram
   participant B as Browser
   participant W as Worker / Family
   participant A as Agora Conversational AI
-  participant V as LiveAvatar
+  participant V as Spatius
   B->>W: Start call
   W->>W: Validate input and reserve quota
   W->>A: Create agent session
@@ -34,7 +34,8 @@ sequenceDiagram
   A-->>B: Voice reply over Agora RTC
   opt Video mode
     A->>V: Synthesized speech
-    V-->>B: Avatar audio/video over Agora RTC
+    V-->>B: Speech and avatar motion over Agora RTC
+    B->>B: Render avatar locally with AvatarKit
   end
   B->>W: Heartbeat / hangup
   W->>A: Stop agent and settle minutes
@@ -113,25 +114,26 @@ const agent = new Agent({
 [avatar.ts](https://github.com/zicojiao/call-santa-claus/blob/main/src/server/avatar.ts) 检查配置后返回以下适配器：
 
 ```ts
-return new LiveAvatarAvatar({
-    apiKey: env.LIVEAVATAR_API_KEY!, avatarId: env.SANTA_AVATAR_ID!,
-    agoraUid: AVATAR_UID, quality: "high", activityIdleTimeout: VIDEO_MAX_SECONDS,
-    // The SDK mints the avatar's separate RTC token using the server certificate.
-  });
+return new SpatiusAvatar({
+  spatiusApiKey: env.SPATIUS_API_KEY!.trim(),
+  spatiusAppId: spatius.appId,
+  spatiusAvatarId: spatius.avatarId,
+  agoraUid: AVATAR_UID,
+  region: "us-west",
+  sampleRate: 24000,
+});
 ```
 
 Agent 控制 UID 为 `123456`，数字人媒体 UID 为 `123457`。服务端把选定的 `mediaUid` 返回浏览器。[VoiceCall.tsx](https://github.com/zicojiao/call-santa-claus/blob/main/src/components/VoiceCall.tsx) 中订阅前的检查为：
 
 ```ts
-if (String(user.uid) !== mediaUid || disposed || finished || (type !== 'audio' && type !== 'video')) return;
-await rtc.subscribe(user, type);
+if (String(user.uid) !== mediaUid || disposed || finished || type !== 'audio') return;
+await rtc.subscribe(user, 'audio');
 ```
 
-视频模式订阅数字人的音频和视频，Agent 消息仍使用控制身份。两个发布者的音频都订阅，可能出现双重播音。所配置的 TTS 输出为24kHz，SDK 使用服务端证书生成数字人的独立 Agora token。
+视频模式在加入频道前，将 [AvatarKit](../../src/lib/spatius-video.ts) 绑定到使用 H.264 的 Agora 客户端。AvatarKit 读取动作数据，在浏览器里渲染数字人。应用播放数字人 UID 的音频，并用 Agent UID 处理对话转录。等待头像在 AvatarKit 回报首帧后切换。本机摄像头预览使用独立的媒体流，仅在设备上显示。
 
-界面保留等待画像，直到收到 `first-frame-decoded`；轨道公告不代表视频已经显示。[LocalCamera](https://github.com/zicojiao/call-santa-claus/blob/main/src/lib/local-camera.ts)独立管理可选本机 `MediaStream`，不发布流；如果用户已关闭界面，随后才返回的摄像头权限结果也会被停止。
-
-**验证点：**确认口型在动且只有一路声音；在摄像头权限提示仍打开时结束通话，之后允许权限也不能留下正在运行的摄像头。供应商余额检查只是就绪线索，不会预留容量。
+**验证点：**确认口型在动且只有一路声音；在摄像头权限提示仍打开时结束通话，之后允许权限也不能留下正在运行的摄像头。可在 Spatius Studio 查看可用额度。
 
 ## 7. 浏览器消失后也要结束通话
 
@@ -180,8 +182,8 @@ stateDiagram-v2
 | 挂断／离开标签页 | 麦克风、本机摄像头与服务端会话得到清理。 |
 | 配额／供应商容量用尽 | 显示有意义的失败状态，不声称连接成功。 |
 
-自动测试覆盖状态辅助函数、数字人配置序列化等有限行为，不能证明表中的真实媒体体验。按 [README 本地运行与部署步骤](https://github.com/zicojiao/call-santa-claus/blob/main/README.zh-CN.md#2-先在本地跑通语音)操作，记录自己账号、设备上真正测过的场景。本教程不宣称实测延迟、保证口型同步或真机覆盖范围。
+自动测试覆盖状态辅助函数、数字人配置序列化等有限行为，不能证明表中的真实媒体体验。按 [README 本地运行与部署步骤](https://github.com/zicojiao/call-santa-claus/blob/main/README.zh-CN.md#2-本地运行)操作，记录自己账号、设备上真正测过的场景。本教程不宣称实测延迟、保证口型同步或真机覆盖范围。
 
 改造新体验时，先修改角色提示词，再选择有权使用的音色和数字人，保留会话归属、媒体分离与清理边界。[获取完整源码](https://github.com/zicojiao/call-santa-claus)，为朋友或家人搭建自己的角色体验。
 
-参考：[Agora 托管模式](https://docs.agora.io/en/ai/build/managed-mode?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=recipe_guide) · [LiveAvatar 接入](https://docs.agora.io/en/ai/platform/models/avatar/heygen?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=recipe_guide)。
+参考：[Agora 托管模式](https://docs.agora.io/en/ai/build/managed-mode?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=recipe_guide) · [Spatius 接入](https://docs.spatius.ai/agora-convoai/client)。

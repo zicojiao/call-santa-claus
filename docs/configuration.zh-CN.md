@@ -2,7 +2,7 @@
 
 [English](configuration.md) · **简体中文**
 
-此仓库提供可复用的 Agora Conversational AI／LiveAvatar 接入、界面、会话清理和基本安全边界。默认提示词是最小教学示例，不包含产品生产调优的对话脚本、音色选择或模型参数。
+此仓库提供可复用的 Agora Conversational AI／Spatius 接入、界面、会话清理和基本安全边界。默认提示词是最小教学示例，不包含产品生产调优的对话脚本、音色选择或模型参数。
 
 配置来自未追踪的 `.dev.vars`，部署时使用 Cloudflare secrets；不要把自己的提示词或凭证提交到 Git。只设置代码实际读取的变量。
 
@@ -16,7 +16,7 @@
 | `LLM_MODEL` | 托管 `gpt-4o-mini`、`gpt-4.1-mini`、`gpt-5-nano` 或 `gpt-5-mini`；示例默认 `gpt-4o-mini`，可用性取决于项目。 |
 | `LLM_MAX_TOKENS`, `LLM_TEMPERATURE`, `AGENT_MAX_HISTORY` | 可选生成／历史设置；留空沿用 SDK／服务商默认值，模型支持可能不同。 |
 | `VAD_END_SILENCE_MS`, `VAD_INTERRUPT_MS` | 可选句末静音／打断等待毫秒数，不提供生产调优值。 |
-| `LIVEAVATAR_SANDBOX_AVATAR_ID` | 仅用于显式的 `check-liveavatar.mjs --sandbox` 检查，需自己配置支持 sandbox 的数字人。 |
+| `SANTA_VIDEO_ENABLED`, `SPATIUS_APP_ID`, `SPATIUS_AVATAR_ID`, `SPATIUS_API_KEY` | 设为 `true` 并配置自己的 Spatius 项目与数字人。仅在服务端保存 API Key。 |
 
 示例预算集中在 [demo-policy.json](../src/lib/demo-policy.json)：初始余额、每浏览器／共享网络每日次数、语音／视频时长。它们是可修改的示例策略；配额、鉴权、单活跃通话和清理机制继续生效。修改初始余额后同步检查页面和 FAQ 文案。支付不受支持，也没有预设销售价格。
 

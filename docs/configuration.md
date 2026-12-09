@@ -2,7 +2,7 @@
 
 **English** · [简体中文](configuration.zh-CN.md)
 
-This repository provides reusable Agora Conversational AI / LiveAvatar integration, UI, session cleanup and basic safety boundaries. Default prompts are minimal teaching examples, without production-tuned dialogue scripts, voice selections or model parameters.
+This repository provides reusable Agora Conversational AI / Spatius integration, UI, session cleanup and basic safety boundaries. Default prompts are minimal teaching examples, without production-tuned dialogue scripts, voice selections or model parameters.
 
 Read configuration from untracked `.dev.vars`, and use Cloudflare secrets when deploying. Keep your own prompts and credentials out of Git. Only set variables the code actually reads.
 
@@ -16,7 +16,7 @@ Read configuration from untracked `.dev.vars`, and use Cloudflare secrets when d
 | `LLM_MODEL` | Managed `gpt-4o-mini`, `gpt-4.1-mini`, `gpt-5-nano` or `gpt-5-mini`; sample default `gpt-4o-mini`. Availability depends on your project. |
 | `LLM_MAX_TOKENS`, `LLM_TEMPERATURE`, `AGENT_MAX_HISTORY` | Optional generation/history overrides. Leave blank for SDK/provider defaults; support can vary by model. |
 | `VAD_END_SILENCE_MS`, `VAD_INTERRUPT_MS` | Optional end-of-turn/interruption windows in milliseconds. No production values are bundled. |
-| `LIVEAVATAR_SANDBOX_AVATAR_ID` | Only for the explicit `check-liveavatar.mjs --sandbox` check; choose a provider-supported sandbox avatar. |
+| `SANTA_VIDEO_ENABLED`, `SPATIUS_APP_ID`, `SPATIUS_AVATAR_ID`, `SPATIUS_API_KEY` | Set the flag to `true` and supply your Spatius project and avatar. Keep the API key on the server. |
 
 Example budgets are centralized in [demo-policy.json](../src/lib/demo-policy.json): initial balance, daily browser/network allowances and voice/video duration. These are editable example policies; quota enforcement, authentication, one active session and cleanup remain in place. If changing initial balance, review page and FAQ copy too. Purchases are unsupported and no sale prices are preset.
 

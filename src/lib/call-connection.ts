@@ -17,13 +17,3 @@ export class CallConnection {
       [...this.faults.values()].some(since => now - since >= RECOVERY_WINDOW_MS);
   }
 }
-/** Ignore unavailable statistics; quiet audio is never evidence of a lost connection. */
-export class VideoFrameHealth {
-  private stalledAt: number | null = null;
-  sample(rate: number | undefined, now: number, hidden: boolean): 'live' | 'missing' | null {
-    if (hidden || rate === undefined || !Number.isFinite(rate)) { this.stalledAt = null; return null; }
-    if (rate > 0) { this.stalledAt = null; return 'live'; }
-    this.stalledAt ??= now;
-    return now - this.stalledAt >= 8_000 ? 'missing' : null;
-  }
-}

@@ -1,10 +1,10 @@
-# Build a Santa video call with Agora Conversational AI and LiveAvatar
+# Build a Santa video call with Agora Conversational AI and Spatius
 
 **English** · [简体中文](RECIPE.zh-CN.md)
 
 Christmas is coming. Build a Santa calling app for your own children, so they can share their Christmas wishes and hear Santa reply.
 
-This recipe uses **Agora Conversational AI** for real-time conversation and **LiveAvatar** to bring Santa on screen. Follow the implementation from creating an agent to playing its media and ending the session safely.
+This recipe uses **Agora Conversational AI** for real-time conversation and **Spatius** to bring Santa on screen. Follow the implementation from creating an agent to playing its media and ending the session safely.
 
 [Try Call Santa Claus](https://callsantaclaus.app/) · [Get the source code](https://github.com/zicojiao/call-santa-claus) · [Account setup and installation](https://github.com/zicojiao/call-santa-claus/blob/main/README.md#1-set-up-your-accounts)
 
@@ -14,9 +14,9 @@ This recipe uses **Agora Conversational AI** for real-time conversation and **Li
 
 The caller can tell Santa a Christmas wish, hear a short reply, interrupt, and say goodbye. Video adds a moving Santa, not a second independent conversation. The local camera preview is optional and never published.
 
-Follow this guide after setting up the repository. You need an Agora project with Conversational AI access; the checked-in voice configuration also needs an ElevenLabs key. Video additionally needs a LiveAvatar key, an accessible real-time avatar and credits. The [README](https://github.com/zicojiao/call-santa-claus/blob/main/README.md#1-set-up-your-accounts) covers those accounts and commands; this guide focuses on implementation. Examples follow the locked `agora-agents` 2.9.0 API in this repository.
+Follow this guide after setting up the repository. You need an Agora project with Conversational AI access; the checked-in voice configuration also needs an ElevenLabs key. Video additionally needs a Spatius App ID, Avatar ID and API key. The [README](https://github.com/zicojiao/call-santa-claus/blob/main/README.md#1-set-up-your-accounts) covers those accounts and commands; this guide focuses on implementation. Examples follow the locked `agora-agents` 2.9.0 API in this repository.
 
-**Checkpoint:** first run voice locally with your own credentials. Treat a visible page, successful API response, audible reply and decoded video frame as four separate observations.
+**Checkpoint:** first run voice locally with your own credentials. Treat a visible page, successful API response, audible reply and rendered avatar frame as four separate observations.
 
 ## 2. Separate session control from real-time media
 
@@ -25,7 +25,7 @@ sequenceDiagram
   participant B as Browser
   participant W as Worker / Family
   participant A as Agora Conversational AI
-  participant V as LiveAvatar
+  participant V as Spatius
   B->>W: Start call
   W->>W: Validate input and reserve quota
   W->>A: Create agent session
@@ -34,7 +34,8 @@ sequenceDiagram
   A-->>B: Voice reply over Agora RTC
   opt Video mode
     A->>V: Synthesized speech
-    V-->>B: Avatar audio/video over Agora RTC
+    V-->>B: Speech and avatar motion over Agora RTC
+    B->>B: Render avatar locally with AvatarKit
   end
   B->>W: Heartbeat / hangup
   W->>A: Stop agent and settle minutes
@@ -113,25 +114,26 @@ Ringback starts from the user's call action. Remote speech activity stops it; te
 [avatar.ts](https://github.com/zicojiao/call-santa-claus/blob/main/src/server/avatar.ts) returns this adapter after checking configuration:
 
 ```ts
-return new LiveAvatarAvatar({
-    apiKey: env.LIVEAVATAR_API_KEY!, avatarId: env.SANTA_AVATAR_ID!,
-    agoraUid: AVATAR_UID, quality: "high", activityIdleTimeout: VIDEO_MAX_SECONDS,
-    // The SDK mints the avatar's separate RTC token using the server certificate.
-  });
+return new SpatiusAvatar({
+  spatiusApiKey: env.SPATIUS_API_KEY!.trim(),
+  spatiusAppId: spatius.appId,
+  spatiusAvatarId: spatius.avatarId,
+  agoraUid: AVATAR_UID,
+  region: "us-west",
+  sampleRate: 24000,
+});
 ```
 
 The agent control UID is `123456`; the avatar media UID is `123457`. The server returns the selected `mediaUid` to the browser. The media subscription guard in [VoiceCall.tsx](https://github.com/zicojiao/call-santa-claus/blob/main/src/components/VoiceCall.tsx) is:
 
 ```ts
-if (String(user.uid) !== mediaUid || disposed || finished || (type !== 'audio' && type !== 'video')) return;
-await rtc.subscribe(user, type);
+if (String(user.uid) !== mediaUid || disposed || finished || type !== 'audio') return;
+await rtc.subscribe(user, 'audio');
 ```
 
-In video mode, subscribe to the avatar's audio and video, while agent messages still belong to the agent control identity. Subscribing to both audio publishers can produce duplicate speech. The configured TTS supplies 24 kHz audio, and the SDK generates the avatar's separate Agora token from the server certificate.
+Video mode attaches [AvatarKit](../../src/lib/spatius-video.ts) to the existing H.264 Agora client before joining the channel. AvatarKit consumes Spatius motion data and renders the character locally. The application plays speech from the avatar media UID and reads transcripts from the agent UID. The waiting portrait stays in place until AvatarKit reports its first render. The local camera preview uses its own stream and stays on the device.
 
-The screen keeps its waiting portrait until `first-frame-decoded`. A track announcement alone is not a visible video frame. [LocalCamera](https://github.com/zicojiao/call-santa-claus/blob/main/src/lib/local-camera.ts) separately owns the optional local `MediaStream`: it is never published, and late permission results are stopped if the caller has already closed the view.
-
-**Checkpoint:** check lip movement and one audible voice, then end the call while a camera permission prompt is still open. Granting permission afterward must not leave a camera running. A provider balance check is only a readiness hint; it does not reserve capacity.
+**Checkpoint:** check lip movement and one audible voice, then end the call while a camera permission prompt is still open. Granting permission afterward must not leave a camera running. Check available capacity in Spatius Studio.
 
 ## 7. End the call even if the browser disappears
 
@@ -174,7 +176,7 @@ An unconnected call uses zero app minutes. Connected usage is bounded by the cal
 |---|---|
 | Voice conversation | One spoken wish receives one understandable reply. |
 | Interruption | The old answer stops and the next response follows the new input. |
-| Video | A decoded moving frame and one audio stream; no duplicated speech. |
+| Video | A rendered moving avatar and one audio stream; no duplicated speech. |
 | Temporary disconnect | Bounded recovery or a clear end state, without an extra agent. |
 | Permission/playback failure | A relevant recovery action; no endlessly ringing screen. |
 | Hangup/tab exit | Microphone, local camera and server session are cleaned up. |
@@ -184,4 +186,4 @@ Automated tests cover state helpers, avatar serialization and other bounded beha
 
 To build a different experience, change the character prompt first, then choose voices and an avatar you can use. Keep the same session ownership, media separation and cleanup boundaries. [Get the full source code](https://github.com/zicojiao/call-santa-claus) and adapt it for your friends or family.
 
-References: [Agora managed mode](https://docs.agora.io/en/ai/build/managed-mode?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=recipe_guide) · [LiveAvatar integration](https://docs.agora.io/en/ai/platform/models/avatar/heygen?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=recipe_guide).
+References: [Agora managed mode](https://docs.agora.io/en/ai/build/managed-mode?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=recipe_guide) · [Spatius integration](https://docs.spatius.ai/agora-convoai/client).

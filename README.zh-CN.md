@@ -4,15 +4,15 @@
 
 [![Agora Conversational AI](https://img.shields.io/badge/Agora-Conversational%20AI-00B4E5)](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 
-我做了个网页版的圣诞老人电话。基于 Agora Conversational AI。如果想接入视频，可以用 Heygen 的 LiveAvatar。
+我做了个网页版的圣诞老人电话，用 Agora Conversational AI 实现实时对话，用 Spatius 渲染视频里的圣诞老人。
 
 [在线体验](https://callsantaclaus.app) · [浏览 Agora Recipes](https://recipes.agora.io/recipes/call-santa-claus?utm_source=santa-readme) · [通话实现指南](docs/ai/RECIPE.zh-CN.md)
 
 <table>
   <thead>
     <tr>
-      <th width="50%">视频通话</th>
-      <th width="50%">语音通话</th>
+      <th width="50%">线上站点 · 视频通话中</th>
+      <th width="50%">开源示例 · 语音通话中</th>
     </tr>
   </thead>
   <tbody>
@@ -29,6 +29,8 @@
 2. 创建一个具有语音合成权限的 [ElevenLabs API key](https://elevenlabs.io/app/developers/api-keys)，再从[音色库](https://elevenlabs.io/app/voice-library)复制一个你的账号有权使用的音色 ID。先把这个 ID 填到 `SANTA_VOICE_ID`。
 
 ## 2. 本地运行
+
+使用 Node.js 22（22.12 或更高的 22.x 版本）和 npm。
 
 ```sh
 git clone https://github.com/zicojiao/call-santa-claus.git
@@ -60,27 +62,28 @@ npm run dev
 
 ## 3. 视频功能
 
-语音跑通后，到 [LiveAvatar](https://app.liveavatar.com/)创建 API 密钥，确认账号有可用额度，再复制一个该账号可用的实时数字人 ID。将下面三项加入 `.dev.vars`，保留前面配置的 ElevenLabs 密钥和 Santa 音色 ID，再重启开发服务。
+语音跑通后，打开 [Spatius Studio](https://app.spatius.ai/)，选择可在美国区与 Agora Conversational AI 一起使用的项目和数字人。把项目 App ID、Avatar ID 和 API Key 写入 `.dev.vars`，保留 ElevenLabs 配置，再重启开发服务。
 
 ```dotenv
-LIVEAVATAR_API_KEY="your-liveavatar-api-key"
-SANTA_AVATAR_ID="your-liveavatar-id"
+SPATIUS_APP_ID="your-spatius-app-id"
+SPATIUS_AVATAR_ID="your-spatius-avatar-id"
+SPATIUS_API_KEY="your-spatius-api-key"
 SANTA_VIDEO_ENABLED="true"
 ```
 
-在通话准备页选择 **Video**，点击 **Start video call**。确认数字人画面能动，也能听见圣诞老人的声音。视频模式使用 ElevenLabs 合成 24 kHz 音频，供 LiveAvatar 驱动数字人。[Agora LiveAvatar 接入文档（Platform Preview）](https://docs.agora.io/en/ai/platform/models/avatar/heygen?utm_source=santa-readme)
+在通话准备页选择 **Video**，点击 **Start video call**。确认数字人画面能动，也能听见圣诞老人的声音。Agora RTC 频道传输 ElevenLabs 的 24 kHz 音频和 Spatius 动作数据，AvatarKit 在浏览器里渲染数字人。左图展示正式站的效果，自部署实例使用你配置的 `SPATIUS_AVATAR_ID`。[Spatius 接入文档](https://docs.spatius.ai/agora-convoai/client)
 
 ## 自定义角色或通话流程
 
 - [agora.ts](src/server/agora.ts) 配置语音识别、语言模型和语音合成。想调整圣诞老人的说话方式和开场白，可以修改 [character-conversation.ts](src/server/character-conversation.ts) ，也可以在服务端设置 `SANTA_SYSTEM_PROMPT` 和 `SANTA_GREETING`。
 - [VoiceCall.tsx](src/components/VoiceCall.tsx) 负责采集麦克风音频、播放 Agora 音视频并处理通话转写。转写用于判断发言轮次，通话界面不显示字幕。视频通话可开启摄像头预览，画面只在本机显示。
-- [family.ts](src/server/family.ts) 通过 Cloudflare Durable Object 记录通话时长，并在挂断或心跳超时后结束会话。[avatar.ts](src/server/avatar.ts) 接入独立的数字人媒体流。
+- [family.ts](src/server/family.ts) 通过 Cloudflare Durable Object 记录通话时长，并在挂断或心跳超时后结束会话。[avatar.ts](src/server/avatar.ts) 配置独立的 Spatius 媒体发布端，[spatius-video.ts](src/lib/spatius-video.ts) 将 AvatarKit 接到浏览器里的 Agora 客户端。
 
 要部署自己的实例，在 [site.json](src/lib/site.json) 填自己的站点地址，在 [wrangler.jsonc](wrangler.jsonc) 配置 Cloudflare 账号和 Worker，再用 Wrangler secrets 写入服务端凭证。变量和已有部署的迁移说明见[配置文档](docs/configuration.zh-CN.md)。
 
 ## 相关链接
 
-[Agora 官网](https://www.agora.io/) · [LiveAvatar](https://www.liveavatar.com/) · [LINUX DO 社区](https://linux.do/)
+[Agora 官网](https://www.agora.io/) · [Spatius](https://www.spatius.ai/) · [LINUX DO 社区](https://linux.do/)
 
 ## 许可证
 
