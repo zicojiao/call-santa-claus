@@ -16,7 +16,7 @@
 
 请先配置好仓库再跟随本文：需要可用 Conversational AI 的 Agora 项目；当前音色配置还需要 ElevenLabs key；视频另外需要 Spatius 的 App ID、Avatar ID 和 API Key。[README](https://github.com/zicojiao/call-santa-claus/blob/main/README.zh-CN.md#1-配置账号)负责账号与安装命令，本文重点解释实现。代码片段对应仓库锁定的 `agora-agents` 2.9.0 API。
 
-**验证点：**先用自己的凭证跑通本地语音。页面出现、API 返回成功、真正听到回复、视频首帧解码，是四个不同结果。
+**验证点：**使用自己的账号在本地跑通 Spatius 视频通话。页面出现、API 返回成功、听到回复、渲染数字人首帧，是四个不同结果。
 
 ## 2. 将会话控制与实时媒体分开
 

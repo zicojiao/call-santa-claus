@@ -4,31 +4,19 @@
 
 [![Agora Conversational AI](https://img.shields.io/badge/Agora-Conversational%20AI-00B4E5)](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 
-I made a website where you can call Santa. It uses Agora Conversational AI for real-time calls and Spatius for the video avatar.
+Make a video call with a Spatius Santa avatar and hear him respond in real time with Agora Conversational AI.
 
 [Try the app](https://callsantaclaus.app) · [Explore Agora Recipes](https://recipes.agora.io/recipes/call-santa-claus?utm_source=santa-readme) · [Call lifecycle guide](docs/ai/RECIPE.md)
 
-<table>
-  <thead>
-    <tr>
-      <th width="50%">Hosted site · Video call</th>
-      <th width="50%">Open-source example · Voice call</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><img src="docs/images/call-santa-claus.png" alt="Live Santa video call on a phone with a timer, mute and hang-up controls" width="300" /></td>
-      <td align="center"><img src="docs/images/santa-voice-call.webp" alt="Live Santa voice call with a static portrait, a timer, mute and hang-up controls" width="300" /></td>
-    </tr>
-  </tbody>
-</table>
+<p align="center"><img src="docs/images/call-santa-claus.png" alt="Spatius Santa in a live video call with mute and hang-up controls" width="300" /></p>
 
 ## 1. Set up your accounts
 
 1. Start at the [Agora website](https://www.agora.io/en/?utm_source=santa-readme), then open [Agora Console](https://console.agora.io/?utm_source=santa-readme). Create or select a project with Conversational AI enabled and go to **Home → Manage credentials**. Copy the **App ID** and **Primary certificate**. The example uses Agora-managed Deepgram and OpenAI, so you can use those models without separate Deepgram or OpenAI API keys. Model availability depends on your Agora project. [Project credentials](https://docs.agora.io/en/introduction/console-setup?utm_source=santa-readme) · [Managed mode](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 2. Create an [ElevenLabs API key](https://elevenlabs.io/app/developers/api-keys) with text-to-speech access and copy the ID of a voice your account can use from the [voice library](https://elevenlabs.io/app/voice-library). Start with Santa's voice. Each additional character needs its own voice setting.
+3. In [Spatius Studio](https://app.spatius.ai/), choose a project and avatar available for Agora Conversational AI in the US region. Copy the project App ID, Avatar ID and API Key.
 
-## 2. Run a voice call locally
+## 2. Run a video call locally
 
 Use Node.js 22.12 or later in the Node.js 22 series and npm.
 
@@ -48,30 +36,19 @@ AGORA_APP_CERTIFICATE="your-agora-app-certificate"
 SESSION_SECRET="your-generated-random-value"
 ELEVENLABS_API_KEY="your-elevenlabs-api-key"
 SANTA_VOICE_ID="your-santa-voice-id"
-```
-
-```sh
-npm run dev
-```
-
-Open [http://127.0.0.1:5178](http://127.0.0.1:5178), open **Santa** and click **Start the call**. If video is already enabled, select **Voice** first. Allow microphone access when prompted. Say “I'd like a train for Christmas” and listen for Santa's answer. Speak while Santa is talking to try interruption, then hang up.
-
-To try Mrs. Claus and Comet, set `MRS_VOICE_ID` and `COMET_VOICE_ID` respectively, then restart the dev server.
-
-If you hear silence after connecting, check the Agora project's managed model access, ElevenLabs voice access and credits, and browser playback permissions.
-
-## 3. Add Santa video
-
-After voice works, open [Spatius Studio](https://app.spatius.ai/). Use a project and avatar that you can run with Agora Conversational AI in the US region. Copy the project App ID, Avatar ID and API Key into `.dev.vars`, keep your ElevenLabs settings, then restart the dev server.
-
-```dotenv
 SPATIUS_APP_ID="your-spatius-app-id"
 SPATIUS_AVATAR_ID="your-spatius-avatar-id"
 SPATIUS_API_KEY="your-spatius-api-key"
 SANTA_VIDEO_ENABLED="true"
 ```
 
-Choose **Video** in Santa's call setup and click **Start video call**. Check that the avatar moves and you hear Santa. Agora sends 24 kHz ElevenLabs speech and Spatius avatar data into the RTC channel, and AvatarKit renders the character in the browser. The screenshot shows the hosted site. Your instance renders the avatar configured in `SPATIUS_AVATAR_ID`. [Spatius integration guide](https://docs.spatius.ai/agora-convoai/client)
+```sh
+npm run dev
+```
+
+Open [http://127.0.0.1:5178](http://127.0.0.1:5178), open **Santa**, choose **Video** and click **Start video call**. Allow microphone access, then say “I’d like a train for Christmas.” Check that Santa replies and the avatar moves as he speaks.
+
+Agora RTC carries 24 kHz ElevenLabs audio and Spatius motion data. AvatarKit renders the avatar in your browser. The screenshot shows the hosted Santa. Your instance uses the avatar you select with `SPATIUS_AVATAR_ID`. [Spatius integration guide](https://docs.spatius.ai/agora-convoai/client)
 
 ## Where to change things
 

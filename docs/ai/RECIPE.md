@@ -16,7 +16,7 @@ The caller can tell Santa a Christmas wish, hear a short reply, interrupt, and s
 
 Follow this guide after setting up the repository. You need an Agora project with Conversational AI access; the checked-in voice configuration also needs an ElevenLabs key. Video additionally needs a Spatius App ID, Avatar ID and API key. The [README](https://github.com/zicojiao/call-santa-claus/blob/main/README.md#1-set-up-your-accounts) covers those accounts and commands; this guide focuses on implementation. Examples follow the locked `agora-agents` 2.9.0 API in this repository.
 
-**Checkpoint:** first run voice locally with your own credentials. Treat a visible page, successful API response, audible reply and rendered avatar frame as four separate observations.
+**Checkpoint:** run a Spatius video call locally with your own credentials. Treat a visible page, successful API response, audible reply and rendered avatar frame as four separate observations.
 
 ## 2. Separate session control from real-time media
 
@@ -182,7 +182,7 @@ An unconnected call uses zero app minutes. Connected usage is bounded by the cal
 | Hangup/tab exit | Microphone, local camera and server session are cleaned up. |
 | Exhausted quota/provider capacity | A useful failure state without claiming connection success. |
 
-Automated tests cover state helpers, avatar serialization and other bounded behavior; they do not prove these live-media observations. Use the [README's local and deployment steps](https://github.com/zicojiao/call-santa-claus/blob/main/README.md#2-run-a-voice-call-locally) and record which scenarios you actually tested on your own accounts and devices. This tutorial does not claim measured latency, guaranteed lip sync or physical-device coverage.
+Automated tests cover state helpers, avatar serialization and other bounded behavior; they do not prove these live-media observations. Use the [README's local and deployment steps](https://github.com/zicojiao/call-santa-claus/blob/main/README.md#2-run-a-video-call-locally) and record which scenarios you actually tested on your own accounts and devices. This tutorial does not claim measured latency, guaranteed lip sync or physical-device coverage.
 
 To build a different experience, change the character prompt first, then choose voices and an avatar you can use. Keep the same session ownership, media separation and cleanup boundaries. [Get the full source code](https://github.com/zicojiao/call-santa-claus) and adapt it for your friends or family.
 
