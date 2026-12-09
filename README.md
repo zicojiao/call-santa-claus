@@ -83,7 +83,7 @@ For your own deployment, set your origin in [site.json](src/lib/site.json), conf
 
 ## Related links
 
-[Agora Website](https://www.agora.io/) · [Spatius](https://www.spatius.ai/) · [LINUX DO Community](https://linux.do/)
+[Agora Website](https://www.agora.io/) · [Spatius Website](https://www.spatius.ai/) · [LINUX DO Community](https://linux.do/)
 
 ## License
 
