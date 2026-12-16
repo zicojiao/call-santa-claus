@@ -29,3 +29,7 @@ Optional export scripts operate on local masters: `uv run scripts/export-images.
 `public/brand/recipe-device-cover.webp` (1200 × 675) pairs the hosted Spatius call capture at `docs/images/call-santa-claus.png` with a title layout. The complete screen is resized without retouching, generated UI or a replacement avatar. `docs/images/call-santa-claus.webp` is a 600px-wide copy for both tutorials.
 
 Run `node scripts/export-recipe-device-cover.mjs` to reproduce both exports. The cover must remain below 150,000 bytes. The catalog references the cover's public raw URL and the original screenshot's GitHub source link. This documentation image does not grant rights to reuse the provider's character as an avatar asset.
+
+## Spatius recipe cover
+
+`docs/images/spatius-santa-web-avatar-cover.webp` (1200 × 675) combines the project's generated Santa portrait at `public/images/santa.webp` with an illustrative waveform and the white Spatius wordmark from the [Spatius website](https://www.spatius.ai/). The wordmark identifies the avatar SDK covered in the guide. [Official wordmark asset](https://www.spatius.ai/assets/spatius-combination-white.DDfhzlse.svg)
