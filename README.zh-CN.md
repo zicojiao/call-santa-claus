@@ -14,7 +14,7 @@
 
 1. 从 [Agora 官网](https://www.agora.io/en/?utm_source=santa-readme)注册，然后到 [Agora Console](https://console.agora.io/?utm_source=santa-readme)创建或选择一个已启用 Conversational AI 的项目，打开 **Home → Manage credentials**，复制该项目的 **App ID** 和 **Primary certificate**。本示例通过 Agora 托管模式使用 Deepgram 和 OpenAI，无需单独申请这两家的 API 密钥。可用模型以 Agora 项目权限为准。[项目凭证说明](https://docs.agora.io/en/introduction/console-setup?utm_source=santa-readme) · [托管模式说明](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 2. 创建一个具有语音合成权限的 [ElevenLabs API key](https://elevenlabs.io/app/developers/api-keys)，再从[音色库](https://elevenlabs.io/app/voice-library)复制一个你的账号有权使用的音色 ID。先把这个 ID 填到 `SANTA_VOICE_ID`。
-3. 打开 [Spatius Studio](https://app.spatius.ai/)，选择可与美国区 Agora Conversational AI 一起使用的项目和数字人，复制 App ID、Avatar ID 和 API Key。
+3. 打开 Spatius Studio，在 **Avatar Library** 里复制你选的 Avatar ID，再到 **Apps → Developer → API Key** 找 App ID 和 API Key。[Spatius 配置指南](https://docs.spatius.ai/agora-convoai/convo-ai-agent)
 
 ## 2. 本地运行
 

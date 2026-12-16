@@ -14,7 +14,7 @@ Make a video call with a Spatius Santa avatar and hear him respond in real time 
 
 1. Start at the [Agora website](https://www.agora.io/en/?utm_source=santa-readme), then open [Agora Console](https://console.agora.io/?utm_source=santa-readme). Create or select a project with Conversational AI enabled and go to **Home → Manage credentials**. Copy the **App ID** and **Primary certificate**. The example uses Agora-managed Deepgram and OpenAI, so you can use those models without separate Deepgram or OpenAI API keys. Model availability depends on your Agora project. [Project credentials](https://docs.agora.io/en/introduction/console-setup?utm_source=santa-readme) · [Managed mode](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 2. Create an [ElevenLabs API key](https://elevenlabs.io/app/developers/api-keys) with text-to-speech access and copy the ID of a voice your account can use from the [voice library](https://elevenlabs.io/app/voice-library). Start with Santa's voice. Each additional character needs its own voice setting.
-3. In [Spatius Studio](https://app.spatius.ai/), choose a project and avatar available for Agora Conversational AI in the US region. Copy the project App ID, Avatar ID and API Key.
+3. In Spatius Studio, copy the avatar’s ID from **Avatar Library**. Get your App ID and API key from **Apps → Developer → API Key**. [Spatius setup](https://docs.spatius.ai/agora-convoai/convo-ai-agent)
 
 ## 2. Run a video call locally
 
