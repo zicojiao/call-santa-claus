@@ -2,7 +2,7 @@
 
 [English](SPATIUS-AVATAR.md) · **简体中文**
 
-给圣诞老人打个视频电话，问他今晚哪只驯鹿带队。Agora Conversational AI 听懂问题并生成回复，ElevenLabs 把回复变成语音，Spatius 让浏览器里的圣诞老人跟着开口。你可以自己选形象、配声音，再给他写一句开场白。[体验线上 Demo](https://callsanta.agora.io/) · [查看源码](https://github.com/zicojiao/call-santa-claus)
+Call Santa Claus 是一个开源的圣诞老人视频通话应用。Agora Conversational AI 负责实时对话，ElevenLabs 合成语音，Spatius AvatarKit 在浏览器里渲染圣诞老人。[体验线上 Demo](https://callsanta.agora.io/) · [查看源码](https://github.com/zicojiao/call-santa-claus)
 
 ## 1. 选定圣诞老人的角色、声音和形象
 
@@ -18,7 +18,7 @@
 
 ```dotenv
 SANTA_SYSTEM_PROMPT="Play Santa Claus in a friendly Christmas conversation. Give short replies and ask one question at a time."
-SANTA_GREETING="Ho ho ho! It’s Santa. Want to ask me about the reindeer?"
+SANTA_GREETING="Hi! It's Santa. What would you like for Christmas?"
 ```
 
 `SANTA_GREETING` 是接通后听到的第一句话。`SANTA_SYSTEM_PROMPT` 影响接下来怎么聊。代码会一并传入所选语言和给儿童对话设的规则。[角色和开场白配置](../../src/server/character-conversation.ts)
@@ -66,7 +66,7 @@ await rtc.join(session.appId, session.channel, session.token, Number(session.uid
 
 ## 4. 拨一次电话并检查效果
 
-运行 `npm run dev`，打开 `http://127.0.0.1:5178`。选 **Santa → Video**，点 **Start video call**，允许使用麦克风。听完开场白，问一句 “Which reindeer is leading tonight?” 看看口型能不能跟上，听听有没有重声。挂断后再打一次，确认画面能重新显示。
+运行 `npm run dev`，打开 `http://127.0.0.1:5178`。选 **Santa → Video**，点 **Start video call**，允许使用麦克风。听完开场白，说说你想要什么圣诞礼物。确认圣诞老人能接着你的话回答，口型跟得上，声音没有重叠。挂断后再打一次，确认画面能重新显示。
 
 发布前运行 `npm run build`，检查 `dist/client/assets/` 是否包含标量版和 SIMD 版的 `avatar_core_wasm*.wasm`。示例的 Vite 插件会把这两份文件写入浏览器资源目录。[Vite 配置](../../vite.config.ts)
 

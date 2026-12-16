@@ -2,7 +2,7 @@
 
 **English** · [简体中文](SPATIUS-AVATAR.zh-CN.md)
 
-Call Santa and ask which reindeer is leading tonight. You’ll hear him answer and see his lips move as he talks. Agora Conversational AI handles the conversation, ElevenLabs gives Santa his voice, and Spatius renders him in the browser. In this guide, you’ll pick the face and voice and write Santa’s opening line. [Try the demo](https://callsanta.agora.io/) · [Get the source](https://github.com/zicojiao/call-santa-claus)
+Call Santa Claus is an open-source Santa video call app. Agora Conversational AI handles the conversation in real time, ElevenLabs generates Santa’s voice, and Spatius AvatarKit renders the character in the browser. [Try the demo](https://callsanta.agora.io/) · [Get the source](https://github.com/zicojiao/call-santa-claus)
 
 ## 1. Choose the character, voice, and avatar
 
@@ -18,7 +18,7 @@ Add these two lines to `.dev.vars` to change Santa’s greeting and how he talks
 
 ```dotenv
 SANTA_SYSTEM_PROMPT="Play Santa Claus in a friendly Christmas conversation. Give short replies and ask one question at a time."
-SANTA_GREETING="Ho ho ho! It’s Santa. Want to ask me about the reindeer?"
+SANTA_GREETING="Hi! It's Santa. What would you like for Christmas?"
 ```
 
 `SANTA_GREETING` is what you hear when the call connects. `SANTA_SYSTEM_PROMPT` guides the conversation from there. The code also passes the selected language and the app’s rules for conversations with children. [Character instructions and greeting](../../src/server/character-conversation.ts)
@@ -66,7 +66,7 @@ The app publishes the microphone track so Santa can hear you. While the call con
 
 ## 4. Call Santa and check the result
 
-Run `npm run dev` and open `http://127.0.0.1:5178`. Choose **Santa → Video → Start video call** and allow microphone access. After Santa says hello, ask “Which reindeer is leading tonight?” Listen for a single voice and watch his lips as he answers. Hang up, then call again to check that the avatar reappears.
+Run `npm run dev` and open `http://127.0.0.1:5178`. Choose **Santa → Video → Start video call** and allow microphone access. After the greeting, tell Santa what you’d like for Christmas. Check that he responds to what you said, his lips move in sync, and you hear a single voice. Hang up, then call again to check that the avatar reappears.
 
 For a production build, run `npm run build` and check that `dist/client/assets/` contains the scalar and SIMD `avatar_core_wasm*.wasm` files. The app’s Vite plugin emits them next to the browser assets. [Vite configuration](../../vite.config.ts)
 
