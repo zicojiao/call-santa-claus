@@ -1,45 +1,53 @@
-# 在 Agora 通话中渲染 Spatius 数字人
+# 用 Agora Conversational AI 和 Spatius 做一个会对话的圣诞老人数字人
 
 [English](SPATIUS-AVATAR.md) · **简体中文**
 
-在 Call Santa Claus 中，Agora Conversational AI 生成圣诞老人的回复，Spatius 提供数字人动作，AvatarKit 在设备上渲染。本文从浏览器加载模型讲到显示首帧，并说明通话有声音但画面仍未出现时怎么查。开始前先跑通通话，并配置可用于 Agora Conversational AI 的 Spatius 数字人。[项目配置](../../README.zh-CN.md) · [通话生命周期指南](https://recipes.agora.io/recipes/call-santa-claus)
+打开视频通话，问圣诞老人今晚哪只驯鹿带队。他用麦克风听你说话，以圣诞老人的口吻回答，脸部随语音做出动作。这个示例使用 Agora Conversational AI 实时对话、ElevenLabs 合成圣诞老人的语音、Spatius AvatarKit 在浏览器里渲染角色。你可以换一段开场白、选自己的音色和形象，在开源 Web 应用里拨打测试。[体验线上 Demo](https://callsanta.agora.io/) · [查看源码](https://github.com/zicojiao/call-santa-claus)
 
-## 跑通示例并找到 WASM 资源
+## 1. 选定圣诞老人的角色、声音和形象
 
-准备 Node.js 22、Agora Conversational AI 项目、可用于 Agora 的 Spatius 数字人，以及 ElevenLabs 音色。按 README 配好服务后，运行 `npm ci` 和 `npm run dev`。打开 `http://127.0.0.1:5178`，选择 Santa 的 **Video** 模式，允许使用麦克风，听到问候后说一句话。观察等待肖像是否切换成实时数字人，听清一次回复。示例使用 AvatarKit 1.3.14、RTC 适配器 1.1.7 和 Agora Web SDK 4.24.3。[配置命令与环境变量](../../README.zh-CN.md) · [依赖版本](../../package.json)
+| 要做什么 | 在哪里配置 |
+| --- | --- |
+| **圣诞老人怎么回答** | 在 Agora 项目中启用 Conversational AI。Worker 把角色指令和问候语传给 Agent，由 Agora 托管的语音识别和语言模型处理对话。 |
+| **圣诞老人怎么说话** | 选择账号可用的 ElevenLabs 音色，把音色 ID 填入 `SANTA_VOICE_ID`。 |
+| **圣诞老人长什么样** | 在 Spatius Studio 选择可用于美国区 Agora Conversational AI 的数字人，取得项目 App ID、Avatar ID 和 API key。线上示例展示项目的 Santa，你本地运行时会渲染自己所选的形象。 |
 
-AvatarKit 以 JavaScript 文件的位置为基准查找标量和 SIMD 版 WebAssembly 二进制文件。Vite 配置跳过 AvatarKit 的依赖预打包，并将 SDK 的二进制文件写入客户端的 `assets/` 目录。运行 `npm run build` 后，在 `dist/client/assets/` 查找两种 `avatar_core_wasm*.wasm` 文件。如果部署后 JavaScript 能加载，但模型初始化失败，在浏览器 Network 面板核对 WASM 请求。即使返回 HTTP 200，响应正文如果是回退的 HTML，初始化也会失败。[Vite 配置](../../vite.config.ts)
+使用 Node.js 22.12 或更高的 22 系列版本。克隆仓库、安装依赖，并把 `.env.example` 复制成 `.dev.vars`。填入 Agora 凭证、`SESSION_SECRET`、ElevenLabs 和 Spatius 配置。设置 `SANTA_VIDEO_ENABLED="true"`，将 `TTS_PROVIDER` 留空或设为 `elevenlabs`。API key 和 Agora App Certificate 保留在 Worker。[完整配置与环境变量](../../README.zh-CN.md) · [Spatius Studio](https://app.spatius.ai/)
 
-Worker 在账号接口声明视频可用和接受视频通话请求时，都使用 `spatiusSanta()` 检查配置。启用 `SANTA_VIDEO_ENABLED`，配置 Spatius 凭证、ElevenLabs key 和 Santa 音色，并将 `TTS_PROVIDER` 留空或设为 `elevenlabs`。缺少配置时，账号响应会省略视频字段。即使客户端仍发出视频启动请求，服务端也会重新检查。[视频配置](../../src/server/avatar.ts) · [账号与通话启动](../../src/server/family.ts)
+第一次通话可以在服务端的 `.dev.vars` 中试用下面的角色设置：
 
-## 准备并复用模型
+```dotenv
+SANTA_SYSTEM_PROMPT="Play Santa Claus in a friendly Christmas conversation. Give short replies and ask one question at a time."
+SANTA_GREETING="Ho ho ho! It’s Santa. Want to ask me about the reindeer?"
+```
 
-浏览器从账号接口返回值中读取 Spatius App ID 和 Avatar ID，以 RTC 模式初始化 AvatarKit，再调用 `AvatarManager.shared.load` 加载模型。示例在获得麦克风权限后、请求 `/call/start` 前准备模型。模型加载失败时，浏览器可以在启动 Agent 会话前报错。Spatius API key 留在服务端。[模型加载代码](../../src/lib/spatius-video.ts) · [服务端配置](../../src/server/avatar.ts)
+角色配置会与所选语言以及应用中适合儿童的对话规则一起传给 Agent。开场白负责第一句话，角色指令影响后续回复。[角色和开场白配置](../../src/server/character-conversation.ts)
 
-模型准备完成后返回绑定函数。会话接口返回的 App ID 和 Avatar ID 都与准备好的模型一致时，复用该函数。任意一项变化时，根据会话返回值加载模型。将 `AvatarPlayer` 绑定到浏览器即将用来加入频道的同一个 H.264 Agora RTC 客户端。由 `AvatarView.onFirstRendering` 回调标记画面就绪。[启动和渲染回调](../../src/components/VoiceCall.tsx) · [Spatius 客户端配置](https://docs.spatius.ai/agora-convoai/client)
+## 2. 把圣诞老人的语音接到数字人
+
+Worker 用问候语、角色指令、语音识别和语言模型创建 Agora Agent。发起 Santa 视频通话时，再接入 ElevenLabs 音色和 `SpatiusAvatar` 适配器：
+
+```ts
+const configured = agent
+  .withTts(elevenLabsTts(env, "santa"))
+  .withAvatar(santaAvatar(env));
+```
+
+示例两边使用相同的 24 kHz 采样率。Agent UID 对应对话事件，Spatius 发布者使用另一个 UID，发布通话里播放的音频。Worker 将后者作为 `mediaUid` 返回给浏览器，并提供加载形象所需的 Spatius App ID 和 Avatar ID。[Agent 配置](../../src/server/agora.ts) · [Spatius 适配器](../../src/server/avatar.ts) · [语音配置](../../src/server/tts.ts)
 
 ```mermaid
 flowchart LR
-  A[加载 AvatarKit 和数字人模型] --> B[启动通话]
-  B --> C{已准备的模型与会话一致}
-  C -->|是| D[绑定播放器]
-  C -->|否| E[加载会话指定的模型]
-  E --> D
-  D --> F[加入 Agora RTC]
-  F --> G[渲染首帧]
+  A[用户麦克风] -->|Agora RTC| B[Agora Conversational AI]
+  B -->|回复文本| C[ElevenLabs 语音]
+  C -->|24 kHz 语音| D[Spatius 数字人发布者]
+  D -->|Agora RTC| E[浏览器播放语音并渲染 AvatarKit]
 ```
 
-## 保留等待页肖像
+## 3. 在视频通话中显示圣诞老人
 
-把 AvatarKit 挂载到通话画面的子容器中。AvatarKit 可以为子容器设置 `position: relative`，应用继续控制画面层和按钮的位置。子容器占满画面。视频层保持透明，收到首帧回调并更新就绪状态后再显示。[AvatarKit 容器](../../src/lib/spatius-video.ts) · [图层和取景样式](../../src/call.css)
+获得麦克风权限后，浏览器以 RTC 模式初始化 AvatarKit，并在启动 Agent 前加载数字人。模型加载失败时，可以提前结束准备流程。会话返回的两个数字人 ID 与已加载配置一致时，浏览器复用准备好的模型。[模型准备](../../src/lib/spatius-video.ts) · [通话启动](../../src/components/VoiceCall.tsx)
 
-示例在浏览器端调整构图，场景画面以顶部中央为缩放基准，较矮的视口使用较小的缩放比例。调整时，在同一视口尺寸下并排查看等待页和首帧截图，对齐脸部大小和视线高度，并确认静音与挂断按钮在两个状态下都清楚可见。
-
-## 绑定应用自己的 RTC 客户端
-
-浏览器为通话创建一个 H.264 客户端。Spatius 文档也展示了由 SDK 建立连接的方式。给现有通话增加数字人时，继续使用应用自己的客户端，并在加入频道前调用 `attach`。示例的 `prepareSpatius` 返回绑定函数，由它创建挂载容器、设置首帧回调并返回清理函数。[Spatius 客户端配置](https://docs.spatius.ai/agora-convoai/client) · [浏览器适配器](../../src/lib/spatius-video.ts)
-
-下面的代码展示通话启动顺序。`session` 是服务端响应，`attach` 是所选数字人的绑定函数，`surface` 是已挂载的元素。完整组件还在每个相关异步操作完成后检查取消状态，并处理音频播放失败。
+通话创建一个 H.264 Agora RTC 客户端。加入频道前，将准备好的数字人绑定到这个客户端，并播放 Worker 选定发布者的音频。下方的 `attach` 由模型加载函数返回，`surface` 是已挂载的容器，`session` 来自 Worker。完整组件处理取消和播放失败。[Spatius 客户端指南](https://docs.spatius.ai/agora-convoai/client) · [通话实现](../../src/components/VoiceCall.tsx)
 
 ```ts
 const rtc = AgoraRTC.createClient({ mode: "rtc", codec: "h264" });
@@ -54,37 +62,24 @@ rtc.on("user-published", async (user, type) => {
 await rtc.join(session.appId, session.channel, session.token, Number(session.uid));
 ```
 
-视频通话中，浏览器播放 Spatius 发布者的音频，并通过 Agent UID 识别对话事件。浏览器按会话返回的 `mediaUid` 播放音频，按配置的 Agent UID 处理消息。该链路中服务端为 ElevenLabs 和 Spatius 配置了 24 kHz 采样率。[通话启动与清理](../../src/components/VoiceCall.tsx) · [会话返回值](../../src/server/agora.ts) · [数字人适配器](../../src/server/avatar.ts) · [TTS 配置](../../src/server/tts.ts)
+在 `AvatarView.onFirstRendering` 触发前，先显示圣诞老人的等待肖像。AvatarKit 使用子容器，静音和挂断按钮由应用布局。换形象时，用相同的手机视口比较等待肖像与实时画面，对齐脸部大小和视线。挂断时，应用解绑播放器、释放视图，再离开 RTC 频道。[数字人容器和清理](../../src/lib/spatius-video.ts) · [通话界面样式](../../src/call.css)
 
-## 分别排查画面和声音
+## 4. 拨一次电话并检查效果
 
-从点击通话开始计时，分别记录模型加载完成、加入 RTC、首帧渲染和首段可听回复。声音和画面可能以任意顺序出现。本地排查时可用同一次通话关联这些时间点。[启动、播放和画面超时逻辑](../../src/components/VoiceCall.tsx)
+运行 `npm run dev`，打开 `http://127.0.0.1:5178`，选择 **Santa → Video** 并允许麦克风。听到问候后问一句 “Which reindeer is leading tonight?”。确认只听到一路声音，圣诞老人回复时脸部会动。挂断后再拨一次，检查播放器是否重新初始化。
 
-示例从启动组件开始给通话 45 秒完成连接。订阅指定音频后会清除这个启动期限。如果这时还没有首帧，示例另设 15 秒画面等待窗口。后续首帧仍可以清除画面警告。应用另外通过远端音量判断何时收到可听声音。
-
-首帧回调用于确认启动阶段画面就绪。要检查后续动作，实际说一句话，观察下一次回复时的数字人口型。示例没有持续检查数字人帧状态。
+发布前运行 `npm run build`，检查 `dist/client/assets/` 是否包含标量版和 SIMD 版的 `avatar_core_wasm*.wasm`。示例的 Vite 插件会把这两份文件写入浏览器资源目录。[Vite 配置](../../vite.config.ts)
 
 | 现象 | 检查项 |
 | --- | --- |
-| 会话开始前模型加载失败 | 核对账号接口返回的 Spatius 项目和数字人 ID，检查 SDK 初始化和模型请求。 |
-| 能听到圣诞老人，界面仍显示等待肖像 | 确认播放器绑定的是已加入频道的客户端，并检查首帧回调是否触发。示例在订阅音频后 15 秒仍未渲染首帧时显示画面不可用。 |
-| 已渲染数字人，通话没有声音 | 检查会话返回的媒体 UID 对应的远端音频订阅、浏览器播放权限和音轨音量。 |
-| 回调已触发，画面区域仍为空 | 检查当前视口下 AvatarKit 容器的尺寸、就绪状态和视频层透明度。 |
-| 播放器绑定期间用户挂断 | 绑定完成后立即关闭。组件在等待结束后检查取消状态，清理函数解绑播放器、释放视图并移除容器。 |
+| 通话开始前视频不可用 | 检查 `SANTA_VIDEO_ENABLED`、Spatius 和 ElevenLabs 配置，以及当前 Agora 环境是否可用该数字人。 |
+| 部署后模型初始化失败 | 在 DevTools 确认 WASM 响应类型是 `application/wasm`。如果返回的是 HTML，即使状态为 200，初始化也会失败。 |
+| 听到圣诞老人，画面还是等待肖像 | 确认播放器在加入频道前绑定到了同一个 RTC 客户端，并检查 `onFirstRendering`。订阅音频后等 15 秒仍无首帧会显示提示，迟到的首帧仍能显示画面。 |
+| 数字人出现，通话没声音 | 核对远端音频发布者与 `mediaUid`，再检查浏览器播放权限和远端音轨音量。 |
+| 数字人绑定期间用户挂断 | 绑定函数返回后，组件会检查取消状态并清理播放器。确认容器被移除，下一次通话能正常启动。 |
 
-## 在本地复现三种故障
+用自己的测试账号复现两个情况。在 DevTools 禁用缓存并拦截 `*avatar_core_wasm*.wasm`，确认模型加载失败发生在发出通话启动请求前。恢复网络请求后，临时让首帧回调不更新 UI，确认同一通电话能继续听见回复，但画面仍显示等待肖像。每次测试后撤销临时改动。
 
-使用自己的测试账号，每轮结束后撤销临时改动。在 DevTools 中记录网络状态和事件时间，截图时避开会话令牌。
+运行 `npm test -- src/server/avatar.test.ts`，用模拟服务响应验证视频启用条件、发布者 UID 和浏览器收到的字段。再用真实通话验收角色回复、画面和口型。[数字人测试](../../src/server/avatar.test.ts)
 
-| 本地操作 | 预期结果 |
-| --- | --- |
-| 在 DevTools 禁用浏览器缓存，拦截 `*avatar_core_wasm*.wasm`，重新发起视频通话。 | 数字人在发出 `POST /api/call/start` 前准备失败。查看失败的资源请求和响应类型。 |
-| 暂时把 `spatius-video.ts` 的首帧回调改为空函数。 | 订阅远端音频后仍显示等待肖像。画面等待窗口结束后出现提示，同一通话的音频可以继续。 |
-| 在 `await player.attach(client)` 完成后加一小段延迟，绑定函数仍在等待时点击挂断。 | 应用为已启动的会话发出 `POST /api/call/stop`。绑定函数返回后，组件调用清理函数并移除容器。可在 `host.remove()` 加断点，观察界面关闭后的清理。 |
-
-## 验证集成
-
-1. 运行 `npm test -- src/server/avatar.test.ts`，检查视频启用条件、发布者 UID、SDK 配置序列化和浏览器响应字段。测试中的服务商响应使用模拟数据。
-2. 运行 `npm run build`，检查 `dist/client/assets/` 中的两种 WebAssembly 文件。
-3. 使用自己的服务账号在浏览器测一次冷启动、再次通话、慢网、拒绝麦克风，以及绑定过程中挂断。在慢网测试里记录等待肖像是否仍可见、是否出现画面不可用提示，以及迟到的首帧能否清除提示。
-4. 在竖屏和横屏重复画面检查。挂断后确认数字人容器消失，麦克风指示灯熄灭，再次拨号时创建新的播放器。[测试代码](../../src/server/avatar.test.ts)
+想做另一个版本的圣诞老人，可以先改问候语和角色指令，再为它选音色与形象。每改一项就用同一个问题拨一次电话，能直接听出或看出是哪项配置带来的变化。[完整通话流程指南](https://recipes.agora.io/recipes/call-santa-claus)
