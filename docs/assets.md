@@ -32,4 +32,4 @@ Run `node scripts/export-recipe-device-cover.mjs` to reproduce both exports. The
 
 ## Spatius recipe cover
 
-`docs/images/spatius-santa-web-avatar-cover.webp` (1200 × 675) combines the project's generated Santa portrait at `public/images/santa.webp` with an illustrative waveform and the white Spatius wordmark from the [Spatius website](https://www.spatius.ai/). The wordmark identifies the avatar SDK covered in the guide. [Official wordmark asset](https://www.spatius.ai/assets/spatius-combination-white.DDfhzlse.svg)
+`docs/images/spatius-santa-web-avatar-cover.webp` (1200 × 675) frames the hosted video call capture from `docs/images/call-santa-claus.webp` in a phone mockup. A decorative waveform sits beside the phone, and the official Spatius wordmark appears in the lower-right corner. [Official wordmark asset](https://www.spatius.ai/assets/spatius-combination-white.DDfhzlse.svg)
