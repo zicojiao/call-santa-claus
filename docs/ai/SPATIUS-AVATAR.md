@@ -1,4 +1,4 @@
-# Build a Talking Santa Avatar with Agora Conversational AI and Spatius
+# Render a Santa Avatar in the Browser with Spatius and Agora
 
 **English** · [简体中文](SPATIUS-AVATAR.zh-CN.md)
 

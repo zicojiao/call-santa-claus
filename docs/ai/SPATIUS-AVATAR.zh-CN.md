@@ -1,4 +1,4 @@
-# 用 Agora Conversational AI 和 Spatius 做一个会对话的圣诞老人数字人
+# 用 Spatius 和 Agora 在浏览器里渲染圣诞老人
 
 [English](SPATIUS-AVATAR.md) · **简体中文**
 
