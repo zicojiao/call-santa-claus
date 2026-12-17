@@ -1,10 +1,12 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import { Video, VideoOff } from 'lucide-react';
 import { LocalCamera } from '../lib/local-camera';
 
-export function LocalCameraPreview() {
+export function LocalCameraPreview({ controls }: { controls: HTMLElement }) {
   const { t } = useTranslation();
+  const descriptionId = useId();
   const owner = useRef(new LocalCamera());
   const mounted = useRef(true);
   const preview = useRef<HTMLVideoElement>(null);
@@ -34,12 +36,18 @@ export function LocalCameraPreview() {
     } catch { if (mounted.current) setError(true); }
     finally { if (mounted.current) setBusy(false); }
   }
-  return <aside className="local-camera" data-active={!!stream} aria-label={t('video.localPreview')}>
-    {stream && <video ref={preview} autoPlay muted playsInline aria-label={t('video.localPreview')} />}
-    <button className="camera-toggle" disabled={busy} aria-pressed={!!stream} onClick={() => void toggle()} aria-label={t(stream ? 'video.cameraOff' : 'video.cameraOn')}>
-      {stream ? <VideoOff size={18} /> : <Video size={18} />}<span className="call-sr-only">{t(busy ? 'video.cameraWaiting' : stream ? 'video.cameraOff' : 'video.cameraOn')}</span>
-    </button>
-    <small className="call-sr-only">{t('video.onlyYou')}</small>
-    {error && <p role="status">{t('video.cameraError')}</p>}
-  </aside>;
+  return <>
+    {(stream || error) && <aside className="local-camera" aria-label={t('video.localPreview')}>
+      {stream && <video ref={preview} autoPlay muted playsInline aria-label={t('video.localPreview')} />}
+      {error && <p role="status">{t('video.cameraError')}</p>}
+    </aside>}
+    {createPortal(<>
+      <button type="button" className="call-action" disabled={busy} aria-pressed={!!stream}
+        onClick={() => void toggle()} aria-label={t(busy ? 'video.cameraWaiting' : stream ? 'video.cameraOff' : 'video.cameraOn')}
+        aria-describedby={descriptionId}>
+        <span className="control-disc">{stream ? <VideoOff aria-hidden="true" /> : <Video aria-hidden="true" />}</span>
+      </button>
+      <span className="call-sr-only" id={descriptionId}>{t('video.onlyYou')}</span>
+    </>, controls)}
+  </>;
 }

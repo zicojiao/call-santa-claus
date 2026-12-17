@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { prepareCallRingback, SpeechActivity } from './call-audio';
+import { prepareCallRingback, ReceiverAudioLevel, SpeechActivity } from './call-audio';
 function audioFixture() {
   const gain = { gain: { value: 0, cancelScheduledValues: vi.fn(), setValueAtTime: vi.fn(), linearRampToValueAtTime: vi.fn(), setTargetAtTime: vi.fn() }, connect: vi.fn(), disconnect: vi.fn() };
   const oscillators: { frequency: { value: number }; start: ReturnType<typeof vi.fn>; stop: ReturnType<typeof vi.fn>; connect: ReturnType<typeof vi.fn>; disconnect: ReturnType<typeof vi.fn> }[] = [];
@@ -53,4 +53,15 @@ describe('received speech feedback', () => {
     expect(meter.update(NaN, 350)).toBe(false);
     expect(meter.update(0.01, 360)).toBe(false);
   });
+});
+
+it('ignores historical energy, quiet frames and reset counters between spoken phrases', () => {
+  const level = new ReceiverAudioLevel();
+  const speech = new SpeechActivity();
+  expect(level.update(3, 10)).toBe(0);
+  expect(speech.update(level.update(3.01, 10.1), 100)).toBe(true);
+  expect(speech.update(level.update(3.01000001, 10.5), 500)).toBe(false);
+  expect(level.update(3.01000001, 10.5)).toBe(0);
+  expect(level.update(0, 0)).toBe(0);
+  expect(speech.update(level.update(0.003, 0.1), 1000)).toBe(true);
 });

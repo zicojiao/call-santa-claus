@@ -1,0 +1,943 @@
+{
+  "callCredits": {
+    "voice": "音声エージェント",
+    "avatar": "デジタルアバター"
+  },
+  "launch": {
+    "starting": "Call Santa Claus を起動しています",
+    "poweredBy": "Powered by"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "問題が発生しました。もう一度お試しください。",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "メインナビゲーション",
+    "aDirectLineToTheNorthPole": "北極への直通電話",
+    "available": "利用可能",
+    "closeDialog": "ダイアログを閉じる",
+    "navCalls": "通話",
+    "navMinutes": "通話時間",
+    "navSettings": "設定",
+    "skipToContent": "本文へスキップ",
+    "settingsNotStored": "変更はこの訪問中は有効ですが、このブラウザで設定を保存または削除できませんでした。サイトのストレージを許可して、もう一度お試しください。",
+    "tryAgain": "もう一度試す",
+    "requestTimedOut": "時間がかかりすぎています。接続を確認して、もう一度お試しください。",
+    "networkUnavailable": "オフラインのようです。インターネットに再接続してから、もう一度お試しください。",
+    "close": "閉じる",
+    "websiteLanguage": "言語"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "北極に電話をかけています…",
+    "connectedToTheNorthPole": "北極につながりました",
+    "audioCouldNotStartPleaseEndThe": "通話の音声を再生できませんでした。音声を確認して、もう一度かけてください。",
+    "theConnectionWasLostPleaseTryAgain": "北極との回線が切れました。もう一度かけられます。",
+    "theNorthPoleConnectionHadAProblem": "北極との接続に問題が発生しました。別の通話をお試しください。",
+    "waitingForAMerryHello": "北極の応答を待っています…",
+    "yourCallHasEnded": "通話が終了しました。",
+    "theCallHasEnded": "通話が終了しました。",
+    "thankYouForALittleChristmasMagic": "ちょっとしたクリスマスの魔法をありがとう。",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "マイクへのアクセスを許可してから、もう一度お試しください。",
+    "weCouldntConnectThisCallCheckYour": "通話をつなげませんでした。マイクと接続を確認して、もう一度お試しください。",
+    "microphoneControlFailedPleaseEndTheCall": "マイクの操作に失敗しました。通話を終了してください。",
+    "liveVoice": "ライブ音声",
+    "sayHelloTheyreListening": "こんにちはと言ってみよう！ちゃんと聞いているよ。",
+    "yourMicrophoneConnectsSecurely": "マイクは安全に接続されます。",
+    "unmuteMicrophone": "マイクのミュートを解除",
+    "muteMicrophone": "マイクをミュート",
+    "endCall": "通話を終了",
+    "yourMicrophoneIsMuted": "マイクがミュートになっています。",
+    "aiVoiceConversation": "AI との音声会話",
+    "connecting": "接続中",
+    "playAudio": "聞こえない？音声を再生",
+    "preparingMicrophone": "マイクを準備しています…",
+    "microphoneDenied": "マイクへのアクセスがブロックされています。ブラウザのサイト設定でマイクを許可してから、もう一度お試しください。",
+    "microphoneMissing": "マイクが見つかりません。マイクを接続するか、マイク付きのデバイスをお使いください。",
+    "microphoneBusy": "マイクが使用中か利用できません。マイクを使っている他のアプリを閉じて、もう一度お試しください。",
+    "browserUnsupported": "音声通話には、マイクを使える対応ブラウザが必要です。Safari、Chrome、Edge でこのサイトを開いてください。",
+    "connectionTimeout": "北極につながりませんでした。もう一度かけてください。",
+    "permissionHelp": "ブラウザに確認されたら「許可」を選んでマイクを使ってください。いつでもキャンセルできます。",
+    "thinking": "{{name}}が考えています…",
+    "speaking": "{{name}}が話しています",
+    "listening": "{{name}}が聞いています",
+    "you": "あなた",
+    "timeLeft": "この通話の残り時間",
+    "lastThirtySeconds": "残り約30秒。最後のクリスマスのお願いをどうぞ！",
+    "callStopped": "通話停止",
+    "ending": "通話を終了しています…",
+    "backToFriends": "閉じる",
+    "cancelCall": "通話をキャンセル",
+    "interruptHint": "話しかけるか「応答を中断」をタップすると、返事を止められます。ヘッドホンを使うとエコーを抑えられます。",
+    "captions": "ライブ会話の字幕",
+    "transcribing": "聞いています…",
+    "interrupted": "中断しました",
+    "stopSpeaking": "応答を中断",
+    "interrupting": "停止しています…",
+    "interruptFailed": "うまくいきませんでした。もう一度試すか、話しかけて割り込んでください。",
+    "mute": "ミュート",
+    "unmute": "ミュート解除",
+    "muteRinging": "呼び出し音をミュート",
+    "unmuteRinging": "呼び出し音のミュートを解除",
+    "audioBlocked": "タップして通話を聞く",
+    "noFirstAudio": "北極の声が聞こえませんでした。もう一度かけてください。",
+    "noReply": "北極の回線が静かになりました。もう一度かけてください。",
+    "playbackTimedOut": "音声がブロックされたままだったため、通話を停止しました。ブラウザの音声設定を確認してから、もう一度お試しください。",
+    "replyDelayed": "北極からの返事を待っています…",
+    "failureUsage": "使用時間：{{time}}。",
+    "failurePending": "このデバイスでの通話は停止しました。使用時間を確認中です。",
+    "northPole": "北極",
+    "more": "その他",
+    "captionsButton": "字幕",
+    "reconnecting": "北極に再接続しています…",
+    "microphoneDisconnected": "マイクの接続が切れました。もう一度接続してから、お試しください。",
+    "callAgain": "もう一度かける"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "話している間、AI で動くサンタを最大2分間見られます。カメラは初期設定でオフです。通話中にプライベートなセルフプレビューをオンにでき、見えるのはあなただけです。",
+    "findYourChristmasFriend": "クリスマスのお友だちを見つけよう",
+    "meetYourChristmasFriends": "サンタクロースと北極のなかまたちとお話ししよう",
+    "readyToChat": "おしゃべりの準備OK",
+    "aChristmasClassic": "定番のクリスマス",
+    "cozyConversations": "ほっこりおしゃべり",
+    "aLittleAdventure": "ちいさな冒険",
+    "youreInOnTheMagic": "いっしょにかんたん準備",
+    "yourFavoriteCharactersReadyToChat": "よければ名前やクリスマスのお願いを入れてください。入力は任意です。",
+    "realConversationLittleWonders": "本当の会話、ちいさな驚き",
+    "aiVoiceCharactersWhoListenAndRespond": "話を聞いて答えてくれる AI 音声キャラクター。",
+    "personalizeYourCalls": "通話をパーソナライズ",
+    "yourMicrophoneIsNeededNoCameraIs": "お子さまがリラックスできるようにし、声が届く距離にデバイスを置いてください。通話にはマイクを使います。カメラのセルフプレビュー（任意）はビデオ通話中のみ利用でき、お使いのデバイスの中だけで表示されます。",
+    "characterArtworkIsAnIllustrationThisIs": "AI キャラクターとイラストの肖像によるライブ会話です。ビデオ通話ではありません。",
+    "startOurCall": "通話をはじめる",
+    "aCallIsAlreadyActiveItWill": "すでに通話中です。切断後まもなく解除されます。",
+    "viewYourMinutes": "通話時間を見る",
+    "callCharacter": "{{name}}に電話する",
+    "callingCharacter": "{{name}}に電話をかけています",
+    "helloCharacter": "{{name}}に電話する",
+    "personalizedFor": "{{names}}へ。",
+    "heroTitle": "サンタクロースに電話して<lineBreak/><emphasis>クリスマスの魔法を。</emphasis>",
+    "northPoleSeal": "<bold>北極</bold><lineBreak/>より",
+    "portraitButton": "{{label}} — {{name}}に電話する",
+    "callAllowance": "最大{{time}}",
+    "responseHint": "お子さまのペースで答えさせてあげてください。短い答えでも大丈夫、途中で話しかけてもOKです。",
+    "headphoneHint": "音声を確認して、そばにいてください。エコーが聞こえたら、スピーカーの音量を下げるかヘッドホンを使ってください。",
+    "checkingMinutes": "通話時間を確認しています…",
+    "notEnoughMinutes": "通話をはじめるには15秒以上の残り時間が必要です。追加の通話時間はまだ提供していません。",
+    "afterCallTitle": "{{name}}とのひととき",
+    "afterCallThanks": "北極からのちいさな思い出。お子さまの感想を聞いてみてください。",
+    "limitReached": "この通話の時間が終わりました。クリスマスの魔法をありがとう。",
+    "timeUsed": "使用した通話時間",
+    "estimatedTime": "推定通話時間",
+    "settlementPending": "このデバイスでの通話は停止しました。最終残高はまだ確認できていません。再接続後に「通話時間」を確認してください。",
+    "browserBalance": "残りの通話時間と最近の通話は、このブラウザの「通話時間」タブで確認できます。",
+    "tryVoiceCall": "音声通話を試す",
+    "callAgain": "もう一度かける",
+    "heroCallSanta": "お子さまのためにサンタさんへ電話",
+    "familyStepsLabel": "お子さまの通話の準備",
+    "familySteps": [
+      {
+        "title": "自分らしく",
+        "body": "よければ名前やクリスマスのお願いを入れてください。入力は任意です。"
+      },
+      {
+        "title": "落ち着ける場所で",
+        "body": "静かな場所を選び、音声を確認してマイクを許可してください。"
+      },
+      {
+        "title": "あいさつしてみよう",
+        "body": "お子さまがおしゃべりしたり、想像したり、話をさえぎったりする間、そばで見守ってください。"
+      }
+    ],
+    "santaFeature": "お子さまのペースで、やさしい会話を。",
+    "optionalPersonalization": "名前やお願いを追加（任意）",
+    "editPersonalization": "任意の通話情報を編集",
+    "soundCheck": "テスト音を鳴らす",
+    "soundPlaying": "テスト音を再生中…",
+    "soundCheckBefore": "スピーカーのかんたんチェック。マイクも通話時間も使いません。",
+    "soundCheckAfter": "テスト音が聞こえたら準備完了です。聞こえない場合は、音量や出力先を確認してください。",
+    "soundCheckError": "テスト音を再生できませんでした。デバイスの音量を確認して、もう一度お試しください。",
+    "connectedTimeOnly": "通話時間は接続してからカウントされます。",
+    "preflightDisclosure": "AI 音声 · マイクが必要",
+    "noMinutesTitle": "通話時間が足りません",
+    "callsInEnglishNotice": "通話は現在英語のみです。",
+    "signInRequired": "ログインしてサンタさんと通話"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "通話時間の準備ができました。もう少し魔法をお楽しみください！",
+    "timeForALittleWonder": "通話時間",
+    "moreMomentsMoreMagic": "あなたの通話時間",
+    "yourFamilysTimeWithTheNorthPole": "残り時間と過去の通話を確認できます。",
+    "yourCallTime": "あなたの通話時間",
+    "minutesAvailable": "分 利用可能",
+    "onlyConnectedCallTimeIsCounted": "カウントされるのは接続中の時間だけです。",
+    "aLittleMoreTimeTogether": "もう少しいっしょに",
+    "noSubscriptionsJustMoments": "サブスクなし。大切なひとときだけ。",
+    "aFamilyFavorite": "ご家族に人気",
+    "minutes": "分",
+    "addMinutes": "通話時間を追加",
+    "comingSoon": "近日公開",
+    "oneTimePurchase": "買い切り",
+    "minutePacksAreNotOnSaleYet": "通話時間パックはまだ販売していません。無料のウェルカム通話時間をお楽しみください。",
+    "yourLittleMoments": "通話履歴",
+    "yourFirstMemoryIsJustACall": "最初の思い出は、電話一本から。",
+    "freePreviewTitle": "ブラウザごとにウェルカム10分",
+    "freePreviewBody": "ウェルカム通話時間は毎日補充されません。追加の通話時間はまだ販売していません。",
+    "startAnotherCall": "クリスマスのなかまに会う"
+  },
+  "parents": {
+    "makeYourselfAtHome": "どうぞおくつろぎください",
+    "yourCallSettings": "通話をもう少し特別に",
+    "chooseALanguageOrAddOptionalDetails": "ちいさなクリスマスサプライズを準備しましょう。キャラクターに伝えたいことだけを入力してください。",
+    "loadingSettings": "設定を読み込んでいます…",
+    "yourFamilyDetailsAndCallHistoryHave": "ご家族の情報と通話履歴を削除しました。",
+    "pleaseCheckEachNameAndAge3": "名前と年齢（3〜17歳）を確認してください。",
+    "savedTheNorthPoleIsReadyFor": "保存しました。北極はご家族を待っています。",
+    "personalizeYourCalls": "通話をパーソナライズ",
+    "optionalAddUpToFourProfilesOr": "任意です。名前とちょっとした情報があると会話のきっかけになります。何も入力せずに電話することもできます。",
+    "youCanCallWithoutAddingAProfile": "プロフィールを追加しなくても電話できます。",
+    "firstName": "名前",
+    "whatDoTheyGoBy": "なんと呼ばれていますか？",
+    "age": "年齢",
+    "aChristmasWish": "クリスマスのお願い",
+    "optional": "任意",
+    "aToyTrainASnowyAdventure": "おもちゃの電車、雪の冒険…",
+    "somethingToCelebrate": "お祝いしたいこと",
+    "theyHelpedTheirLittleSisterThisWeek": "今週、妹のお手伝いをしました。",
+    "addAChild": "子どもを追加",
+    "makeYourselvesAtHome": "どうぞおくつろぎください",
+    "conversationLanguage": "会話の言語",
+    "callProcessingServices": "通話には Agora、Deepgram、OpenAI、ElevenLabs を使用します。会話に含めてもよい情報だけを入力してください。",
+    "saveSettings": "設定を保存",
+    "youreInControl": "主導権はあなたに。",
+    "theseAreAiStoryCharactersTheyCan": "これらは AI による物語のキャラクターです。まちがえることもあります。いつでも通話を終了できます。",
+    "noCameraRequired": "カメラは不要です。",
+    "noRecordingsSavedByThisApp": "このアプリは録音を保存しません。",
+    "namesAndWishesStayInThisBrowser": "名前やお願いは、通話をはじめるまでこのブラウザに保存されます。",
+    "callDurationAndMinuteBalanceAreSaved": "通話時間と残高はサーバーに保存されます。",
+    "aNoteAboutYourMinutes": "通話時間についてのお知らせ",
+    "yourBalanceBelongsToThisBrowserClearing": "残高はこのブラウザに紐づいています。Cookie を削除したりデバイスを変えたりしても引き継がれません。現在、購入はご利用いただけません。",
+    "clearFamilyData": "家族のデータを削除",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "このブラウザのアカウントから、家族のプロフィール、通話履歴、残りの通話時間を削除します。",
+    "keepMyData": "データを残す",
+    "yesClearIt": "はい、削除します",
+    "childNumber": "子ども{{number}}",
+    "removeChild": "子ども{{number}}を削除",
+    "settingsTitle": "通話の設定",
+    "settingsIntro": "あいさつをもっと特別にするためのちょっとした情報。",
+    "childrenTitle": "子ども",
+    "childrenHint": "任意。最大4人まで追加できます。",
+    "installApp": "ホーム画面に追加",
+    "nameExample": "名前",
+    "wishExample": "おもちゃの電車",
+    "deedExample": "友だちを助けた",
+    "optionalAge": "年齢（任意、3〜17歳）",
+    "unsaved": "未保存の変更があります",
+    "saved": "すべての変更を保存しました",
+    "privacyAndData": "プライバシーとデータ",
+    "localDetails": "情報はこのブラウザに保存され、通話するときだけ AI サービスと共有されます。",
+    "browserBalance": "通話時間はこのブラウザに残ります。このアプリは通話を録音しません。",
+    "leaveTitle": "保存せずに移動しますか？",
+    "leaveHint": "変更はまだ保存されていません。",
+    "keepEditing": "編集を続ける",
+    "discardChanges": "変更を破棄"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — ちいさなクリスマスの魔法",
+    "makeALittleChristmasMagicPersonalizedConversations": "AI サンタとのライブ音声通話で、お子さまにちいさなクリスマスの魔法を。パーソナライズは任意、自然な受け答え、カメラ不要。",
+    "thisPathIsALittleSnowy": "この道は少し雪が積もっているようです。",
+    "backToTheNorthPole": "北極にもどる",
+    "shareAlt": "雪の村の上で、金色の輪の中のサンタがほほえんでいます。",
+    "operatingSystem": "ウェブブラウザ",
+    "browserRequirements": "通話には JavaScript、インターネット接続、マイクの許可が必要です"
+  },
+  "characters": {
+    "santa": {
+      "name": "サンタクロース",
+      "short": "サンタさん",
+      "tag": "お子さまだけのひととき",
+      "description": "おなじみの「ホッホッホー」、クリスマスのお願い、そしてお子さまの想像力のための時間。",
+      "greeting": "サンタさんからあたたかいごあいさつ。お子さまの準備ができたらどうぞ。"
+    },
+    "mrsClaus": {
+      "name": "ミセス・クロース",
+      "short": "ミセス・クロース",
+      "tag": "北極からのあたたかいおもてなし",
+      "description": "ほっこりするお話、クッキーのひみつ、そしてちょっとしたやさしさ。",
+      "greeting": "さあ、お入りなさい。お話ならいつでも大歓迎よ。"
+    },
+    "comet": {
+      "name": "コメット",
+      "short": "コメット",
+      "tag": "新しいトナカイのお友だち",
+      "description": "北極のなかまとそりの冒険、そしてたくさんの笑い声。",
+      "greeting": "トナカイのちいさな冒険に出かけようか？"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "ちょっとごあいさつ",
+      "caption": "すてきなクリスマスのひととき。"
+    },
+    "moments": {
+      "title": "もっとおしゃべり",
+      "caption": "お願いをいくつか。笑顔をもう少し。"
+    },
+    "magic": {
+      "title": "魔法をもっと",
+      "caption": "家族で北極の時間をたっぷりと。"
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "リクエストはこのウェブサイトから行ってください。",
+    "minutePurchasesAreNotAvailableYetYour": "通話時間の購入はまだご利用いただけません。ウェルカム通話時間はすぐに使えます。",
+    "chooseAValidMinutePack": "有効な通話時間パックを選んでください。",
+    "checkoutIsTemporarilyUnavailable": "お支払いは一時的にご利用いただけません。",
+    "purchasesAreUnavailable": "購入はご利用いただけません。",
+    "invalidReceipt": "レシートが無効です。",
+    "paymentHasNotBeenVerifiedPleaseTry": "お支払いはまだ確認されていません。少ししてからもう一度お試しください。",
+    "notFound": "見つかりません",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "サービスは一時的にご利用いただけません。もう一度お試しください。",
+    "todaysCallLimitHasBeenReachedPlease": "このブラウザで今日の通話12回をすべて使いました。残りの通話時間は、上限がリセットされた後も残っています。",
+    "aCallIsAlreadyOpenEndIt": "すでに通話中です。新しい通話をはじめる前に終了してください。",
+    "youNeedMoreCallMinutes": "通話時間が足りません。",
+    "callDoesNotMatchThisBrowser": "この通話はこのブラウザのものではありません。",
+    "pleaseCheckTheFamilyDetailsAndTry": "家族の情報を確認して、もう一度お試しください。",
+    "theNorthPoleCouldNotConnectPlease": "北極に接続できませんでした。もう一度お試しください。通話がつながるまでは通話時間を使いません。",
+    "networkCallLimit": "この共有ネットワークは1日の通話上限に達しました。残りの通話時間は保たれています。リセット時刻以降にもう一度お試しください。",
+    "videoUnavailable": "サンタの映像が届いていません。 もう一度試す",
+    "videoCapacityUnavailable": "サンタのビデオ回線は現在混み合っています。"
+  },
+  "footer": {
+    "privacy": "プライバシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ",
+    "navigation": "お役立ちリンク",
+    "how": "使い方"
+  },
+  "legal": {
+    "updated": "最終更新日：{{date}}",
+    "contactTitle": "お問い合わせ",
+    "contactText": "ご質問やデータに関するご依頼：",
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "description": "Call Santa Claus における通話音声、任意のお子さま情報、ブラウザのストレージ、アクセス解析、データ削除の取り扱いについて。",
+      "intro": "サンタに電話するときの情報の取り扱いについて。",
+      "sections": [
+        {
+          "title": "共有いただく情報",
+          "body": "プロフィールは任意です。名前、年齢、お願い、通話の設定は、通話をはじめるまでこのブラウザに保存されます。通話開始時に、選択した情報が AI サービスと共有されます。住所、学校名、その他の機微な情報は入力しないでください。"
+        },
+        {
+          "title": "音声とビデオ",
+          "body": "通話では、マイクの音声と会話のテキストが通信サービスおよび AI サービスに送信されます。ビデオ通話ではアバターサービスも使用します。カメラは初期設定でオフで、セルフプレビュー（任意）はお使いのデバイスの中だけで表示されます。このアプリは通話の録音や全文の書き起こしを保存しません。各提供事業者は独自の保存方針を適用します。通話を終了すると、マイクとカメラへのアクセスは停止します。"
+        },
+        {
+          "title": "ギフト通話と送信者アカウント",
+          "body": "サンタさんの電話を贈るには、GoogleまたはResendから届く1回限りのメールでログインします。送り主のアカウントとメールアドレスを保存します。ギフトごとに、送り主が入力した内容（子どもの名前、送り主の名前と続柄、話題、短いメッセージ、行事、言語）と、上限・状態を保存します。リンクを持っている人は、リンクのプレビューで子どもの名前と送り主を、ギフトのページでメッセージ全文を見ることができます。内容はリンクの期限切れ（作成から30日後）または送り主がギフトを削除した時点で削除され、アカウントを削除するとそのギフトはすべて削除されます。サンタさんが通話中にあいさつを話すため、音声・AIの提供事業者が内容を処理します。サンタさんに電話をかけたり、サンタさんからの電話に出たりするには、ログインが必要です。送り主にわかるのは、開封されたか、あいさつが再生されたか、通話したかだけで、子どもの会話は伝わりません。 ログイン後に、ウェルカムメールを一度だけお送りします。"
+        },
+        {
+          "title": "保存とセキュリティ",
+          "body": "最長1年有効のセッション Cookie により、このブラウザと通話時間・履歴を紐づけます。サイトの言語を選んだ場合は、設定用の Cookie が最長1年間その言語を記憶します。残高、最大50件の最近の通話記録、通話中のセッション情報を保存します。ホスティングや処理のサービスは、運営に必要な技術データを受け取ります。IP アドレスから算出した値は不正利用の防止に使われます。"
+        },
+        {
+          "title": "ご利用者の選択",
+          "body": "「プライバシーとデータ」で、家族のプロフィール、通話履歴、残り時間の消去や、アカウントとギフトの削除ができます。必要なセキュリティ記録と支払い識別子は個別に保管されます。ブラウザのストレージもクリアできますが、ブラウザ間で議事録は転送されません。分析レポートは別個のものであり、家族のデータを消去しても消去されません。サービスの変更に応じてこのポリシーを更新します。"
+        },
+        {
+          "title": "通話の診断",
+          "body": "サービスの監視やトラブル対応のため、通話の進行状況、流入元の分類、おおよその国や地域を、アクセス制限のある Feishu の運用チャンネルに送信します。ログインしている場合は、通知にアカウント名、このサイトのアカウント ID、確認済みのメールアドレスが含まれることがあります。ゲストの場合は、一時的な訪問番号が表示されることがあります。Do Not Track または Global Privacy Control が有効な場合は、本人情報、流入元、位置情報を省略します。通知には通話音声、文字起こし、子どものプロフィール情報は含まれません。Agora Recipes のリンクがクリックされた際の通知にも、同じアカウント情報が含まれることがあります。"
+        }
+      ]
+    },
+    "terms": {
+      "title": "利用規約",
+      "description": "Call Santa Claus の利用規約：AI との会話、適正な利用、通話時間、サービスの提供状況、プライバシー。",
+      "intro": "Call Santa Claus を利用することで、本規約に同意したものとみなされます。",
+      "sections": [
+        {
+          "title": "体験について",
+          "body": "サンタクロースや他のキャラクターは AI であり、実在の人物ではありません。応答が不正確または不適切な場合があり、専門的な助言、緊急時の支援、プレゼントの約束にはなりません。通話はいつでも終了できます。"
+        },
+        {
+          "title": "適正な利用",
+          "body": "サービスを合法的に利用してください。制限を回避したり、認証情報を悪用したり、通話を中断したり、許可なくコンテンツを共有したりしないでください。大人が歓迎してくれる子供にのみギフトコールを送り、メッセージは親切にしてください。いたずら、侮辱、個人情報は禁止です。自分自身や他人に関する個人情報や機密情報は避けてください。"
+        },
+        {
+          "title": "通話時間と提供状況",
+          "body": "通話時間を消費するのは接続中の時間だけです。通話回数と利用量には上限があります。通話時間はこのブラウザに残り、Cookie の削除やデバイスの変更では引き継がれません。通話時間パックは現在販売していません。通話にはマイクの許可とインターネット接続が必要で、ネットワーク、サービスの混雑、メンテナンスにより中断することがあります。"
+        },
+        {
+          "title": "プライバシーと変更",
+          "body": "データの取り扱いはプライバシーポリシーをご覧ください。リンク先のサイトにはそれぞれのポリシーがあります。機能や本規約は変更されることがあり、上記の日付が最終更新日です。同意いただけない場合はご利用をおやめください。"
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "北極のちょっとした豆知識",
+    "title": "オンラインでサンタに電話する方法",
+    "intro": "話している間、AI で動くサンタを最大2分間見られます。カメラは初期設定でオフです。通話中にプライベートなセルフプレビューをオンにでき、見えるのはあなただけです。",
+    "howTitle": "3ステップでサンタに電話",
+    "steps": [
+      {
+        "title": "ちいさなサプライズを準備",
+        "body": "サンタさんに電話をかけたり、サンタさんからの電話に出たりするには、ログインが必要です。よければ名前やクリスマスのお願いを入れてください。入力は任意です。"
+      },
+      {
+        "title": "いっしょに音声を確認",
+        "body": "静かな場所で、電話をかける前にテスト音を鳴らしてください。確認されたらマイクを許可します。カメラは初期設定でオフで、セルフプレビュー（任意）はお使いのデバイスの中だけで表示されます。"
+      },
+      {
+        "title": "お子さまにあいさつしてもらおう",
+        "body": "お子さまが話している間はそばにいてください。短い答えでも大丈夫、途中で話しかけてもOKです。いつでもミュートや通話の終了ができます。"
+      }
+    ],
+    "faqTitle": "サンタへの電話 よくある質問",
+    "faq": [
+      {
+        "question": "子どもはリアルタイムでサンタと話せますか？",
+        "answer": "AI が演じるキャラクターとのライブ会話であり、人間や本物のサンタではありません。キャラクターは話を聞いて生成音声で答えますが、まちがえることもあります。"
+      },
+      {
+        "question": "無料でサンタに電話できますか？",
+        "answer": "はじめてサービスを使うブラウザには、無料のウェルカム通話時間10分が付与されます（利用制限あり）。ページに戻っても残高は補充されません。追加の通話時間パックは現在販売していません。"
+      },
+      {
+        "question": "サンタの電話番号は必要ですか？",
+        "answer": "いいえ。マイクとインターネット接続を使って、このブラウザから通話をはじめられます。このサイトは電話番号を提供せず、通常の電話もかけません。通常のインターネット通信料がかかる場合があります。"
+      },
+      {
+        "question": "サンタとのビデオ通話や FaceTime ですか？",
+        "answer": "話している間、AI で動くサンタを最大2分間見られます。カメラは初期設定でオフです。通話中にプライベートなセルフプレビューをオンにでき、見えるのはあなただけです。"
+      },
+      {
+        "question": "アプリをダウンロードせずにオンラインでサンタに電話できますか？",
+        "answer": "はい。対応ブラウザでサンタからのギフトリンクを開き、ログインして、電話に出る際にマイクへのアクセスを許可してください。インターネット接続が必要です。アプリのインストールは任意です。"
+      },
+      {
+        "question": "サンタさんはうちの子に電話してくれる？",
+        "answer": "はい、ギフトリンク付きです。ホームページのフォームに記入し、サインインして、リンクを送信します。大人がそれを開けると、子供はサンタからの着信を見て応答し、短い個人的なメッセージを聞きます。このウェブサイトでは電話をかけたり、通話の予約をしたりすることはありません。"
+      },
+      {
+        "question": "サンタさんから子供に電話するにはどうすればいいですか？",
+        "answer": "お子様の名前、送り主の名前と関係性、サンタさんに一言伝えたいこと、用途などを入力します。 Google または電子メールで送信されたリンクでログインし、そのリンクをお子様の大人と共有します。各ギフトには、サンタからの短い個人メッセージと、リンクを開いた全員が共有する 3 分間のライブ チャットが含まれています。最初のギフトリンクは無料です。 もっと多くの子どもたちにサンタのメッセージを届けるために、あなたに届いたメッセージをSNSで紹介していただけませんか。お子さんが撮影に乗り気なら、メッセージを見た瞬間の反応もぜひ見せてください。動画の画面内にハッシュタグ #agora を入れてください。 投稿のリンクをお送りください。新しい投稿が1件承認されるごとに、ギフトリンクをさらに3件作成できます。"
+      },
+      {
+        "question": "ギフトリンクを開いたとき、子供には何が見えますか?",
+        "answer": "サンタさんに電話をかけたり、サンタさんからの電話に出たりするには、ログインが必要です。サンタさんからの着信。応答した後、サンタは名前を言い、誰が電話をかけてきたのかを述べ、短いメッセージを共有します。音声が利用可能な場合、子供はギフト言語で AI サンタと話すことができます。送り主にわかるのは、開封されたか、あいさつが再生されたか、通話したかだけで、子どもの会話は伝わりません。"
+      },
+      {
+        "question": "サンタとの通話はどれくらいできますか？",
+        "answer": "話している間、AI で動くサンタを最大2分間見られます。カメラは初期設定でオフです。通話中にプライベートなセルフプレビューをオンにでき、見えるのはあなただけです。 通話時間は接続してからカウントされます。"
+      },
+      {
+        "question": "サンタとの通話をパーソナライズできますか？",
+        "answer": "はい。名前、年齢、お願い、よい行いを任意で入力すると、会話がパーソナライズされます。何も入力せずに電話することもできます。機微な情報は入力しないでください。"
+      },
+      {
+        "question": "サンタとは何語で話せますか？",
+        "answer": "通話は現在英語のみです。"
+      },
+      {
+        "question": "サンタとの通話は録音されますか？",
+        "answer": "このアプリは、音声の録音や会話の全文書き起こしをアカウントに保存しません。ライブ音声と会話のテキストは通信サービスと AI サービスで処理されます。ブラウザのストレージ、通話記録、処理についてはプライバシーポリシーをご覧ください。"
+      },
+      {
+        "question": "サンタとの通話がうまくいかないのはなぜですか？",
+        "answer": "マイクの許可、音声の出力先、インターネット接続を確認してください。準備画面には利用可能な通話時間と1日の通話回数が表示されます。すでに通話中の場合は終了してからやり直してください。エラーメッセージの案内に従ってください。1日の上限に達した場合は、表示されたリセット時刻まで待つ必要がある場合があります。"
+      },
+      {
+        "question": "他のデバイスやオフラインで通話時間を使えますか？",
+        "answer": "音声通話にはインターネット接続が必要です。インストールしたアプリはオフラインのヘルプページを表示できますが、オフラインで通話はできません。通話時間の残高はこのブラウザのセッションに紐づいており、デバイス間で自動的に引き継がれません。"
+      }
+    ],
+    "helpTitle": "サンタとの通話のヘルプ",
+    "helpBody": "マイクがブロックされている場合は、ブラウザのサイト設定でアクセスを許可してから、もう一度お試しください。インターネット接続を確認し、重複している通話を閉じ、エコーが聞こえる場合はヘッドホンを使ってください。",
+    "contact": "お問い合わせ",
+    "learnMore": "使い方とよくある質問",
+    "shortFaq": "サンタへの電話についての質問",
+    "allQuestions": "サンタへの電話ガイドとよくある質問をすべて読む",
+    "backToCalls": "オンラインでサンタに電話する"
+  },
+  "offline": {
+    "title": "北極に少し届かないようです。",
+    "description": "オフラインのようです。インターネットに接続して、音声通話をはじめるかサイトを再読み込みしてください。",
+    "privacy": "通話、プロフィール情報、通話時間の残高はオフラインキャッシュに保存されません。",
+    "retry": "もう一度試す",
+    "pageTitle": "オフライン — Call Santa Claus",
+    "home": "北極にもどる",
+    "online": "オンラインにもどりました。準備ができたらもう一度お試しください。"
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "オープンソース",
+    "title": "Agora Recipes でオープンソース公開中",
+    "body": "自分でも作ってみませんか？ Agora Recipes のオープンソースのサンプルとステップごとのガイドで、友だちや子ども向けのクリスマス音声おもちゃを作って公開できます。",
+    "cta": "自分で作る",
+    "newTab": "新しいタブで開きます。",
+    "headerLabel": "<brand/> Recipes でオープンソース公開中",
+    "capacityBody": "このプロジェクトはオープンソースです。Agora Recipes で自分だけのサンタ電話アプリを作れます。",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "北極より愛をこめて。"
+  },
+  "feedback": {
+    "notifications": "通知",
+    "dismiss": "通知を閉じる",
+    "offlineTitle": "オフラインです",
+    "offlineBody": "通話にはインターネット接続が必要です。再接続してから、もう一度お試しください。",
+    "onlineTitle": "オンラインにもどりました",
+    "onlineBody": "接続が復旧しました。もう一度通話をお試しいただけます。",
+    "actionFailed": "うまくいきませんでした",
+    "checkDetails": "入力内容を確認してください",
+    "settingsSaved": "設定を保存しました",
+    "dataCleared": "データを削除しました",
+    "accountFailed": "通話残高を読み込めませんでした",
+    "progressNotSaved": "進行状況を保存できませんでした",
+    "dailyLimitTitle": "今日の通話回数を使い切りました",
+    "resetsAt": "{{time}}に再び利用できます。",
+    "callsRemaining_other": "1日の上限：残り{{count}}回。利用可能な通話時間も必要です。",
+    "networkRemaining_other": "共有ネットワークの上限：今日は残り{{count}}回。利用可能な通話時間も必要です。",
+    "callFailed": "通話を続けられませんでした",
+    "tryAgainHint": "接続を確認してから、もう一度お試しください。",
+    "noRetryHint": "残りの通話時間は「通話時間」で確認できます。",
+    "audioNeedsTap": "タップしてキャラクターの声を聞く",
+    "audioNeedsTapBody": "ブラウザが音声の再生を一時停止しました。通話画面の音声再生ボタンを使ってください。",
+    "interruptFailed": "応答を止められませんでした",
+    "micFailed": "マイクを切り替えられませんでした",
+    "settlementPending": "通話時間を更新しています",
+    "checkingAvailability": "通話できるか確認しています…",
+    "preparingCall": "通話を準備しています…",
+    "callDownloadFailed": "通話を準備できませんでした。接続を確認して、ページを再読み込みしてください。",
+    "reloadPage": "ページを再読み込み",
+    "dailyPolicy": "ブラウザごとに1日最大12回まで接続できます。共有ネットワークごとの上限もあります。接続に失敗した場合は回数に含まれません。",
+    "videoCapacityTitle": "サンタのビデオ回線が混み合っています"
+  },
+  "preparation": {
+    "personalize": "名前やお願いを追加（任意）",
+    "scope": "参加する人を選ぶか、名前とお願いを追加してください。ここでの変更はこの通話だけに適用され、保存した設定は変わりません。",
+    "who": "この通話に参加するのは？",
+    "nameHint": "名前を入れるか、この人を外すと、その情報なしで電話できます。",
+    "selected_zero": "名前は選ばれていません — このまま電話できます。",
+    "selected_other": "この通話に{{count}}人を選択しました。",
+    "tips": "通話のヒント"
+  },
+  "video": {
+    "choose": "通話の種類",
+    "voiceShort": "音声",
+    "videoShort": "ビデオ",
+    "voice": "音声通話",
+    "video": "ビデオ通話",
+    "start": "ビデオ通話をはじめる",
+    "disclosure": "AI サンタ · ライブアニメーション映像",
+    "explanation": "話している間、AI で動くサンタを最大2分間見られます。カメラは初期設定でオフです。通話中にプライベートなセルフプレビューをオンにでき、見えるのはあなただけです。",
+    "pictureUnavailable": "サンタの映像が届いていません。",
+    "unavailable": "サンタの映像が届いていません。 もう一度試す",
+    "localPreview": "プライベートなカメラプレビュー",
+    "cameraOn": "カメラ オン",
+    "cameraOff": "カメラ オフ",
+    "cameraWaiting": "起動中…",
+    "onlyYou": "あなたのデバイスだけ",
+    "cameraError": "カメラを利用できません。ブラウザでカメラへのアクセスを許可してから、もう一度お試しください。会話はそのまま続けられます。",
+    "focusSanta": "サンタにズーム",
+    "fullScene": "全体を表示",
+    "preflightDisclosure": "AI ビデオ · マイクが必要 · カメラは初期設定でオフ"
+  },
+  "pwa": {
+    "title": "北極にもう少し近づこう",
+    "description": "Call Santa をホーム画面に追加しましょう。ワンタップで開いて、アプリのような全画面で楽しめます。",
+    "install": "ホーム画面に追加",
+    "installedTitle": "北極アプリの準備ができました",
+    "installedDescription": "ホーム画面から Call Santa を開いてください。通話にはインターネット接続が必要です。",
+    "close": "インストールガイドを閉じる",
+    "done": "OK",
+    "offline": "オフラインです。通話にはインターネット接続が必要です。",
+    "updateTitle": "Call Santa の新しいバージョンの準備ができました。",
+    "updateAfterCall": "通話が終わると、アプリが自動で更新されます。",
+    "updateAfterSave": "変更を保存すると、アプリが自動で更新されます。",
+    "browserNote": "インストールの選択肢が表示されない場合は、iPhone の Safari か Android の Chrome でこのサイトを開いてください。インストールは任意で、そのままサイトを使い続けられます。",
+    "balanceNote": "通話には引き続きインターネットが必要です。インストールしても通話時間は増えません。ブラウザによっては、インストールしたアプリの残高や設定がサイトとは別になります。",
+    "steps": {
+      "ios": [
+        "ブラウザの共有メニューを開きます。",
+        "「ホーム画面に追加」を選びます。「Web アプリとして開く」が表示されたらオンにします。",
+        "「追加」をタップし、ホーム画面から Call Santa を開きます。"
+      ],
+      "android": [
+        "ブラウザのメニューを開きます。",
+        "「アプリをインストール」または「ホーム画面に追加」を選び、案内に従います。",
+        "ホーム画面から Call Santa を開きます。"
+      ],
+      "desktop": [
+        "ブラウザのアドレスバーかメニューで「インストール」を探します。",
+        "「インストール」を選び、ブラウザの案内に従います。",
+        "アプリ一覧から Call Santa を開きます。ブラウザにインストールの選択肢がない場合は、このサイトをそのままお使いください。"
+      ]
+    },
+    "later": "あとで",
+    "installUnavailable": "ブラウザでインストーラーを開けませんでした。下の手順に従ってください。"
+  },
+  "seo": {
+    "home": {
+      "title": "サンタと無料でビデオ通話 · サンタからの電話を贈る",
+      "description": "メッセージまたは WhatsApp でお子様の大人と共有します。 子供は応答し、サンタが自分の名前を言うのを聞いて、ライブチャットができるようになります。",
+      "shareTitle": "サンタからのビデオ通話を贈ろう",
+      "shareImageTitle": "サンタからのビデオ通話",
+      "shareImageCta": "サンタの通話を贈る",
+      "shareDescription": "ギフトリンクをシェアすると、サンタがお子さまの名前を呼び、誰からのサプライズかを伝えて、ビデオ通話でおしゃべりします。"
+    },
+    "how": {
+      "title": "サンタさんに電話する方法 — 無料時間・設定・よくある質問",
+      "description": "話している間、AI で動くサンタを最大2分間見られます。カメラは初期設定でオフです。通話中にプライベートなセルフプレビューをオンにでき、見えるのはあなただけです。"
+    },
+    "minutes": {
+      "title": "通話時間 — Call Santa Claus",
+      "description": "このブラウザの残り通話時間と最近のクリスマスの会話を確認できます。通話時間の購入は現在できません。"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー — Call Santa Claus",
+      "description": "Call Santa Claus が通話音声、お子さまの任意の情報、ブラウザの保存データ、アクセス解析、データ削除をどう扱うかを説明します。"
+    },
+    "terms": {
+      "title": "利用規約 — Call Santa Claus",
+      "description": "Call Santa Claus の利用規約：AIとの会話、公正な利用、通話時間、サービスの提供状況、プライバシー。"
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "サンタからの電話が待っています — サンタクロースに電話してください",
+      "description": "誰かがサンタさんからの電話を準備していました。子供がサンタさんの挨拶を聞く準備ができたら、それを開けてください。",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "Facebook、Instagram、YouTube、TikTokなどのSNSで公開した投稿のリンクを貼り付けてください。",
+      "morePlatforms": "その他のプラットフォームの例",
+      "url": "投稿リンク",
+      "submit": "審査を申し込む",
+      "submitting": "送信中…",
+      "pending": "投稿を審査中です",
+      "sent": "審査が終わりましたら、ご登録のメールアドレスに結果をお送りします。",
+      "invalid": "投稿の有効なHTTPSリンクを入力してください。",
+      "title": "最初のギフトリンクは無料です。",
+      "reward": "投稿のリンクをお送りください。新しい投稿が1件承認されるごとに、ギフトリンクをさらに3件作成できます。",
+      "instructions": "もっと多くの子どもたちにサンタのメッセージを届けるために、あなたに届いたメッセージをSNSで紹介していただけませんか。お子さんが撮影に乗り気なら、メッセージを見た瞬間の反応もぜひ見せてください。動画の画面内にハッシュタグ #agora を入れてください。"
+    },
+    "home": {
+      "title": "お子さまに贈る、<lineBreak/><emphasis>サンタとの無料ビデオ通話。</emphasis>",
+      "mobileIntro": "サンタさんがお子さまの名前を呼んでごあいさつ。",
+      "body": "メッセージまたは WhatsApp でお子様の大人と共有します。 子供は応答し、サンタが自分の名前を言うのを聞いて、ライブチャットができるようになります。",
+      "callNow": "今すぐ無料でサンタに電話",
+      "sendCta": "サンタからの電話を贈る",
+      "disclosure": "AI サンタ · 10 分間の無料ウェルカム · 制限が適用されます",
+      "stepsLabel": "サンタさんからの電話の仕組み",
+      "steps": [
+        {
+          "title": "サンタさんにちょっと教えて",
+          "body": "お子様の名前、出身地、および言及すべきことが 1 つあります。"
+        },
+        {
+          "title": "リンクを送信する",
+          "body": "メッセージまたは WhatsApp でお子様の大人と共有します。"
+        },
+        {
+          "title": "サンタが呼ぶ",
+          "body": "子供は応答し、サンタが自分の名前を言うのを聞いて、ライブチャットができるようになります。"
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "北極からの贈り物",
+      "title": "サンタからの電話を贈る",
+      "intro": "サンタさんは子供の名前を言い、あなたについて言及し、ちょっとしたメッセージを付け加えます。お子様の成人に送信するためのリンクを取得します。",
+      "name": "お子様の名前",
+      "namePlaceholder": "リリー",
+      "from": "送信者の名前またはニックネーム",
+      "fromPlaceholder": "メイおばあちゃん",
+      "topic": "サンタに何を話してほしいですか？",
+      "topics": {
+        "wish": "クリスマスの願いごと",
+        "proud": "がんばったこと",
+        "cheer": "応援のことば"
+      },
+      "detail": {
+        "wish": "ほしいもの",
+        "proud": "がんばったこと",
+        "cheer": "伝えたいことば"
+      },
+      "detailPlaceholder": {
+        "wish": "赤い自転車",
+        "proud": "家の手伝い",
+        "cheer": "私たちはあなたを信じています！"
+      },
+      "occasion": "機会",
+      "occasions": {
+        "christmas": "クリスマス",
+        "birthday": "誕生日",
+        "hello": "ただ挨拶するために"
+      },
+      "language": "言語",
+      "languageHint": "挨拶とギフトのライブ通話の言語を選択します。",
+      "rules": "サンタさんがこの言葉を子供たちに読み聞かせるので、優しく伝えてあげてください。リンク、電話番号、住所はありません。",
+      "preview": "サンタの言葉をプレビューする",
+      "previewNote": "音声が利用できない場合、子供はこのメッセージを読むことができます。",
+      "create": "リンクを作成する",
+      "creating": "それをまとめると…",
+      "signInTitle": "ギフトを送信するにはサインインしてください",
+      "signInBody": "サンタさんは、だれからの贈り物かを知りたいだけです。無料で、入力した内容はそのまま残ります。",
+      "signInGoogle": "Google で続ける",
+      "signInUnavailable": "現在サインインは利用できません。後でもう一度試してください。",
+      "signingIn": "Googleを開いて…",
+      "signedInAs": "{{email}}としてサインインしています",
+      "signOut": "サインアウト",
+      "freeAllowance": "最初のギフトリンクは無料です。",
+      "allowance": "利用できるギフトリンク · {{remaining}}",
+      "cancel": "今はしない",
+      "email": "メールアドレス",
+      "emailSent": "{{email}} にログインリンクを送りました。1回だけ、15分間有効です。",
+      "relation": "子供との関係",
+      "relationPlaceholder": "祖母",
+      "bengaliHint": "ベンガル語の挨拶が書かれています。オプションのライブ通話は英語です。",
+      "storageNeeded": "ログイン中に入力内容を保存するため、ブラウザーのストレージを許可してください。",
+      "stepFor": "だれに？",
+      "stepFrom": "だれから？",
+      "stepMessage": "サンタに何を話してもらう？",
+      "relations": {
+        "grandma": "おばあちゃん",
+        "grandpa": "おじいちゃん",
+        "mom": "ママ",
+        "dad": "パパ",
+        "aunt": "おばさん",
+        "uncle": "おじさん",
+        "other": "その他"
+      },
+      "relationCustom": "関係（自由入力）",
+      "more": "その他の設定",
+      "previewTitle": "サンタはこう話します",
+      "previewSample": "入力するまでは例の名前を表示しています。",
+      "submitNote": "無料です。リンク作成の前にログインします。入力内容はそのまま残ります。",
+      "emailPlaceholder": "you@example.com",
+      "emailSentTitle": "メールを確認してください",
+      "resendIn": "{{seconds}}秒後に再送できます",
+      "resend": "リンクを再送",
+      "changeEmail": "別のメールを使う",
+      "orEmail": "またはメールで続ける",
+      "emailSend": "リンクを送信",
+      "sending": "送信中…",
+      "emailRequired": "先にメールアドレスを入力してください。",
+      "signInFinePrint": "ログイン後に、ウェルカムメールを一度だけお送りします。",
+      "googleCancelled": "Google でのログインが完了しませんでした。もう一度試すか、メールをご利用ください。"
+    },
+    "ready": {
+      "title": "ギフトリンクができました",
+      "copy": "リンクをコピー",
+      "copied": "リンクがコピーされました",
+      "linkLabel": "ギフトリンク",
+      "open": "サンタの動画をプレビュー",
+      "another": "別のものを送信する",
+      "voiceLater": "現在、サンタの声は利用できないため、子供にはサンタの書かれたメッセージが表示されます。",
+      "liveUnavailable": "プレゼント用のライブチャットは本日いっぱいです。その子は今でもサンタさんからのメッセージを受け取ります。",
+      "sendTo": "{{name}}さんのおうちの人に送りましょう",
+      "previewCaption": "相手にはこう見えます",
+      "shareNative": "共有…",
+      "sendWith": "送る方法",
+      "orChooseApp": "またはアプリを選ぶ",
+      "moreApps": "ほかのアプリ",
+      "fewerApps": "閉じる",
+      "qrLabel": "{{app}}用のギフトリンクのQRコード",
+      "qrTitle": "{{app}}で読み取る",
+      "qrBody": "{{app}}を開いてこのコードを読み取り、ページをトークに転送してください。",
+      "copyMessage": "メッセージとリンクをコピー",
+      "copiedFor": "メッセージとリンクをコピーしました。{{app}}に貼り付けてください。",
+      "openApp": "{{app}}を開く",
+      "message": "メッセージ",
+      "editMessage": "編集",
+      "resetMessage": "元に戻す",
+      "messageHint": "リンクは最後に追加されます。",
+      "worksUntil": "{{date}}まで有効",
+      "liveIncluded": "ライブ通話{{minutes}}分つき",
+      "stored": "名前はそれまで保存されます。いつでも削除できます。"
+    },
+    "share": {
+      "sender": "{{name}}{{relation}}",
+      "message": "🎅 {{name}}へ。サンタさんから、あなただけにメッセージが届いたよ！ ビデオ通話を開いて聞いてみてね。{{sender}}より",
+      "emailSubject": "サンタさんから{{name}}へのメッセージ",
+      "emailTips": "リンクを開き、音をオンにしてログインすると通話に出られます。",
+      "emailSignoff": "愛をこめて\n{{sender}}",
+      "ogTitle": "サンタさんから{{name}}へのメッセージ",
+      "ogDescription": "ビデオ通話を開いて、サンタさんの声を聞いてね。",
+      "imageEyebrow": "着信中",
+      "imageTitle": "{{recipient}}にサンタさんから電話だよ！",
+      "imageCta": "タップして出る",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "メッセージ",
+        "email": "メール"
+      }
+    },
+    "mine": {
+      "details": "詳細を見る",
+      "title": "サンタさんからの電話",
+      "empty": "送ったギフトはここに表示されます。",
+      "unnamed": "サンタコール",
+      "forName": "{{name}}用",
+      "sent": "{{date}}を送信しました",
+      "opened": "開いた",
+      "played": "メッセージが聞こえました",
+      "called": "ライブチャット",
+      "waiting": "まだ開けていません",
+      "expired": "期限切れ",
+      "minutesLeft": "{{time}} ライブチャット終了",
+      "storedNames": "名前とメッセージは、各リンクの有効期限が切れると削除されます。早く消したい場合はギフトを削除してください。",
+      "deleted": "ギフトを削除しました。リンクはもう使えません。",
+      "deleteFailed": "削除できませんでした。もう一度お試しください。",
+      "delete": "削除",
+      "deleteFor": "{{name}}さんへのギフトを削除",
+      "deleteConfirm": "このギフトを削除しますか？リンクは使えなくなります。"
+    },
+    "blessing": {
+      "listenRecording": "録音を聞く",
+      "audioPlay": "録音を再生",
+      "audioPause": "録音を一時停止",
+      "audioProgress": "再生位置",
+      "shareLink": "このリンクを共有",
+      "prompt": "サンタさんからの祝福にひと言添えて、大切な人に届けましょう。",
+      "saveVideo": "動画をダウンロード",
+      "uploadVideo": "ダウンロードした動画を {{app}} に投稿してください。",
+      "callAgain": "もう一度サンタさんと話す",
+      "shareTitle": "サンタさんからクリスマスの祝福が届いたよ！",
+      "shareDescription": "大切な人に、サンタさんからの特別なビデオ通話を贈ろう。",
+      "shareCta": "サンタの通話を贈る",
+      "message": "笑い声とあたたかいハグ、そして北極の小さな魔法でいっぱいのクリスマスになりますように。",
+      "signature": "愛をこめて、サンタより",
+      "exchange": "サンタさんとお話ししたね！",
+      "greeting": "サンタさんから届いた特別なあいさつの記念。",
+      "gift": "サンタさんが特別なクリスマスメッセージを残してくれたよ。",
+      "save": "画像を保存",
+      "share": "メッセージを共有",
+      "copied": "コピーしました。メッセージに貼り付けられます。",
+      "saveFailed": "画像を保存できませんでした。もう一度お試しください。",
+      "shareFailed": "共有できませんでした。画像を保存できます。",
+      "videoPending": "サンタの動画を準備しています…",
+      "videoUnavailable": "現在サンタの動画を表示できません。",
+      "videoShareFailed": "動画を共有できませんでした。ダウンロードできます。",
+      "videoReady": "サンタの動画ができました。"
+    },
+    "receive": {
+      "loading": "サンタさんからの電話を開くと…",
+      "waitingTitle": "{{from}} は {{name}} のためにサンタからの電話を準備しました",
+      "waitingBody": "{{name}}を準備してサウンドを上げてください。ボタンをタップするとサンタさんからの電話が鳴り始めます。",
+      "ring": "サンタさんに電話してもらいましょう",
+      "incoming": "サンタクロース",
+      "incomingStatus": "{{name}} に電話をかけています…",
+      "incomingFrom": "{{from}}からの贈り物",
+      "answer": "電話に出る",
+      "decline": "今ではありません",
+      "preparing": "サンタさんが迎えに来てます…",
+      "playing": "サンタさんが話している",
+      "replay": "もう一度聞いてください",
+      "showText": "サンタさんの言葉を読んでみる",
+      "textOnly": "現在、サンタの声を再生できません。彼のメッセージは次のとおりです。",
+      "talkLive": "サンタさんとライブトーク",
+      "talkLiveIncluded": "このギフトにはライブチャットの{{time}}が含まれています。",
+      "talkLiveOwn": "このギフトのライブ時間がなくなりました。チャットにはこのブラウザの無料通話時間が使用されます。",
+      "liveCapacity": "今日はプレゼント用のライブチャットが満席になりました。明日もう一度試すか、このブラウザの無料時間を使ってサンタさんに電話してください。",
+      "endTitle": "メリークリスマス、{{name}}!",
+      "endBody": "次に何をしたいですか?",
+      "thank": "{{from}}に伝えてください {{name}}はそれを理解しました",
+      "thankText": "{{name}} サンタさんから電話が来ました！ありがとう、{{from}} 🎅",
+      "thankCopied": "メッセージがコピーされました。 {{from}}に貼り付けます。",
+      "sendAnother": "他の子供にサンタさんの電話を送る",
+      "callSanta": "無料の通話時間を使ってサンタに電話してください",
+      "invalidTitle": "このサンタ呼び出しリンクは機能しません",
+      "invalidBody": "リンクの一部が抜けている可能性があります。送信者にもう一度共有するよう依頼するか、自分でサンタさんに電話してください。",
+      "expiredTitle": "このサンタコールは期限切れになりました",
+      "expiredBody": "送信者に新しいリンクを依頼するか、サンタさんに自分で電話してください。",
+      "removedTitle": "このサンタさんの電話は削除されました",
+      "removedBody": "送った人がこのリンクを削除しました。新しいリンクを頼むか、ご自身でサンタさんに電話してください。",
+      "limitedBody": "このネットワークから開かれたリンクが多すぎます。1分ほど待ってから、もう一度開いてください。"
+    },
+    "script": {
+      "hello": "ほほほほ！こんにちは、{{name}}!はるばる北極から呼んでいるサンタクロースです。",
+      "from": "{{from}}から特別な電話をしてほしいと頼まれました。",
+      "senderWithRelation": "{{name}}{{relation}}",
+      "senderName": "{{name}}さん",
+      "occasion": {
+        "christmas": "クリスマスが近づいており、エルフたちは工房で大忙しです。",
+        "birthday": "そして今日はあなたの誕生日だと聞きました！北極の皆さん、お誕生日おめでとうございます。",
+        "hello": "雪の北極から温かいご挨拶を送りたかっただけです。"
+      },
+      "topic": {
+        "wish": "{{from}} は、クリスマスに特別な願いがあると言っています。子どもたちの願いを聞いてあげるのが大好きです！",
+        "wishDetail": "{{from}} は、あなたが {{detail}} を望んでいることを示しています。なんと素晴らしい夢の夢でしょう！",
+        "proud": "{{from}} は今年をとても誇りに思います、そして私も同様です。",
+        "proudDetail": "{{from}} は {{detail}} をとても誇りに思っています。それはエルフたちを歓喜させました！",
+        "cheer": "{{from}} は、あなたがどれだけ愛されているかを知ってもらいたいと思っています。",
+        "cheerDetail": "{{from}} からこれを教えてほしいと頼まれました: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "これからも素敵でいてください、{{name}}。メリークリスマス！",
+        "birthday": "素敵な誕生日をお過ごしください、{{name}}。ほほほほ！",
+        "hello": "輝き続けよ、{{name}}。ほほほほ！"
+      }
+    },
+    "account": {
+      "title": "ギフト送信者のアカウント",
+      "body": "サンタさんに電話をかけたり、サンタさんからの電話に出たりするには、ログインが必要です。メールアドレスと、ギフトごとに入力した内容（子どもの名前、あなたの名前と続柄、話題、短いメッセージ、行事、言語）と状態（開封、メッセージ再生、ライブ通話）を保存します。ギフトの内容は、作成から30日後にリンクの期限が切れたとき、またはギフトを削除したときに削除されます。アカウントを削除すると、すべて削除されます。ログイン用メールはResendから送信します。",
+      "notSignedIn": "サンタさんに電話をかけたり、サンタさんからの電話に出たりするには、ログインが必要です。",
+      "signedInAs": "{{email}}としてサインインしています",
+      "signOut": "サインアウト",
+      "delete": "アカウントを削除する",
+      "deleteConfirm": "アカウント、ギフト、およびそのリンクを削除しますか?",
+      "deleted": "あなたのアカウントは削除されました。",
+      "deleteFailed": "あなたのアカウントを削除できませんでした。もう一度試してください。"
+    },
+    "errors": {
+      "invalid": "このギフトには何かが正しくありません。確認してもう一度お試しください。",
+      "required": "ご記入ください。",
+      "length": "{{max}} 文字までにしてください。",
+      "characters": "名前などの文字のみを使用してください。",
+      "link": "ここではリンクは許可されていません。",
+      "contact": "電話番号、メールアドレス、ユーザー名は省略してください。",
+      "blocked": "サンタさんはそんな事言えないよ親切なことを書いてください。",
+      "tooMany": "現在リクエストが多すぎます。後でもう一度試してください。",
+      "accountLimit": "自分の投稿を送る",
+      "accountSeason": "今シーズンのサンタさんへの呼びかけはすべて完了しました。",
+      "accountDay": "今日のサンタさんへの電話を送りました。明日さらに送っていただけます。",
+      "signIn": "サンタに電話を送信するにはサインインしてください。",
+      "voiceUnavailable": "サンタさんの声は現在利用できません。",
+      "expired": "このサンタ呼び出しリンクは有効期限が切れています。",
+      "removed": "このサンタコールはもう利用できません。",
+      "liveCapacity": "今日はプレゼント用のライブチャットが満席になりました。",
+      "liveBusy": "すでに誰かがこのプレゼントについてサンタさんと話し合っています。数分後にもう一度試してください。",
+      "email": "有効なメールアドレスを入力してください。"
+    },
+    "welcomeEmail": {
+      "subject": "Call Santa Claus へようこそ",
+      "title": "ご家族へ、サンタからのごあいさつ",
+      "body": "最初のギフトリンクは無料です。お子さまの名前と、サンタに話してほしいことを一つ入力してください。リンクを保護者の方に送ると、好きなときに一緒に開けます。"
+    },
+    "email": {
+      "subject": "Your Call サンタ クロースのサインイン リンク",
+      "heading": "Your Call サンタ クロースのサインイン リンク",
+      "body": "ボタンをタップしてサインインします。リンクは 1 回だけ機能し、{{minutes}} 分で期限切れになります。",
+      "button": "サインイン",
+      "ignore": "あなたがこれを求めていない場合は、このメールを無視していただいて大丈夫です。"
+    }
+  }
+}

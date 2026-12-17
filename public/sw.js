@@ -1,10 +1,10 @@
 // Only the public offline page and its logo are cached. API, audio, balances,
 // profiles, HTML navigation responses, and third-party requests are never saved.
-const CACHE = 'santa-offline-v3';
+const CACHE = 'santa-offline-v5';
 const OFFLINE = '/offline.html';
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([OFFLINE, '/brand/icon-128.png'])));
-  // No skipWaiting: an update must not replace a worker during an active call.
+  // A page requests activation at a safe point. Each tab independently decides when to reload.
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
@@ -17,11 +17,9 @@ self.addEventListener('message', event => {
   if (event.data?.type !== 'APPLY_UPDATE' || !event.source?.id) return;
   event.waitUntil((async () => {
     const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
-    // Do not let one tab activate an update over another tab's call or form.
-    if (windows.length !== 1 || windows[0].id !== event.source.id) {
-      event.ports[0]?.postMessage({ type: 'UPDATE_BLOCKED' });
-      return;
-    }
+    // This worker only intercepts navigation and a public image. Activation
+    // does not navigate other clients or touch their calls or drafts.
+    if (!windows.some(client => client.id === event.source.id)) return;
     await self.skipWaiting();
   })());
 });

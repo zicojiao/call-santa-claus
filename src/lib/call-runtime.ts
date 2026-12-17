@@ -10,3 +10,12 @@ export function microphoneErrorKey(error: unknown) {
   if (/NotReadable|TRACK_START|DEVICE_IN_USE/i.test(detail)) return 'voice.microphoneBusy';
   return 'voice.weCouldntConnectThisCallCheckYour';
 }
+
+export function microphoneErrorReason(error: unknown) {
+  switch (microphoneErrorKey(error)) {
+    case 'voice.microphoneDenied': return 'permission';
+    case 'voice.microphoneMissing':
+    case 'voice.microphoneBusy': return 'device';
+    default: return undefined;
+  }
+}

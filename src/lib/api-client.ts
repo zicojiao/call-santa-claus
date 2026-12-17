@@ -6,12 +6,12 @@ export class RequestError extends Error {
 }
 export async function request<T>(path: string, body?: unknown, translate: TFunction = defaultT): Promise<T> {
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), path === '/call/start' ? 45000 : path === '/call/heartbeat' ? HEARTBEAT_TIMEOUT_MS : path === '/call/stop' ? 5000 : 15000);
+  const timeout = setTimeout(() => controller.abort(), (path === '/call/start' || path === '/gift/create') ? 45000 : path === '/call/heartbeat' ? HEARTBEAT_TIMEOUT_MS : path === '/call/stop' ? 5000 : 15000);
   try {
     const response = await fetch(`/api${path}`, {
       method: body === undefined ? 'GET' : 'POST',
       keepalive: path === '/call/stop',
-      headers: body === undefined ? undefined : { 'Content-Type': 'application/json' },
+      headers: { ...(body === undefined ? {} : { 'Content-Type': 'application/json' }), ...(typeof navigator !== 'undefined' && (navigator.doNotTrack === '1' || (navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) ? { 'X-Metrics-Opt-Out': '1' } : {}) },
       body: body === undefined ? undefined : JSON.stringify(body), signal: controller.signal,
     });
     const data = await response.json().catch(() => null) as (T & { errorKey?: string; retryAt?: string; limitKind?: "browser" | "network" }) | null;

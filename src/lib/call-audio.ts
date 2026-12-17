@@ -72,3 +72,15 @@ export class SpeechActivity {
     return now - this.lastVoice < 240;
   }
 }
+
+/** WebRTC energy is cumulative. Use only newly received samples for the current RMS. */
+export class ReceiverAudioLevel {
+  private previous?: { energy: number; duration: number };
+  update(energy: number, duration: number): number {
+    if (!Number.isFinite(energy) || !Number.isFinite(duration)) return 0;
+    const previous = this.previous;
+    this.previous = { energy, duration };
+    if (!previous || duration <= previous.duration || energy <= previous.energy) return 0;
+    return Math.sqrt((energy - previous.energy) / (duration - previous.duration));
+  }
+}

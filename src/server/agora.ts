@@ -8,16 +8,19 @@ import {
 } from "agora-agents";
 import { RtcTokenBuilder, RtcRole } from "agora-token";
 import type { CallInput, CallSession } from "../lib/model";
-import { modelChoice, agentSettings, type AgentSettings } from "./agent-settings";
-import type { ConversationSettings } from "./character-conversation";
 import { characterConversation } from "./character-conversation";
-import { characterTts, elevenLabsTts, type TtsSecrets } from "./tts";
+import { failureMessage } from "./greetings";
+import { startWithElevenLabs } from "./elevenlabs-keys";
+import { elevenLabsTts, voiceId } from "./tts";
 import { AGENT_UID, AVATAR_UID, callerUid, santaAvatar, spatiusSanta, type AvatarSecrets } from "./avatar";
-export interface Secrets extends TtsSecrets, ConversationSettings, AgentSettings, Omit<AvatarSecrets, "TTS_PROVIDER"> {
+export interface Secrets extends AvatarSecrets {
+  FEISHU_ELEVENLABS_WEBHOOK?: string;
+  DB: D1Database;
   AGORA_APP_ID: string;
   AGORA_APP_CERTIFICATE: string;
   SESSION_SECRET: string;
   FAMILIES: DurableObjectNamespace;
+  METRICS: DurableObjectNamespace;
 }
 export function agora(env: Secrets) {
   if (!env.AGORA_APP_ID || !env.AGORA_APP_CERTIFICATE)
@@ -32,19 +35,32 @@ export async function startAgent(
   env: Secrets,
   input: CallInput,
   maxSeconds: number,
+  onElevenLabsAccount: (account: string) => void = () => {},
 ): Promise<CallSession> {
   const id = crypto.randomUUID(),
     channel = `santa-${id}`,
     uid = callerUid(crypto.getRandomValues(new Uint32Array(1))[0]);
-  const { greeting, instructions } = characterConversation(input, env);
-  const settings = agentSettings(env);
+  const { greeting, instructions } = characterConversation(input);
   const agent = new Agent({
     client: agora(env),
     instructions,
     greeting,
-    failureMessage: "One little moment, please.",
-    ...settings.history,
-    ...settings.turns,
+    failureMessage: failureMessage(input.language),
+    maxHistory: 20,
+    interruption: { enable: true, mode: "start_of_speech" },
+    turnDetection: {
+      config: {
+        speech_threshold: 0.5,
+        start_of_speech: {
+          mode: "vad",
+          vad_config: { interrupt_duration_ms: 220, prefix_padding_ms: 300 },
+        },
+        end_of_speech: {
+          mode: "vad",
+          vad_config: { silence_duration_ms: 1100 },
+        },
+      },
+    },
     advancedFeatures: { enable_rtm: true },
     parameters: {
       audio_scenario: "chorus",
@@ -54,32 +70,39 @@ export async function startAgent(
   })
     .withStt(
       new DeepgramSTT({
-        model: modelChoice(env.STT_MODEL, ["nova-2", "nova-3"] as const, "nova-3"),
-        language: input.language === "zh" ? "zh-CN" : input.language,
+        model: "nova-3",
+        language: input.gift?.lang === "bn" ? "en" : input.gift?.lang ?? input.language,
       }),
     )
     .withLlm(
       new OpenAI({
-        model: modelChoice(env.LLM_MODEL, ["gpt-4o-mini", "gpt-4.1-mini", "gpt-5-nano", "gpt-5-mini"] as const, "gpt-4o-mini"),
+        model: "gpt-4o-mini",
         greetingMessage: greeting,
-        failureMessage: "One little moment, please.",
-        ...settings.history,
-        params: settings.llmParams,
+        // 礼物祝福完整播完后才开始答话，期间的插话不会触发补答。
+        greetingConfigs: input.spokenGreeting ? {
+          interruptable: false,
+          mode: "single_first",
+        } : undefined,
+        failureMessage: failureMessage(input.language),
+        maxHistory: 20,
+        params: { max_tokens: 200, temperature: 0.75 },
       }),
     );
   const spatius = input.mode === "video" ? spatiusSanta(env) : undefined;
-  const configured = input.mode === "video"
-    ? agent.withTts(elevenLabsTts(env, input.character)).withAvatar(santaAvatar(env))
-    : agent.withTts(characterTts(env, input.character));
-  const session = configured.createSession({
-    channel,
-    agentUid: AGENT_UID,
-    remoteUids: [uid],
-    idleTimeout: 25,
-    expiresIn: ExpiresIn.hours(1),
-    debug: false,
+  onElevenLabsAccount("未分配");
+  const agentId = await startWithElevenLabs(env, voiceId(env, input.character), credential => {
+    onElevenLabsAccount(credential.account);
+    const voiced = agent.withTts(elevenLabsTts(credential.key, input.character, env));
+    const configured = input.mode === "video" ? voiced.withAvatar(santaAvatar(env)) : voiced;
+    return configured.createSession({
+      channel,
+      agentUid: AGENT_UID,
+      remoteUids: [uid],
+      idleTimeout: 25,
+      expiresIn: ExpiresIn.hours(1),
+      debug: false,
+    }).start();
   });
-  const agentId = await session.start();
   try {
     const token = RtcTokenBuilder.buildTokenWithRtm(
       env.AGORA_APP_ID,

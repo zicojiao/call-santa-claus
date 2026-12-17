@@ -1,10 +1,10 @@
 # Call Santa Claus
 
-Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Mrs. Claus and Comet are here for more North Pole fun.
+See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.
 
 ## Start a Santa call in three steps
 
-1. **Prepare a little surprise** — Start with Santa. Add optional details in Settings, or call without a profile. No account or phone number is needed.
+1. **Prepare a little surprise** — Sign in before making or answering a Santa call. Add a first name or Christmas wish if you like. It’s optional.
 2. **Check the sound together** — Find a quiet spot and play the test chime before calling. Allow the microphone when prompted. The camera is off by default; an optional self-preview stays on your device.
 3. **Let your child say hello** — Stay nearby while your child talks. Short answers are welcome, and they can interrupt. You can mute or end the call at any time.
 
@@ -24,19 +24,27 @@ No. Start a Santa call here in your browser using your microphone and internet c
 
 ### Is this a Santa video call or FaceTime call?
 
-Voice calls are available for all three characters. When offered in Santa’s call settings, video adds a live AI-animated Santa. It is not FaceTime or a real person. Your camera is off by default; the optional self-preview stays on your device. The preparation screen shows the available call time.
+See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.
 
 ### Can I call Santa online without downloading an app?
 
-Yes. Open this website in a supported browser, choose Santa, and allow microphone access when you start the call. Installing the website as an app is optional; an internet connection is required.
+Yes. Open a Santa gift link in a supported browser, sign in, and allow microphone access when you answer. You need an internet connection. Installing the app is optional.
 
-### Can Santa call me first or at a scheduled time?
+### Can Santa call my child?
 
-No. You start the conversation by choosing Santa and pressing Start the call. This version does not offer incoming telephone calls, scheduled calls, or background dialing.
+Yes, with a gift link. Fill in the form on the home page, sign in, and send the link. When the child’s grown-up opens it, the child sees an incoming call from Santa, answers, and hears a short personal message. This website does not place telephone calls or schedule calls.
+
+### How do I send a call from Santa to a child?
+
+Enter the child’s first name, the sender’s name and relationship, one thing for Santa to mention, and the occasion. Sign in with Google or an emailed link, then share the link with the child’s grown-up. Each gift includes a short personal message from Santa and 3 minutes of live chat that everyone who opens the link shares. Your first gift link is free. To send Santa’s greetings to more children, please help us spread the word by sharing the greeting you received from Santa on social media. If your child is happy to be filmed, we’d love to see their reaction as they watch. Please include the hashtag #agora in the video itself. Send us the link to your post. For each new post we approve, you can create 3 more gift links.
+
+### What does the child see when they open a gift link?
+
+Sign in before making or answering a Santa call. An incoming call from Santa. After answering, Santa says their name, mentions who sent the call, and shares a short message. The child can then talk with an AI Santa in the gift language when voice is available. The sender sees whether the gift was opened, the greeting finished or a call connected, never the child’s conversation.
 
 ### How long can a Santa call last?
 
-The preparation screen shows the time available for the selected character and call mode. Each call is limited by the configured duration and your remaining balance. Only connected call time is counted.
+Each Santa video call lasts up to two minutes, subject to your remaining balance. Only connected time counts.
 
 ### Can I personalize a Santa call?
 
@@ -44,7 +52,7 @@ Yes. Optional first names, ages, wishes, and good deeds can personalize a conver
 
 ### Which languages can I use to talk to Santa?
 
-The website is currently in English. Conversation settings offer English, Spanish, French, German, Italian, Portuguese, and Chinese; voice quality and recognition can vary by language.
+Calls are in English for now.
 
 ### Are Santa calls recorded?
 
@@ -56,7 +64,7 @@ Check microphone permission, your sound output, and your internet connection. Th
 
 ### Can I use my minutes on another device or offline?
 
-Voice calls require an internet connection. The installed app can show an offline help page, but cannot place offline calls. Minute balances belong to this browser session and are not automatically transferred between devices.
+Video calls require an internet connection. The installed app can show an offline help page, but cannot place offline calls. Minute balances belong to this browser session and are not automatically transferred between devices.
 
 ## Links
 
@@ -65,6 +73,6 @@ Voice calls require an internet connection. The installed app can show an offlin
 - [Privacy](https://example.com/privacy)
 - [Terms](https://example.com/terms)
 - Contact: contact@example.com
-- [Agora Recipes catalog](https://recipes.agora.io/?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=product_docs) — a separate developer learning resource; a product-specific recipe is not yet published.
+- [Call Santa Claus tutorial on Agora Recipes](https://recipes.agora.io/recipes/call-santa-claus?utm_source=call_santa_claus_template&utm_medium=referral&utm_campaign=agora_recipes&utm_content=product_docs) — The tutorial is now live and shows you how to build your own Santa calling app.
 
-Updated: 2026-11-30. This is public product information, not personalized account data.
+Updated: 2026-12-03. This is public product information, not personalized account data.

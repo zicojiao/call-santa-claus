@@ -4,6 +4,7 @@
   font-weight: 600;
   font-display: swap;
   src: url("/fonts/fraunces-normal-en-v1.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
 }
 @font-face {
   font-family: "Fraunces";
@@ -11,6 +12,7 @@
   font-weight: 600;
   font-display: swap;
   src: url("/fonts/fraunces-italic-en-v1.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
 }
 @font-face {
   font-family: "Nunito Sans";
@@ -18,7 +20,12 @@
   font-weight: 400 800;
   font-display: swap;
   src: url("/fonts/nunito-sans-en-v1.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
 }
+/* Latin Extended (Polish, Czech, œ, …) downloads only when a page uses those characters. */
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/fraunces-normal-latin-ext-v1.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Fraunces"; font-style: italic; font-weight: 600; font-display: swap; src: url("/fonts/fraunces-italic-latin-ext-v1.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Nunito Sans"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("/fonts/nunito-sans-latin-ext-v1.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 :root {
   font-family: "Nunito Sans", sans-serif;
   color: #263c32;
@@ -38,7 +45,8 @@
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 25px;
+  --scroll-top-gap: 25px;
+  scroll-padding-top: calc(var(--site-header-height, 0px) + var(--scroll-top-gap));
 }
 body {
   margin: 0;
@@ -106,160 +114,7 @@ p {
 svg {
   flex-shrink: 0;
 }
-.app {
-  display: flex;
-  min-height: 100dvh;
-}
-.sidebar {
-  width: 232px;
-  position: fixed;
-  inset: 0 auto 0 0;
-  background: var(--green);
-  padding: 34px 22px 25px;
-  display: flex;
-  flex-direction: column;
-  z-index: 20;
-  color: #fdf5df;
-  border-right: 1px solid #294f3f;
-}
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--display);
-  font-size: 22px;
-  font-weight: 600;
-  line-height: 1.1;
-}
-.brand > span:last-child {
-  max-width: 140px;
-}
-.brand small {
-  display: block;
-  font: 9px var(--body);
-  font-weight: 600;
-  letter-spacing: 0.4px;
-  color: #c5d8bf;
-  margin-top: 9px;
-  line-height: 1.5;
-}
-.brand-icon {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 52px;
-  border: 1px solid #e5c97966;
-  border-radius: 16px 16px 5px 5px;
-  color: var(--gold);
-  background: #ffffff09;
-  flex-shrink: 0;
-}
-.nav-caption {
-  font-size: 10px;
-  letter-spacing: 1.8px;
-  color: #c1d0b7;
-  margin: 48px 13px 18px;
-  font-weight: 700;
-}
-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.nav-item {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 15px 17px;
-  border-radius: 10px;
-  font-size: 14px;
-  font-weight: 700;
-  color: #d2dfd1;
-  transition:
-    background 0.18s,
-    color 0.18s;
-}
-.nav-item:hover {
-  background: #ffffff12;
-  color: #fff;
-}
-.nav-item.active {
-  background: #fff4da;
-  color: #224533;
-  box-shadow: 0 3px 0 #00000015;
-}
-.nav-item.active svg {
-  color: var(--red);
-}
-.sidebar-note {
-  margin-top: auto;
-  padding: 30px 14px 22px;
-  border-bottom: 1px solid #e3c16c35;
-  color: var(--gold);
-}
-.sidebar-note p {
-  font-family: var(--display);
-  font-size: 25px;
-  color: #fff4d9;
-  line-height: 1.25;
-  margin: 16px 0 12px;
-  font-weight: 500;
-}
-.sidebar-note > span {
-  font-size: 11px;
-  line-height: 1.6;
-  color: #c8d8c4;
-  display: block;
-  max-width: 150px;
-}
-.privacy-link {
-  font-size: 11px;
-  color: #d3dec8;
-  padding: 20px 14px 0;
-}
-.main-wrap {
-  margin-left: 232px;
-  width: calc(100% - 232px);
-}
-.topbar {
-  height: 76px;
-  margin: 0 40px;
-  border-bottom: 1px solid var(--line);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-}
-.topbar-note {
-  font-size: 12px;
-  color: #5e7160;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.topbar-note svg {
-  color: #b18c36;
-}
-.balance {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  font-weight: 800;
-  font-size: 13px;
-  background: #fff;
-  border: 1px solid #dfd9c8;
-  padding: 10px 14px;
-  border-radius: 30px;
-  color: var(--green);
-}
-.balance span {
-  font-size: 11px;
-  color: #677966;
-  font-weight: 600;
-}
-.mobile-brand {
-  display: none;
-}
+.app { min-height: 100dvh; }
 main {
   max-width: 1360px;
   margin: auto;
@@ -762,6 +617,16 @@ select:focus {
   text-align: center;
   margin: 25px 0;
 }
+.call-data {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+  justify-items: start;
+}
+.call-data h2 { margin: 0; }
+.call-data-account { width: 100%; }
+.call-data-account .ui-collapsible-content p { margin: 8px 0; }
+.call-data .text-button { min-height: 44px; }
 .history {
   margin-top: 30px;
 }
@@ -872,36 +737,13 @@ dialog::backdrop {
   text-align: center;
   padding: 70px 30px;
 }
-@media (min-width: 1700px) {
-  .topbar {
-    max-width: 1280px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
 @media (max-width: 1190px) {
-  .sidebar {
-    width: 205px;
-    padding: 30px 17px;
-  }
-  .brand {
-    font-size: 20px;
-    gap: 10px;
-  }
   .brand-icon {
     width: 37px;
     height: 47px;
   }
-  .main-wrap {
-    margin-left: 205px;
-    width: calc(100% - 205px);
-  }
   main {
     padding: 28px;
-  }
-  .topbar {
-    margin-left: 28px;
-    margin-right: 28px;
   }
   .hero-copy {
     padding: 34px;
@@ -937,42 +779,12 @@ dialog::backdrop {
   }
 }
 @media (min-width: 768px) and (max-width: 1000px) {
-  .sidebar {
-    width: 170px;
-    padding: 27px 12px;
-  }
-  .brand {
-    font-size: 18px;
-    gap: 7px;
-  }
-  .brand small {
-    font-size: 8px;
-  }
   .brand-icon {
     width: 31px;
     height: 39px;
   }
-  .nav-caption {
-    font-size: 9px;
-    margin-left: 10px;
-  }
-  .nav-item {
-    padding: 14px 12px;
-    font-size: 13px;
-  }
-  .main-wrap {
-    margin-left: 170px;
-    width: calc(100% - 170px);
-  }
   main {
     padding: 25px;
-  }
-  .topbar {
-    margin-left: 25px;
-    margin-right: 25px;
-  }
-  .topbar-note {
-    font-size: 10px;
   }
   .christmas-hero {
     min-height: 300px;
@@ -1043,90 +855,7 @@ dialog::backdrop {
 }
 @media (max-width: 767px) {
   html {
-    scroll-padding-top: 16px;
-  }
-  .sidebar {
-    width: 100%;
-    height: calc(72px + env(safe-area-inset-bottom));
-    inset: auto 0 0;
-    padding: 0 10px env(safe-area-inset-bottom);
-    border: 0;
-    border-top: 1px solid #315844;
-    background: #123d2ff8;
-    backdrop-filter: blur(16px);
-    display: block;
-  }
-  .brand,
-  .nav-caption,
-  .sidebar-note,
-  .privacy-link {
-    display: none;
-  }
-  .sidebar nav {
-    flex-direction: row;
-    justify-content: space-around;
-    gap: 4px;
-    height: 72px;
-    align-items: center;
-  }
-  .nav-item {
-    border-radius: 12px;
-    flex: 1;
-    padding: 9px 0;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    font-size: 10px;
-    justify-content: center;
-    color: #cdd9c4;
-    min-height: 56px;
-  }
-  .nav-item svg {
-    width: 20px;
-    height: 20px;
-  }
-  .nav-item.active {
-    background: #fff0cc;
-    color: #294431;
-    box-shadow: none;
-  }
-  .nav-item.active svg {
-    color: var(--red);
-  }
-  .main-wrap {
-    width: 100%;
-    margin: 0;
-    padding-bottom: calc(72px + env(safe-area-inset-bottom));
-  }
-  .topbar {
-    height: 69px;
-    margin: 0 18px;
-    border-bottom: 1px solid #e7dcc3;
-  }
-  .topbar-note {
-    display: none;
-  }
-  .mobile-brand {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 20px;
-    letter-spacing: -0.7px;
-  }
-  .mobile-brand svg {
-    color: var(--red);
-    width: 24px;
-  }
-  .balance {
-    font-size: 12px;
-    padding: 9px 11px;
-    background: #fffdf7;
-    gap: 6px;
-  }
-  .balance span {
-    display: none;
+    --scroll-top-gap: 16px;
   }
   main {
     padding: 20px 18px 30px;
@@ -1352,21 +1081,6 @@ dialog::backdrop {
     padding-left: 14px;
     padding-right: 14px;
   }
-  .topbar {
-    margin-left: 14px;
-    margin-right: 14px;
-  }
-  .mobile-brand {
-    font-size: 18px;
-    gap: 5px;
-  }
-  .mobile-brand svg {
-    width: 20px;
-  }
-  .balance {
-    padding: 8px;
-    font-size: 11px;
-  }
   .hero-copy {
     padding: 25px 18px;
   }
@@ -1398,8 +1112,6 @@ dialog::backdrop {
 }
 
 /* Shared product identity and readable public policies. */
-.brand .brand-icon { width: 52px; height: 52px; flex: 0 0 52px; border: 0; border-radius: 15px; object-fit: cover; }
-.mobile-brand img { border-radius: 9px; flex: 0 0 32px; }
 .site-footer { max-width: 1360px; margin: 0 auto; padding: 24px 40px 36px; display: block; border-top: 1px solid #d8d8c4; color: #52665a; font-size: 13px; }
 .site-footer p { margin: 0 0 12px; }
 .site-footer nav { display: flex; flex-direction: row; align-items: center; flex-wrap: wrap; gap: 12px 20px; }
@@ -1428,8 +1140,6 @@ dialog::backdrop {
 .guide-steps h3 { margin-bottom: 4px; }
 .compact-guide { max-width: none; margin: 44px 0 12px; }
 .faq-list { border-top: 1px solid #d9dac6; margin: 20px 0; }
-.faq-list details { padding: 18px 0; border-bottom: 1px solid #d9dac6; }
-.faq-list summary { cursor: pointer; font-weight: 800; line-height: 1.6; min-height: 24px; color: #123d2f; }
 .faq-list p { margin: 12px 0 0; max-width: 76ch; }
 .product-guide a { text-underline-offset: 4px; }
 
@@ -1468,72 +1178,12 @@ dialog::backdrop {
 .skip-link { position: fixed; top: 8px; left: 8px; z-index: 100; padding: 12px 18px; background: #123d2f; color: #fff9ee; border-radius: 8px; transform: translateY(-160%); }
 .skip-link:focus { transform: translateY(0); outline: 3px solid #c52a42; outline-offset: 3px; }
 
-/* Keep the developer referral visible without covering mobile navigation. */
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 25;
-  background: #fff9ee;
-  box-shadow: 0 -20px 0 20px #fff9ee;
-}
-html { scroll-padding-top: 92px; }
-.agora-recipes-header {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 44px;
-  padding: 9px 18px;
-  border: 1px solid #a6d5e6;
-  border-radius: 999px;
-  background: linear-gradient(110deg, #fffefd, #eaf9ff);
-  color: #193248;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.3;
-  text-decoration: none;
-  box-shadow: 0 2px 8px #19324808;
-}
-/* The wordmark's g descender makes box-centering look too high beside text. */
-.agora-recipes-header img {
-  width: 76px;
-  height: auto;
-  flex-shrink: 0;
-  transform: translateY(20%);
-}
-.agora-recipes-header > svg { color: #006f94; flex-shrink: 0; }
-.agora-recipes-header:hover { border-color: #009fce; background: #eaf9ff; }
-.agora-recipes-header:focus-visible { outline: 3px solid #00749a; outline-offset: 3px; }
-@media (min-width: 768px) and (max-width: 1000px) {
-  .agora-recipes-header { font-size: 12px; gap: 8px; padding: 9px 12px; }
-  .agora-recipes-header img { width: 62px; }
-}
-@media (max-width: 767px) {
-  html { scroll-padding-top: calc(140px + env(safe-area-inset-top)); }
-  .topbar {
-    height: auto;
-    min-height: 124px;
-    padding: calc(10px + env(safe-area-inset-top)) 0 12px;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-  .agora-recipes-header { order: 3; width: 100%; font-size: 12px; padding: 9px 10px; gap: 9px; }
-  .agora-recipes-header img { width: 65px; }
-}
-@media (max-width: 359px) {
-  .agora-recipes-header { font-size: 11px; gap: 7px; }
-  .agora-recipes-header img { width: 58px; }
-}
-
 /* Recovery and completion stay within the same mobile call flow. */
 .preflight-details { background: #f3ecd9; border-radius: 14px; padding: 12px 16px; margin: 18px 0; }
 .preflight-details p { font-size: 13px; line-height: 1.6; margin: 6px 0; }
 .call-recovery { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 18px 0; }
 .call-recovery .button { flex: 1 1 150px; }
-.call-summary { text-align: center; }
-.call-summary-stats { display: grid; gap: 4px; padding: 18px; background: #f3ecd9; border-radius: 16px; }
-.call-summary-stats strong { font-size: 32px; font-variant-numeric: tabular-nums; }
-.call-summary p, .welcome-minutes p { line-height: 1.7; }
+.welcome-minutes p { line-height: 1.7; }
 .welcome-minutes { padding: 28px; margin: 24px 0; }
 .notice .button { margin: 10px 0 0; }
 @media (max-width: 767px) {
@@ -1551,7 +1201,8 @@ html { scroll-padding-top: 92px; }
 /* Optional call details stay inside the scrollable preparation panel. */
 .call-personalization, .preflight-help { text-align: left; margin: 14px 0; }
 .call-personalization { border: 1px solid #cdd5ba; border-radius: 16px; padding: 14px; background: #fffdf5; }
-.call-personalization summary, .preflight-help summary { cursor: pointer; font-weight: 700; min-height: 44px; display: list-item; align-content: center; }
+.call-personalization > .ui-collapsible-trigger, .preflight-help > .ui-collapsible-trigger { color: #193d2f; font-size: 15px; }
+.call-personalization .ui-collapsible-chevron, .preflight-help .ui-collapsible-chevron { color: #6f7b62; }
 .call-personalization label { display: grid; gap: 6px; margin: 10px 0; font-size: 14px; }
 .call-personalization input:not([type=checkbox]) { width: 100%; min-width: 0; box-sizing: border-box; }
 .call-personalization fieldset { min-width: 0; border: 0; padding: 0; margin: 12px 0; }
@@ -1560,9 +1211,3 @@ html { scroll-padding-top: 92px; }
 .participant-picker input { width: 20px; height: 20px; accent-color: #194c3b; }
 .preflight-help p { font-size: 14px; line-height: 1.6; }
 .reply-delay { font-size: 14px; line-height: 1.5; background: #fff0cd; border-radius: 12px; padding: 10px 14px; }
-
-/* Brand and navigation are separate groups, even when the caption is absent. */
-@media (min-width: 768px) {
-  .sidebar > nav { margin-top: 32px; }
-  .sidebar .brand { line-height: 1.15; }
-}

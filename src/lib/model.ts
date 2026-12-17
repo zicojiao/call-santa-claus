@@ -1,4 +1,3 @@
-import policy from "./demo-policy.json";
 import en from "../locales/en.json";
 import type { TFunction } from "i18next";
 import { defaultT } from "../i18n";
@@ -10,12 +9,12 @@ export const getCharacters = (t: TFunction) => [
     id: "santa" as const,
     name: t("characters.santa.name"),
     short: t("characters.santa.short"),
-    image: "/images/santa.webp",
+    image: "/images/santa.webp?v=spatius-smile",
     tag: t("characters.santa.tag"),
     description: t("characters.santa.description"),
     greeting: t("characters.santa.greeting"),
     color: "#863b36",
-    limit: policy.voiceMaxSeconds.santa,
+    limit: 360,
   },
   {
     id: "mrs-claus" as const,
@@ -26,7 +25,7 @@ export const getCharacters = (t: TFunction) => [
     description: t("characters.mrsClaus.description"),
     greeting: t("characters.mrsClaus.greeting"),
     color: "#687252",
-    limit: policy.voiceMaxSeconds["mrs-claus"],
+    limit: 360,
   },
   {
     id: "comet" as const,
@@ -37,7 +36,7 @@ export const getCharacters = (t: TFunction) => [
     description: t("characters.comet.description"),
     greeting: t("characters.comet.greeting"),
     color: "#af7346",
-    limit: policy.voiceMaxSeconds.comet,
+    limit: 180,
   },
 ];
 // Server prompts use the fixed English catalog; UI passes its own translator.
@@ -49,7 +48,7 @@ export type Receipt = {
   seconds: number;
 };
 export type Account = {
-  santaVideo?: { maxSeconds: number; spatius: NonNullable<CallSession["spatius"]> };
+  santaVideo?: { maxSeconds: number; spatius?: CallSession['spatius'] };
   callLimit?: import("./call-quota").CallLimit;
   seconds: number;
   history: Receipt[];
@@ -58,8 +57,8 @@ export type Account = {
 };
 export type CallSession = {
   mode?: "voice" | "video";
-  spatius?: { appId: string; avatarId: string };
   mediaUid?: string;
+  spatius?: { appId: string; avatarId: string };
   id: string;
   appId: string;
   channel: string;
@@ -70,6 +69,28 @@ export type CallSession = {
   character: CharacterId;
 };
 export const languageNames = en.languages;
+export const getPacks = (t: TFunction) => [
+  {
+    minutes: 5,
+    price: 399,
+    title: t("packs.hello.title"),
+    caption: t("packs.hello.caption"),
+  },
+  {
+    minutes: 12,
+    price: 699,
+    title: t("packs.moments.title"),
+    caption: t("packs.moments.caption"),
+  },
+  {
+    minutes: 30,
+    price: 1599,
+    title: t("packs.magic.title"),
+    caption: t("packs.magic.caption"),
+  },
+];
+// Server prompts use the fixed English catalog; UI passes its own translator.
+export const packs = getPacks(defaultT);
 export function timeLabel(seconds: number) {
   return `${Math.floor(Math.max(0, seconds) / 60)}:${String(Math.max(0, seconds) % 60).padStart(2, "0")}`;
 }

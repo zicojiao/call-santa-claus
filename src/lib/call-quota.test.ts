@@ -2,12 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { BROWSER_DAILY_CALLS, NETWORK_DAILY_CALLS, dailyQuota, callLimit, reserveCall, finishReservation } from './call-quota';
 const now = Date.parse('2026-11-24T12:00:00Z');
 describe('daily call reservations', () => {
-  it('preserves existing shared-network use while applying the configured example cap', () => {
+  it('preserves existing shared-network use while applying the approved cap', () => {
     const q = dailyQuota({ day: '2026-11-24', count: 12 }, now);
-    expect(callLimit(q, NETWORK_DAILY_CALLS, 'network').remaining).toBe(NETWORK_DAILY_CALLS - 12);
+    expect(callLimit(q, NETWORK_DAILY_CALLS, 'network').remaining).toBe(48);
   });
-  it('does not block an unrelated browser when one browser has exhausted its quota', () => {
-    const exhausted = dailyQuota({ day: '2026-11-24', count: BROWSER_DAILY_CALLS }, now);
+  it('does not block an unrelated browser when one browser has used twelve calls', () => {
+    const exhausted = dailyQuota({ day: '2026-11-24', count: 12 }, now);
     expect(reserveCall(exhausted, BROWSER_DAILY_CALLS, 'a')).toBeNull();
     expect(reserveCall(dailyQuota(undefined, now), BROWSER_DAILY_CALLS, 'b')).not.toBeNull();
   });

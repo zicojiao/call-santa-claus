@@ -1,5 +1,4 @@
 .hero-picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 60% center; }
-.hero-santa-portrait picture { display: block; width: 100%; height: 100%; }
 .portrait-button picture { display: block; width: 100%; height: 100%; }
 @media (max-width: 767px) { .hero-picture img { object-position: 56% center; } }
 
@@ -7,23 +6,36 @@
 .christmas-hero.santa-hero { min-height: 430px; }
 .santa-hero .hero-copy { width: 60%; padding: 94px 36px 36px; }
 .santa-hero .hero-copy h1 { font-size: clamp(34px, 3.6vw, 54px); }
-.hero-santa-portrait { position: absolute; right: 28px; top: 88px; bottom: 30px; width: 34%; z-index: 3; border: 3px solid #e0bd74; border-radius: 48% 48% 28% 28%; overflow: hidden; box-shadow: 0 12px 30px #001c2460; background: #173c30; }
-.hero-santa-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
 @media (max-width: 767px) {
   .christmas-hero.santa-hero { min-height: 0; }
   .santa-hero .hero-copy { width: 100%; padding: 148px 22px 24px; text-align: center; }
   .santa-hero .hero-copy h1 { font-size: clamp(29px, 7.6vw, 38px); margin: 12px 0; }
   .santa-hero .hero-eyebrow { justify-content: center; font-size: 9px; letter-spacing: 1px; }
   .santa-hero .hero-copy > p:not(.hero-eyebrow) { max-width: 360px; margin: 10px auto 16px; font-size: 14px; line-height: 1.45; }
-  .santa-hero .hero-copy .hero-disclosure { margin-top: 10px; font-size: 10px; }
-  .hero-santa-portrait { width: 104px; height: 104px; top: 34px; bottom: auto; right: calc(50% - 52px); border-radius: 50%; }
 }
 @media (max-width: 767px) and (max-height: 700px) {
   .santa-hero .hero-copy { padding-top: 108px; display: flex; flex-direction: column; align-items: center; }
-  .hero-santa-portrait { width: 72px; height: 72px; top: 24px; right: calc(50% - 36px); }
   .santa-hero .hero-eyebrow { order: 0; margin: 0; font-size: 8px; }
   .santa-hero .hero-copy h1 { order: 1; font-size: 26px; margin: 10px 0 14px; }
   .santa-hero .hero-button { order: 2; }
-  .santa-hero .hero-disclosure { order: 3; }
   .santa-hero .hero-copy > p:not(.hero-eyebrow) { order: 4; margin-bottom: 0; }
 }
+
+/* Tablets: stack like phones so the copy never squeezes beside the portrait. */
+@media (min-width: 768px) and (max-width: 1000px) {
+  .christmas-hero.santa-hero { min-height: 0; }
+  .santa-hero .hero-copy { width: 100%; padding: 196px 48px 40px; text-align: center; }
+  .santa-hero .hero-eyebrow { justify-content: center; }
+  .santa-hero .hero-copy > p:not(.hero-eyebrow) { max-width: 520px; margin-left: auto; margin-right: auto; }
+  .family-steps { grid-template-columns: 1fr; gap: 18px; }
+}
+/* Phones: the photo sits behind centered copy, so darken it evenly for contrast. */
+@media (max-width: 1000px) {
+  .christmas-hero.santa-hero::after { background: linear-gradient(180deg, #0a3029b8, #0a3029e6); }
+}
+@media (max-width: 767px) {
+}
+:lang(ko) .hero-copy h1, :lang(ko) .page-heading h1 { word-break: keep-all; }
+/* Avoid one-character orphans in CJK headings ("…電話し / て"). */
+.hero-copy h1 { text-wrap: balance; }
+:lang(ja) :is(h1, h2, .hero-button) { word-break: auto-phrase; }

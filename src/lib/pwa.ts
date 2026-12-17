@@ -9,9 +9,11 @@ export function installHelpPlatform(userAgent: string, touchPoints: number) {
   return "desktop";
 }
 
-// A new worker must never force a reload over a conversation or unfinished input.
-export function canRefreshApp(state: { modal: boolean; dirty: boolean; editing: boolean }) {
-  return !state.modal && !state.dirty && !state.editing;
+export function pwaUpdateAction(state: {
+  pending: boolean; activated: boolean; blocked: boolean; online: boolean; boundary: boolean;
+}) {
+  if (!state.pending || state.blocked || !state.online || !state.boundary) return "wait";
+  return state.activated ? "reload" : "activate";
 }
 
 export function isKeyboardOpen(focused: boolean, height: number, viewportHeight: number, scale: number) {

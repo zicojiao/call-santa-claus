@@ -1,8 +1,8 @@
 # Call Santa Claus
 
-> Call Santa online and let your child talk to an AI Santa in real time. Start with 10 free welcome minutes. No download or phone number needed. Limits apply.
+> Santa greets your child by name and knows who sent the surprise. Share the link by text or WhatsApp, then let them meet Santa on video.
 
-Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Mrs. Claus and Comet are here for more North Pole fun.
+See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.
 
 ## Product information
 
@@ -14,4 +14,23 @@ Call Santa Claus online and let your child talk to an AI Santa who listens and r
 
 ## Important limitations
 
-AI voice role-play with static portraits and an optional Santa video call when available. The avatar is AI-animated, not a real person. No telephone or FaceTime service; your camera is off by default and optional self-preview stays local. Internet and microphone access are required for calls. Duration and usage allowances are set by the operator. Minute purchases are disabled. Website UI is English. Personal balances and profiles are not public documentation.
+See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it. Calls are in English for now.
+
+## Other languages
+
+The website is translated into these languages, each at its own URL. Calls are currently in English only.
+
+- [Videollamada gratis con Papá Noel · Regalar una llamada de Papá Noel](https://example.com/es) (es): [Cómo llamar a Papá Noel online — Minutos gratis y FAQ](https://example.com/es/how-it-works) · [Markdown](https://example.com/docs/product.es.md)
+- [Appelez le Père Noël gratuitement en vidéo · Offrir un appel du Père Noël](https://example.com/fr) (fr): [Comment appeler le Père Noël en ligne — Guide et FAQ](https://example.com/fr/how-it-works) · [Markdown](https://example.com/docs/product.fr.md)
+- [Kostenlos mit dem Weihnachtsmann per Video telefonieren · Einen Anruf vom Weihnachtsmann verschenken](https://example.com/de) (de): [Weihnachtsmann online anrufen: So geht’s — Minuten & FAQ](https://example.com/de/how-it-works) · [Markdown](https://example.com/docs/product.de.md)
+- [Videochiama gratis Babbo Natale · Regala una chiamata di Babbo Natale](https://example.com/it) (it): [Come chiamare Babbo Natale online — Minuti gratis e FAQ](https://example.com/it/how-it-works) · [Markdown](https://example.com/docs/product.it.md)
+- [Faça uma videochamada grátis com o Papai Noel · Presentear com uma ligação do Papai Noel](https://example.com/pt-br) (pt-BR): [Como ligar para o Papai Noel online — Minutos grátis e FAQ](https://example.com/pt-br/how-it-works) · [Markdown](https://example.com/docs/product.pt-br.md)
+- [Videobel gratis met de kerstman · Een telefoontje van de kerstman cadeau doen](https://example.com/nl) (nl): [Zo bel je de Kerstman online — Gratis minuten en FAQ](https://example.com/nl/how-it-works) · [Markdown](https://example.com/docs/product.nl.md)
+- [Porozmawiaj z Mikołajem przez wideo za darmo · Podaruj telefon od Mikołaja](https://example.com/pl) (pl): [Jak zadzwonić do Mikołaja online — Darmowe minuty i FAQ](https://example.com/pl/how-it-works) · [Markdown](https://example.com/docs/product.pl.md)
+- [サンタと無料でビデオ通話 · サンタからの電話を贈る](https://example.com/ja) (ja): [サンタさんに電話する方法 — 無料時間・設定・よくある質問](https://example.com/ja/how-it-works) · [Markdown](https://example.com/docs/product.ja.md)
+- [산타와 무료 영상 통화를 하거나 · 산타의 전화 선물하기](https://example.com/ko) (ko): [산타에게 전화하는 방법 — 무료 시간, 설정, 자주 묻는 질문](https://example.com/ko/how-it-works) · [Markdown](https://example.com/docs/product.ko.md)
+- [免费和圣诞老人视频通话 · 送一通圣诞来电](https://example.com/zh-cn) (zh-CN): [如何在线给圣诞老人打电话 — 免费时长、设置与常见问题](https://example.com/zh-cn/how-it-works) · [Markdown](https://example.com/docs/product.zh-cn.md)
+- [免費和聖誕老人視訊通話 · 送一通聖誕來電](https://example.com/zh-tw) (zh-TW): [如何線上打電話給聖誕老人 — 免費時間、設定與常見問題](https://example.com/zh-tw/how-it-works) · [Markdown](https://example.com/docs/product.zh-tw.md)
+- [सांता से मुफ़्त वीडियो कॉल करें · सांता की कॉल उपहार में भेजें](https://example.com/hi) (hi): [सांता को ऑनलाइन कॉल कैसे करें — मुफ़्त कॉल, तैयारी और आम सवाल](https://example.com/hi/how-it-works) · [Markdown](https://example.com/docs/product.hi.md)
+- [সান্তার সঙ্গে বিনামূল্যে ভিডিও কল করুন · সান্তার কল উপহার দিন](https://example.com/bn) (bn): [অনলাইনে সান্তাকে কল করার উপায় — বিনামূল্যের কল, প্রস্তুতি ও সাধারণ প্রশ্ন](https://example.com/bn/how-it-works) · [Markdown](https://example.com/docs/product.bn.md)
+- [Panggilan video gratis dengan Sinterklas · Hadiahkan panggilan dari Sinterklas](https://example.com/id) (id): [Cara Menelepon Sinterklas Online — Panggilan Gratis, Persiapan, dan FAQ](https://example.com/id/how-it-works) · [Markdown](https://example.com/docs/product.id.md)

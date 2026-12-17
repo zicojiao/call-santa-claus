@@ -1,0 +1,947 @@
+{
+  "callCredits": {
+    "voice": "Agente vocale",
+    "avatar": "Avatar digitale"
+  },
+  "launch": {
+    "starting": "Avvio di Call Santa Claus",
+    "poweredBy": "Con la tecnologia di"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Qualcosa è andato storto. Riprova.",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "Navigazione principale",
+    "aDirectLineToTheNorthPole": "Una linea diretta con il Polo Nord",
+    "available": "disponibili",
+    "closeDialog": "Chiudi finestra",
+    "navCalls": "Chiamate",
+    "navMinutes": "Minuti",
+    "navSettings": "Impostazioni",
+    "skipToContent": "Vai al contenuto",
+    "settingsNotStored": "Le modifiche valgono per questa visita, ma questo browser non è riuscito a salvare o rimuovere le impostazioni. Consenti l’archiviazione del sito e riprova.",
+    "tryAgain": "Riprova",
+    "requestTimedOut": "Ci sta mettendo troppo. Controlla la connessione e riprova.",
+    "networkUnavailable": "Sembra che tu sia offline. Riconnettiti a Internet e riprova.",
+    "close": "Chiudi",
+    "websiteLanguage": "Lingua"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "Chiamata al Polo Nord…",
+    "connectedToTheNorthPole": "Collegato con il Polo Nord",
+    "audioCouldNotStartPleaseEndThe": "Non siamo riusciti a riprodurre l’audio della chiamata. Controlla l’audio e richiama.",
+    "theConnectionWasLostPleaseTryAgain": "La linea con il Polo Nord è caduta. Puoi richiamare.",
+    "theNorthPoleConnectionHadAProblem": "C’è stato un problema con il collegamento al Polo Nord. Prova con un’altra chiamata.",
+    "waitingForAMerryHello": "In attesa che il Polo Nord risponda…",
+    "yourCallHasEnded": "La tua chiamata è terminata.",
+    "theCallHasEnded": "La chiamata è terminata.",
+    "thankYouForALittleChristmasMagic": "Grazie per un pizzico di magia natalizia.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Consenti l’accesso al microfono e riprova.",
+    "weCouldntConnectThisCallCheckYour": "Non siamo riusciti a collegare la chiamata. Controlla il microfono e la connessione, poi riprova.",
+    "microphoneControlFailedPleaseEndTheCall": "Il controllo del microfono non è riuscito. Termina la chiamata.",
+    "liveVoice": "VOCE IN DIRETTA",
+    "sayHelloTheyreListening": "Saluta! Ti stanno ascoltando.",
+    "yourMicrophoneConnectsSecurely": "Il tuo microfono si collega in modo sicuro.",
+    "unmuteMicrophone": "Riattiva microfono",
+    "muteMicrophone": "Disattiva microfono",
+    "endCall": "Termina chiamata",
+    "yourMicrophoneIsMuted": "Il tuo microfono è disattivato.",
+    "aiVoiceConversation": "Conversazione vocale con IA",
+    "connecting": "COLLEGAMENTO",
+    "playAudio": "Non senti? Riproduci audio",
+    "preparingMicrophone": "Preparazione del microfono…",
+    "microphoneDenied": "L’accesso al microfono è bloccato. Consenti il microfono nelle impostazioni del sito del browser e riprova.",
+    "microphoneMissing": "Nessun microfono trovato. Collega un microfono o usa un dispositivo che ne abbia uno.",
+    "microphoneBusy": "Il microfono è occupato o non disponibile. Chiudi le altre app che lo usano e riprova.",
+    "browserUnsupported": "Le chiamate vocali richiedono un browser compatibile con accesso al microfono. Apri questo sito in Safari, Chrome o Edge.",
+    "connectionTimeout": "Non siamo riusciti a raggiungere il Polo Nord. Richiama.",
+    "permissionHelp": "Se il browser lo chiede, scegli Consenti per usare il microfono. Puoi annullare in qualsiasi momento.",
+    "thinking": "{{name}} sta pensando…",
+    "speaking": "{{name}} sta parlando",
+    "listening": "{{name}} sta ascoltando",
+    "you": "Tu",
+    "timeLeft": "rimanenti in questa chiamata",
+    "lastThirtySeconds": "Mancano circa 30 secondi. È il momento di un ultimo desiderio di Natale!",
+    "callStopped": "CHIAMATA INTERROTTA",
+    "ending": "Chiusura della chiamata…",
+    "backToFriends": "Chiudi",
+    "cancelCall": "Annulla chiamata",
+    "interruptHint": "Parla o tocca Interrompi per fermare la risposta. Le cuffie aiutano a ridurre l’eco.",
+    "captions": "Sottotitoli della conversazione in diretta",
+    "transcribing": "In ascolto…",
+    "interrupted": "Interrotto",
+    "stopSpeaking": "Interrompi",
+    "interrupting": "Interruzione…",
+    "interruptFailed": "Non ha funzionato. Riprova o parla per interrompere.",
+    "mute": "Disattiva mic",
+    "unmute": "Riattiva mic",
+    "muteRinging": "Silenzia lo squillo",
+    "unmuteRinging": "Riattiva lo squillo",
+    "audioBlocked": "Tocca per sentire la chiamata",
+    "noFirstAudio": "Non siamo riusciti a sentire il Polo Nord. Richiama.",
+    "noReply": "La linea del Polo Nord è diventata silenziosa. Richiama.",
+    "playbackTimedOut": "L’audio è rimasto bloccato, quindi abbiamo interrotto la chiamata. Controlla le impostazioni audio del browser prima di riprovare.",
+    "replyDelayed": "In attesa di notizie dal Polo Nord…",
+    "failureUsage": "Tempo usato: {{time}}.",
+    "failurePending": "La chiamata si è interrotta su questo dispositivo. L’utilizzo è ancora in fase di conferma.",
+    "northPole": "Il Polo Nord",
+    "more": "Altro",
+    "captionsButton": "Sottotitoli",
+    "reconnecting": "Ricollegamento al Polo Nord…",
+    "microphoneDisconnected": "Il microfono si è scollegato. Ricollegalo e riprova.",
+    "callAgain": "Richiama"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "Guarda un Babbo Natale animato con IA mentre parli, fino a 2 minuti. La fotocamera è spenta per impostazione predefinita. Durante la chiamata puoi attivare un’anteprima privata di te stesso; la vedi solo tu.",
+    "findYourChristmasFriend": "Trova il tuo amico di Natale",
+    "meetYourChristmasFriends": "Parla con Babbo Natale e i suoi amici del Polo Nord",
+    "readyToChat": "Pronto a chiacchierare",
+    "aChristmasClassic": "UN CLASSICO DI NATALE",
+    "cozyConversations": "CHIACCHIERATE ACCOGLIENTI",
+    "aLittleAdventure": "UNA PICCOLA AVVENTURA",
+    "youreInOnTheMagic": "Facile da preparare insieme",
+    "yourFavoriteCharactersReadyToChat": "Aggiungi un nome o un desiderio di Natale, se vuoi. È facoltativo.",
+    "realConversationLittleWonders": "Conversazioni vere, piccole meraviglie",
+    "aiVoiceCharactersWhoListenAndRespond": "Personaggi vocali con IA che ascoltano e rispondono.",
+    "personalizeYourCalls": "Personalizza le tue chiamate",
+    "yourMicrophoneIsNeededNoCameraIs": "Metti tuo figlio a suo agio e tieni il dispositivo abbastanza vicino da sentirlo. Le chiamate usano il microfono. L’anteprima facoltativa della tua fotocamera è disponibile solo nelle videochiamate e resta sul tuo dispositivo.",
+    "characterArtworkIsAnIllustrationThisIs": "Una conversazione dal vivo con un personaggio IA e un ritratto illustrato. Non è una videochiamata.",
+    "startOurCall": "Avvia la chiamata",
+    "aCallIsAlreadyActiveItWill": "C’è già una chiamata attiva. Si libererà poco dopo la disconnessione.",
+    "viewYourMinutes": "Vedi i tuoi minuti",
+    "callCharacter": "Chiama {{name}}",
+    "callingCharacter": "Chiamata a {{name}}",
+    "helloCharacter": "Chiama {{name}}",
+    "personalizedFor": "Per {{names}}.",
+    "heroTitle": "Chiama Babbo Natale<lineBreak/><emphasis>e crea la magia del Natale.</emphasis>",
+    "northPoleSeal": "DAL<lineBreak/><bold>POLO NORD</bold>",
+    "portraitButton": "{{label}} — Chiama {{name}}",
+    "callAllowance": "Fino a {{time}}",
+    "responseHint": "Lascia che tuo figlio risponda con i suoi tempi. Va bene una risposta breve, e può interrompere.",
+    "headphoneHint": "Controlla l’audio e resta vicino. Se senti l’eco, abbassa il volume dell’altoparlante o usa le cuffie.",
+    "checkingMinutes": "Verifica dei minuti…",
+    "notEnoughMinutes": "Servono almeno 15 secondi per avviare una chiamata. I minuti extra non sono ancora disponibili.",
+    "afterCallTitle": "Un piccolo momento con {{name}}",
+    "afterCallThanks": "Un piccolo ricordo dal Polo Nord da condividere. Prenditi un momento per sentire cosa ne pensa tuo figlio.",
+    "limitReached": "Il tempo di questa chiamata è finito. Grazie per aver condiviso un pizzico di magia natalizia.",
+    "timeUsed": "tempo di chiamata usato",
+    "estimatedTime": "tempo di chiamata stimato",
+    "settlementPending": "La chiamata si è interrotta su questo dispositivo. Non abbiamo ancora potuto confermare il saldo finale; controlla Minuti dopo esserti ricollegato.",
+    "browserBalance": "I minuti rimanenti e le chiamate recenti sono nella scheda Minuti di questo browser.",
+    "tryVoiceCall": "Prova la chiamata vocale",
+    "callAgain": "Richiama",
+    "heroCallSanta": "Chiama Babbo Natale per tuo figlio",
+    "familyStepsLabel": "Prepara la chiamata di tuo figlio",
+    "familySteps": [
+      {
+        "title": "Rendila tua",
+        "body": "Aggiungi un nome o un desiderio di Natale, se vuoi. È facoltativo."
+      },
+      {
+        "title": "Mettetevi comodi",
+        "body": "Trova un posto tranquillo, controlla l’audio e consenti il microfono."
+      },
+      {
+        "title": "Lascia che saluti",
+        "body": "Resta vicino mentre tuo figlio chiacchiera, fantastica e interrompe."
+      }
+    ],
+    "santaFeature": "Una conversazione serena, al ritmo di tuo figlio.",
+    "optionalPersonalization": "Aggiungi un nome o un desiderio (facoltativo)",
+    "editPersonalization": "Modifica i dettagli facoltativi della chiamata",
+    "soundCheck": "Riproduci un suono di prova",
+    "soundPlaying": "Riproduzione in corso…",
+    "soundCheckBefore": "Una rapida prova dell’altoparlante. Non servono microfono né minuti.",
+    "soundCheckAfter": "Hai sentito il suono? Sei pronto. Altrimenti controlla il volume o l’uscita audio.",
+    "soundCheckError": "Il suono non è stato riprodotto. Controlla il volume del dispositivo e riprova.",
+    "connectedTimeOnly": "I minuti partono quando ti colleghi.",
+    "preflightDisclosure": "Voce IA · Microfono richiesto",
+    "noMinutesTitle": "Tempo di chiamata insufficiente",
+    "callsInEnglishNotice": "Per ora le chiamate sono in inglese.",
+    "signInRequired": "Accedi per chiamare Babbo Natale"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "I tuoi minuti sono pronti. Goditi un po’ più di magia!",
+    "timeForALittleWonder": "MINUTI DI CHIAMATA",
+    "moreMomentsMoreMagic": "I tuoi minuti di chiamata",
+    "yourFamilysTimeWithTheNorthPole": "Controlla il tempo rimasto e le chiamate passate.",
+    "yourCallTime": "IL TUO TEMPO DI CHIAMATA",
+    "minutesAvailable": "minuti disponibili",
+    "onlyConnectedCallTimeIsCounted": "Viene conteggiato solo il tempo di chiamata collegata.",
+    "aLittleMoreTimeTogether": "Un po’ più di tempo insieme",
+    "noSubscriptionsJustMoments": "Nessun abbonamento. Solo momenti.",
+    "aFamilyFavorite": "IL PREFERITO DELLE FAMIGLIE",
+    "minutes": "minuti",
+    "addMinutes": "Aggiungi minuti",
+    "comingSoon": "Prossimamente",
+    "oneTimePurchase": "Acquisto singolo",
+    "minutePacksAreNotOnSaleYet": "I pacchetti di minuti non sono ancora in vendita. Goditi i minuti di benvenuto in omaggio.",
+    "yourLittleMoments": "Cronologia chiamate",
+    "yourFirstMemoryIsJustACall": "Il tuo primo ricordo è a una chiamata di distanza.",
+    "freePreviewTitle": "10 minuti di benvenuto per browser",
+    "freePreviewBody": "I minuti di benvenuto non si ricaricano ogni giorno. I minuti extra non sono ancora in vendita.",
+    "startAnotherCall": "Incontra i tuoi amici di Natale"
+  },
+  "parents": {
+    "makeYourselfAtHome": "FAI COME A CASA TUA",
+    "yourCallSettings": "Rendi la sua chiamata un po’ più personale",
+    "chooseALanguageOrAddOptionalDetails": "Prepara una piccola sorpresa di Natale. Aggiungi solo ciò che vuoi far sapere al personaggio.",
+    "loadingSettings": "Caricamento impostazioni…",
+    "yourFamilyDetailsAndCallHistoryHave": "I dati della famiglia e la cronologia delle chiamate sono stati cancellati.",
+    "pleaseCheckEachNameAndAge3": "Controlla ogni nome ed età (3–17).",
+    "savedTheNorthPoleIsReadyFor": "Salvato. Il Polo Nord è pronto per la tua famiglia.",
+    "personalizeYourCalls": "Personalizza le tue chiamate",
+    "optionalAddUpToFourProfilesOr": "Facoltativo. Un nome e un piccolo dettaglio possono aiutare ad avviare la conversazione. Puoi anche chiamare senza aggiungere nulla.",
+    "youCanCallWithoutAddingAProfile": "Puoi chiamare senza aggiungere un profilo.",
+    "firstName": "Nome",
+    "whatDoTheyGoBy": "Come lo chiamate?",
+    "age": "Età",
+    "aChristmasWish": "Un desiderio di Natale",
+    "optional": "Facoltativo",
+    "aToyTrainASnowyAdventure": "Un trenino giocattolo, un’avventura sulla neve…",
+    "somethingToCelebrate": "Qualcosa da festeggiare",
+    "theyHelpedTheirLittleSisterThisWeek": "Questa settimana ha aiutato la sorellina.",
+    "addAChild": "Aggiungi un bambino",
+    "makeYourselvesAtHome": "Fate come a casa vostra",
+    "conversationLanguage": "Lingua della conversazione",
+    "callProcessingServices": "Le chiamate usano Agora, Deepgram, OpenAI ed ElevenLabs. Condividi solo informazioni che ti va di includere in una conversazione.",
+    "saveSettings": "Salva impostazioni",
+    "youreInControl": "Hai tu il controllo.",
+    "theseAreAiStoryCharactersTheyCan": "Sono personaggi di fantasia con IA. Possono sbagliare. Termina la chiamata quando vuoi.",
+    "noCameraRequired": "Nessuna fotocamera necessaria.",
+    "noRecordingsSavedByThisApp": "Questa app non salva registrazioni.",
+    "namesAndWishesStayInThisBrowser": "Nomi e desideri restano in questo browser finché non avvii una chiamata.",
+    "callDurationAndMinuteBalanceAreSaved": "La durata delle chiamate e il saldo dei minuti sono salvati sul server.",
+    "aNoteAboutYourMinutes": "Una nota sui tuoi minuti",
+    "yourBalanceBelongsToThisBrowserClearing": "Il tuo saldo appartiene a questo browser. Cancellando i cookie o cambiando dispositivo non viene trasferito. Gli acquisti al momento non sono disponibili.",
+    "clearFamilyData": "Cancella i dati della famiglia",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "Questo rimuove i profili della famiglia, la cronologia delle chiamate e i minuti rimanenti dall’account di questo browser.",
+    "keepMyData": "Mantieni i miei dati",
+    "yesClearIt": "Sì, cancella",
+    "childNumber": "Bambino {{number}}",
+    "removeChild": "Rimuovi il bambino {{number}}",
+    "settingsTitle": "Impostazioni di chiamata",
+    "settingsIntro": "Qualche dettaglio per un saluto più personale.",
+    "childrenTitle": "Bambini",
+    "childrenHint": "Facoltativo. Aggiungi fino a quattro bambini.",
+    "installApp": "Aggiungi alla schermata Home",
+    "nameExample": "Nome",
+    "wishExample": "Un trenino giocattolo",
+    "deedExample": "Ha aiutato un amico",
+    "optionalAge": "Età (facoltativa, 3–17)",
+    "unsaved": "Modifiche non salvate",
+    "saved": "Tutte le modifiche salvate",
+    "privacyAndData": "Privacy e dati",
+    "localDetails": "I dettagli vengono salvati in questo browser e condivisi con i nostri servizi di IA solo quando chiami.",
+    "browserBalance": "I minuti restano in questo browser. Questa app non salva registrazioni delle chiamate.",
+    "leaveTitle": "Uscire senza salvare?",
+    "leaveHint": "Le modifiche non sono state salvate.",
+    "keepEditing": "Continua a modificare",
+    "discardChanges": "Annulla modifiche"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — Un pizzico di magia natalizia",
+    "makeALittleChristmasMagicPersonalizedConversations": "Regala a tuo figlio un po’ di magia natalizia con una chiamata vocale dal vivo con Babbo Natale IA. Personalizzazione facoltativa, risposte naturali e nessuna fotocamera necessaria.",
+    "thisPathIsALittleSnowy": "Questo sentiero è un po’ innevato.",
+    "backToTheNorthPole": "Torna al Polo Nord",
+    "shareAlt": "Babbo Natale sorride dentro un cerchio dorato sopra un villaggio innevato.",
+    "operatingSystem": "Browser web",
+    "browserRequirements": "Richiede JavaScript, accesso a Internet e il permesso del microfono per le chiamate"
+  },
+  "characters": {
+    "santa": {
+      "name": "Babbo Natale",
+      "short": "Babbo Natale",
+      "tag": "Un momento tutto per tuo figlio",
+      "description": "Un familiare «oh oh oh», desideri di Natale e spazio per la fantasia di tuo figlio.",
+      "greeting": "Un caloroso saluto da Babbo Natale, pronto quando lo è tuo figlio."
+    },
+    "mrsClaus": {
+      "name": "Mamma Natale",
+      "short": "Mamma Natale",
+      "tag": "Un caloroso benvenuto al Polo Nord",
+      "description": "Storie accoglienti, segreti dei biscotti e un pizzico di gentilezza.",
+      "greeting": "Entra, tesoro. C’è sempre posto per un’altra storia."
+    },
+    "comet": {
+      "name": "Cometa",
+      "short": "Cometa",
+      "tag": "Il tuo nuovo amico renna",
+      "description": "Avventure in slitta e risate con la squadra del Polo Nord.",
+      "greeting": "Pronto per una piccola avventura da renna?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "Un piccolo saluto",
+      "caption": "Un bel momento di Natale."
+    },
+    "moments": {
+      "title": "Più cose da dirsi",
+      "caption": "Qualche desiderio. Qualche sorriso in più."
+    },
+    "magic": {
+      "title": "Che la magia continui",
+      "caption": "Più tempo al Polo Nord per la famiglia."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Usa questo sito per effettuare le richieste.",
+    "minutePurchasesAreNotAvailableYetYour": "L’acquisto di minuti non è ancora disponibile. I tuoi minuti di benvenuto sono pronti.",
+    "chooseAValidMinutePack": "Scegli un pacchetto di minuti valido.",
+    "checkoutIsTemporarilyUnavailable": "Il pagamento è temporaneamente non disponibile.",
+    "purchasesAreUnavailable": "Gli acquisti non sono disponibili.",
+    "invalidReceipt": "Ricevuta non valida.",
+    "paymentHasNotBeenVerifiedPleaseTry": "Il pagamento non è stato ancora verificato. Riprova tra poco.",
+    "notFound": "Non trovato",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "Il servizio è temporaneamente non disponibile. Riprova.",
+    "todaysCallLimitHasBeenReachedPlease": "Hai usato le 12 chiamate di oggi in questo browser. I minuti rimanenti ti aspettano quando il limite si azzera.",
+    "aCallIsAlreadyOpenEndIt": "C’è già una chiamata aperta. Terminala prima di avviarne un’altra.",
+    "youNeedMoreCallMinutes": "Ti servono più minuti di chiamata.",
+    "callDoesNotMatchThisBrowser": "La chiamata non corrisponde a questo browser.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Controlla i dati della famiglia e riprova.",
+    "theNorthPoleCouldNotConnectPlease": "Il Polo Nord non è riuscito a collegarsi. Riprova. Nessun minuto viene usato prima che la chiamata si colleghi.",
+    "networkCallLimit": "Questa rete condivisa ha raggiunto il limite giornaliero di chiamate. I tuoi minuti rimanenti sono al sicuro; riprova dopo l’orario di azzeramento.",
+    "videoUnavailable": "L’immagine di Babbo Natale non arriva. Riprova",
+    "videoCapacityUnavailable": "La linea video di Babbo Natale è piena in questo momento."
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "terms": "Termini",
+    "contact": "Contatti",
+    "navigation": "Link utili",
+    "how": "Come funziona"
+  },
+  "legal": {
+    "updated": "Ultimo aggiornamento: {{date}}",
+    "contactTitle": "Contatti",
+    "contactText": "Domande o richieste sui dati:",
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "description": "Come Call Santa Claus gestisce l’audio delle chiamate, i dati facoltativi dei bambini, l’archiviazione del browser, le statistiche e la cancellazione dei dati.",
+      "intro": "Come gestiamo le tue informazioni quando chiami Babbo Natale.",
+      "sections": [
+        {
+          "title": "I dati che condividi",
+          "body": "I profili sono facoltativi. Nomi, età, desideri e preferenze di chiamata restano in questo browser finché non avvii una chiamata; a quel punto i dati selezionati vengono condivisi con i nostri servizi di IA. Evita di condividere indirizzi, nomi di scuole o altre informazioni sensibili."
+        },
+        {
+          "title": "Voce e video",
+          "body": "Le chiamate inviano l’audio del microfono e il testo della conversazione a servizi di comunicazione e di IA. Le videochiamate usano anche un servizio di avatar. La fotocamera è spenta per impostazione predefinita; l’anteprima facoltativa di te stesso resta sul tuo dispositivo. Questa app non salva registrazioni né trascrizioni complete delle chiamate. I fornitori applicano le proprie regole di conservazione. Terminare una chiamata interrompe l’accesso a microfono e fotocamera."
+        },
+        {
+          "title": "Chiamate regalo e account mittente",
+          "body": "Per inviare una chiamata di Babbo Natale, accedi con Google o con un’email monouso inviata da Resend. Conserviamo l’account e l’email di chi invia. Per ogni regalo salviamo ciò che è stato inserito: il nome del bambino, il nome e la parentela di chi invia, l’argomento, il breve messaggio, l’occasione e la lingua, oltre a limiti e stato. Chi ha il link vede il nome del bambino e chi lo invia nell’anteprima del link, e il messaggio completo nella pagina del regalo. I dati vengono eliminati alla scadenza del link (30 giorni dopo la creazione) o appena chi invia elimina il regalo; eliminare l’account elimina tutti i suoi regali. I nostri fornitori di voce e IA trattano i dati per far pronunciare a Babbo Natale il saluto durante la chiamata. Accedi per chiamare Babbo Natale o rispondere alla sua chiamata. Chi invia vede se il regalo è stato aperto, se il saluto è stato ascoltato o se c’è stata una chiamata, mai la conversazione del bambino. Dopo l’accesso riceverai una sola email di benvenuto."
+        },
+        {
+          "title": "Archiviazione e sicurezza",
+          "body": "Un cookie di sessione, valido fino a un anno, collega questo browser ai tuoi minuti e alla cronologia. Se scegli una lingua per il sito, un cookie di preferenza la ricorda fino a un anno. Conserviamo il tuo saldo, fino a 50 chiamate recenti e le informazioni sulla sessione attiva. I servizi di hosting e di elaborazione ricevono i dati tecnici necessari al funzionamento; un valore derivato dall’IP aiuta a prevenire gli abusi."
+        },
+        {
+          "title": "Le tue scelte",
+          "body": "In Privacy e dati puoi cancellare i profili familiari, la cronologia delle chiamate e i minuti rimanenti, oppure eliminare il tuo account e i regali. I registri di sicurezza necessari e gli eventuali identificatori di pagamento vengono conservati separatamente. È anche possibile cancellare la memoria del browser, ma i minuti non vengono trasferiti tra i browser. I rapporti di analisi sono separati e non vengono cancellati cancellando i dati della famiglia. Aggiorniamo questa politica man mano che il servizio cambia."
+        },
+        {
+          "title": "Diagnostica delle chiamate",
+          "body": "Per monitorare il servizio e risolvere i problemi, inviamo le fasi della chiamata, le categorie di provenienza e il Paese o la regione approssimativi a un canale operativo Feishu ad accesso limitato. Per chi ha effettuato l’accesso, le notifiche possono includere il nome dell’account, l’ID dell’account sul sito e l’e-mail verificata. Per gli ospiti possono mostrare un riferimento temporaneo della visita. Se Do Not Track o Global Privacy Control è attivo, omettiamo identità, provenienza e posizione. Le notifiche non contengono audio, trascrizioni o dati del profilo dei bambini. Gli stessi dati dell’account possono comparire nelle notifiche sui clic sui link di Agora Recipes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termini di utilizzo",
+      "description": "Termini di Call Santa Claus: conversazioni con IA, uso corretto, minuti di chiamata, disponibilità del servizio e privacy.",
+      "intro": "Usando Call Santa Claus accetti questi termini.",
+      "sections": [
+        {
+          "title": "L’esperienza",
+          "body": "Babbo Natale e gli altri personaggi sono IA, non persone reali. Le risposte possono essere imprecise o inadatte e non costituiscono consulenza professionale, aiuto d’emergenza o promesse di regali. Puoi terminare una chiamata in qualsiasi momento."
+        },
+        {
+          "title": "Uso corretto",
+          "body": "Utilizzare il servizio in modo lecito. Non aggirare i limiti, utilizzare in modo improprio le credenziali, interrompere le chiamate o condividere contenuti senza autorizzazione. Invia chiamate regalo solo ai bambini i cui adulti li accoglieranno e mantieni i messaggi gentili: niente scherzi, insulti o informazioni personali. Evita informazioni private o sensibili su te stesso o sugli altri."
+        },
+        {
+          "title": "Minuti e disponibilità",
+          "body": "Solo il tempo collegato consuma i tuoi minuti. Si applicano limiti di chiamata e di utilizzo. I minuti restano in questo browser e non si trasferiscono se cancelli i cookie o cambi dispositivo. Al momento i pacchetti di minuti non sono in vendita. Le chiamate richiedono il permesso del microfono e l’accesso a Internet; rete, capacità del servizio o manutenzione possono interromperle."
+        },
+        {
+          "title": "Privacy e modifiche",
+          "body": "La nostra Informativa sulla privacy spiega come trattiamo i dati. I siti collegati hanno le proprie politiche. Possiamo modificare le funzioni o questi termini; la data sopra indica l’ultimo aggiornamento. Smetti di usare il servizio se non sei d’accordo."
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "UN PO’ DI SAPERE DAL POLO NORD",
+    "title": "Come chiamare Babbo Natale online",
+    "intro": "Guarda un Babbo Natale animato con IA mentre parli, fino a 2 minuti. La fotocamera è spenta per impostazione predefinita. Durante la chiamata puoi attivare un’anteprima privata di te stesso; la vedi solo tu.",
+    "howTitle": "Avvia una chiamata con Babbo Natale in tre passi",
+    "steps": [
+      {
+        "title": "Prepara una piccola sorpresa",
+        "body": "Accedi per chiamare Babbo Natale o rispondere alla sua chiamata. Aggiungi un nome o un desiderio di Natale, se vuoi. È facoltativo."
+      },
+      {
+        "title": "Controllate l’audio insieme",
+        "body": "Trova un posto tranquillo e riproduci il suono di prova prima di chiamare. Consenti il microfono quando richiesto. La fotocamera è spenta per impostazione predefinita; l’anteprima facoltativa di te stesso resta sul tuo dispositivo."
+      },
+      {
+        "title": "Lascia che tuo figlio saluti",
+        "body": "Resta vicino mentre tuo figlio parla. Le risposte brevi vanno benissimo, e può interrompere. Puoi disattivare il microfono o terminare la chiamata in qualsiasi momento."
+      }
+    ],
+    "faqTitle": "Domande frequenti sulla chiamata a Babbo Natale",
+    "faq": [
+      {
+        "question": "Mio figlio può parlare con Babbo Natale in tempo reale?",
+        "answer": "È una conversazione dal vivo con un personaggio interpretato da un’IA, non con una persona né con il vero Babbo Natale. I personaggi ascoltano e rispondono con una voce generata e possono sbagliare."
+      },
+      {
+        "question": "Posso chiamare Babbo Natale gratis?",
+        "answer": "Il tuo browser riceve 10 minuti di benvenuto gratuiti al primo utilizzo del servizio, con limiti di utilizzo. Tornare sulla pagina non ricarica il saldo. Al momento non sono in vendita pacchetti di minuti aggiuntivi."
+      },
+      {
+        "question": "Mi serve il numero di telefono di Babbo Natale?",
+        "answer": "No. Avvia qui una chiamata con Babbo Natale dal browser, usando microfono e connessione a Internet. Questo sito non fornisce un numero di telefono e non effettua normali telefonate. Possono applicarsi i costi abituali del tuo fornitore Internet."
+      },
+      {
+        "question": "È una videochiamata o una chiamata FaceTime con Babbo Natale?",
+        "answer": "Guarda un Babbo Natale animato con IA mentre parli, fino a 2 minuti. La fotocamera è spenta per impostazione predefinita. Durante la chiamata puoi attivare un’anteprima privata di te stesso; la vedi solo tu."
+      },
+      {
+        "question": "Posso chiamare Babbo Natale online senza scaricare un’app?",
+        "answer": "Sì. Apri un link regalo di Babbo Natale in un browser compatibile, accedi e consenti l’accesso al microfono quando rispondi. Serve una connessione a Internet. L’installazione dell’app è facoltativa."
+      },
+      {
+        "question": "Babbo Natale può chiamare mio figlio?",
+        "answer": "Sì, con un link regalo. Compila il modulo sulla home page, accedi e invia il collegamento. Quando l’adulto lo apre, il bambino vede una chiamata in arrivo di Babbo Natale, risponde e ascolta un breve messaggio personale. Questo sito Web non effettua chiamate telefoniche né pianifica chiamate."
+      },
+      {
+        "question": "Come faccio a inviare una chiamata da Babbo Natale a un bambino?",
+        "answer": "Inserisci il nome del bambino, il nome e la relazione del mittente, qualcosa che Babbo Natale possa menzionare e l'occasione. Accedi con Google o tramite un collegamento inviato via email, quindi condividi il collegamento con l'adulto del bambino. Ogni regalo include un breve messaggio personale di Babbo Natale e 3 minuti di chat dal vivo condivisi da chiunque apra il collegamento. Il tuo primo link regalo è gratuito. Per far arrivare gli auguri di Babbo Natale a più bambini, aiutaci a spargere la voce: condividi sui social il messaggio che hai ricevuto. Se a tuo figlio va di farsi riprendere, ci piacerebbe vedere la sua reazione mentre lo guarda. Inserisci l’hashtag #agora nel video stesso. Inviaci il link al tuo post. Per ogni nuovo post che approviamo, potrai creare altri 3 link regalo."
+      },
+      {
+        "question": "Cosa vede il bambino quando apre un link regalo?",
+        "answer": "Accedi per chiamare Babbo Natale o rispondere alla sua chiamata. Una chiamata in arrivo da Babbo Natale. Dopo aver risposto, Babbo Natale dice il loro nome, menziona chi ha inviato la chiamata e condivide un breve messaggio. Il bambino può quindi parlare con un Babbo Natale AI nella lingua del dono quando la voce è disponibile. Chi invia vede se il regalo è stato aperto, se il saluto è stato ascoltato o se c’è stata una chiamata, mai la conversazione del bambino."
+      },
+      {
+        "question": "Quanto dura una chiamata con Babbo Natale?",
+        "answer": "Guarda un Babbo Natale animato con IA mentre parli, fino a 2 minuti. La fotocamera è spenta per impostazione predefinita. Durante la chiamata puoi attivare un’anteprima privata di te stesso; la vedi solo tu. I minuti partono quando ti colleghi."
+      },
+      {
+        "question": "Posso personalizzare una chiamata con Babbo Natale?",
+        "answer": "Sì. Nomi, età, desideri e buone azioni facoltativi possono personalizzare la conversazione. Puoi anche chiamare senza aggiungere nulla. Evita di condividere informazioni sensibili."
+      },
+      {
+        "question": "In quali lingue posso parlare con Babbo Natale?",
+        "answer": "Per ora le chiamate sono in inglese."
+      },
+      {
+        "question": "Le chiamate con Babbo Natale vengono registrate?",
+        "answer": "Questa applicazione non salva registrazioni audio né trascrizioni complete nel tuo account. L’audio dal vivo e il testo della conversazione sono elaborati da servizi di comunicazione e di IA. L’Informativa sulla privacy descrive l’archiviazione del browser, i dati delle chiamate e l’elaborazione."
+      },
+      {
+        "question": "Perché la mia chiamata con Babbo Natale non funziona?",
+        "answer": "Controlla il permesso del microfono, l’uscita audio e la connessione a Internet. Il pannello di preparazione mostra i minuti disponibili e il limite giornaliero di chiamate. Se c’è già una chiamata attiva, terminala prima di riprovare. Usa l’azione indicata nel messaggio di errore; con un limite giornaliero potrebbe essere necessario attendere l’orario di azzeramento indicato."
+      },
+      {
+        "question": "Posso usare i miei minuti su un altro dispositivo o offline?",
+        "answer": "Le chiamate vocali richiedono una connessione a Internet. L’app installata può mostrare una pagina di aiuto offline, ma non può effettuare chiamate offline. Il saldo dei minuti appartiene alla sessione di questo browser e non viene trasferito automaticamente tra dispositivi."
+      }
+    ],
+    "helpTitle": "Aiuto per la chiamata con Babbo Natale",
+    "helpBody": "Se il microfono è bloccato, consenti l’accesso nelle impostazioni del sito del browser e riprova. Controlla la connessione a Internet, chiudi eventuali chiamate attive duplicate e usa le cuffie se senti l’eco.",
+    "contact": "Contattaci",
+    "learnMore": "Come funziona e FAQ",
+    "shortFaq": "Domande sulla chiamata a Babbo Natale",
+    "allQuestions": "Leggi la guida e tutte le domande sulla chiamata a Babbo Natale",
+    "backToCalls": "Chiama Babbo Natale online"
+  },
+  "offline": {
+    "title": "Il Polo Nord è un po’ fuori portata.",
+    "description": "Sembra che tu sia offline. Connettiti a Internet per avviare una chiamata vocale o ricaricare il sito.",
+    "privacy": "Le chiamate, i dati del profilo e il saldo dei minuti non vengono salvati nella cache offline.",
+    "retry": "Riprova",
+    "pageTitle": "Offline — Call Santa Claus",
+    "home": "Torna al Polo Nord",
+    "online": "Il dispositivo è di nuovo online. Riprova quando vuoi."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "OPEN SOURCE",
+    "title": "Open source su Agora Recipes",
+    "body": "Vuoi crearne uno tuo? Scopri esempi open source e guide passo passo su Agora Recipes per creare e pubblicare un giocattolo vocale natalizio per amici e bambini.",
+    "cta": "Crea il tuo",
+    "newTab": "Si apre in una nuova scheda.",
+    "headerLabel": "Open source su <brand/> Recipes",
+    "capacityBody": "Questo progetto è open source. Crea la tua app per chiamare Babbo Natale su Agora Recipes.",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "Con affetto dal Polo Nord."
+  },
+  "feedback": {
+    "notifications": "Notifiche",
+    "dismiss": "Chiudi notifica",
+    "offlineTitle": "Sei offline",
+    "offlineBody": "Le chiamate richiedono una connessione a Internet. Riconnettiti e riprova.",
+    "onlineTitle": "Sei di nuovo online",
+    "onlineBody": "La connessione è stata ripristinata. Puoi riprovare la chiamata.",
+    "actionFailed": "Non ha funzionato",
+    "checkDetails": "Controlla i tuoi dati",
+    "settingsSaved": "Impostazioni salvate",
+    "dataCleared": "I tuoi dati sono stati cancellati",
+    "accountFailed": "Non siamo riusciti a caricare il saldo delle chiamate",
+    "progressNotSaved": "I progressi non sono stati salvati",
+    "dailyLimitTitle": "Le chiamate di oggi sono esaurite",
+    "resetsAt": "Di nuovo disponibile: {{time}}.",
+    "callsRemaining_one": "Limite giornaliero: {{count}} chiamata rimasta. Servono anche minuti disponibili.",
+    "callsRemaining_other": "Limite giornaliero: {{count}} chiamate rimaste. Servono anche minuti disponibili.",
+    "networkRemaining_one": "Limite della rete condivisa: oggi resta {{count}} chiamata. Servono anche minuti disponibili.",
+    "networkRemaining_other": "Limite della rete condivisa: oggi restano {{count}} chiamate. Servono anche minuti disponibili.",
+    "callFailed": "La chiamata non è potuta continuare",
+    "tryAgainHint": "Puoi riprovare dopo aver controllato la connessione.",
+    "noRetryHint": "Controlla Minuti per il tempo di chiamata rimasto.",
+    "audioNeedsTap": "Tocca per sentire il tuo personaggio",
+    "audioNeedsTapBody": "Il browser ha messo in pausa l’audio. Usa il pulsante di riproduzione audio nella chiamata.",
+    "interruptFailed": "Non siamo riusciti a fermare la risposta",
+    "micFailed": "Non è stato possibile cambiare il microfono",
+    "settlementPending": "I tuoi minuti sono ancora in aggiornamento",
+    "checkingAvailability": "Verifica della disponibilità delle chiamate…",
+    "preparingCall": "Preparazione della chiamata…",
+    "callDownloadFailed": "Non siamo riusciti a preparare la chiamata. Controlla la connessione e ricarica la pagina.",
+    "reloadPage": "Ricarica la pagina",
+    "dailyPolicy": "Fino a 12 chiamate collegate per browser al giorno. Si applica anche un limite per rete condivisa. Le connessioni non riuscite non contano come chiamata.",
+    "videoCapacityTitle": "La linea video di Babbo Natale è piena"
+  },
+  "preparation": {
+    "personalize": "Aggiungi un nome o un desiderio (facoltativo)",
+    "scope": "Scegli chi partecipa o aggiungi un nome e un desiderio. Le modifiche valgono solo per questa chiamata; le impostazioni salvate restano invariate.",
+    "who": "Chi partecipa a questa chiamata?",
+    "nameHint": "Aggiungi un nome o rimuovi questa persona per chiamare senza i suoi dati.",
+    "selected_zero": "Nessun nome selezionato — puoi chiamare anche senza nomi.",
+    "selected_one": "1 persona selezionata per questa chiamata.",
+    "selected_many": "{{count}} persone selezionate per questa chiamata.",
+    "selected_other": "{{count}} persone selezionate per questa chiamata.",
+    "tips": "Consigli per la chiamata"
+  },
+  "video": {
+    "choose": "Tipo di chiamata",
+    "voiceShort": "Voce",
+    "videoShort": "Video",
+    "voice": "Chiamata vocale",
+    "video": "Videochiamata",
+    "start": "Avvia videochiamata",
+    "disclosure": "Babbo Natale IA · video animato dal vivo",
+    "explanation": "Guarda un Babbo Natale animato con IA mentre parli, fino a 2 minuti. La fotocamera è spenta per impostazione predefinita. Durante la chiamata puoi attivare un’anteprima privata di te stesso; la vedi solo tu.",
+    "pictureUnavailable": "L’immagine di Babbo Natale non arriva.",
+    "unavailable": "L’immagine di Babbo Natale non arriva. Riprova",
+    "localPreview": "La tua anteprima privata della fotocamera",
+    "cameraOn": "Fotocamera accesa",
+    "cameraOff": "Fotocamera spenta",
+    "cameraWaiting": "Apertura…",
+    "onlyYou": "Solo sul tuo dispositivo",
+    "cameraError": "Fotocamera non disponibile. Consenti l’accesso alla fotocamera nel browser per riprovare. Puoi continuare a parlare.",
+    "focusSanta": "Inquadra Babbo Natale",
+    "fullScene": "Mostra tutta la scena",
+    "preflightDisclosure": "Video IA · Microfono richiesto · Fotocamera spenta per impostazione predefinita"
+  },
+  "pwa": {
+    "title": "Un po’ più vicino al Polo Nord",
+    "description": "Aggiungi Call Santa alla schermata Home. Aprila con un tocco e goditi una finestra app a schermo intero.",
+    "install": "Aggiungi alla schermata Home",
+    "installedTitle": "La tua app del Polo Nord è pronta",
+    "installedDescription": "Apri Call Santa dalla schermata Home. Le chiamate richiedono una connessione a Internet.",
+    "close": "Chiudi la guida all’installazione",
+    "done": "Ho capito",
+    "offline": "Sei offline. Le chiamate richiedono una connessione a Internet.",
+    "updateTitle": "È pronta una nuova versione di Call Santa.",
+    "updateAfterCall": "L’app si aggiornerà al termine della chiamata.",
+    "updateAfterSave": "L’app si aggiornerà dopo il salvataggio delle modifiche.",
+    "browserNote": "Se non vedi l’opzione di installazione, apri questo sito in Safari su iPhone o in Chrome su Android. L’installazione è facoltativa; puoi continuare a usare il sito.",
+    "balanceNote": "Le chiamate richiedono comunque Internet. L’installazione non aggiunge minuti. Alcuni browser tengono saldo e impostazioni dell’app installata separati da quelli del sito.",
+    "steps": {
+      "ios": [
+        "Apri il menu Condividi del browser.",
+        "Scegli Aggiungi alla schermata Home. Attiva Apri come app web, se presente.",
+        "Tocca Aggiungi, poi apri Call Santa dalla schermata Home."
+      ],
+      "android": [
+        "Apri il menu del browser.",
+        "Scegli Installa app o Aggiungi a schermata Home e segui le istruzioni.",
+        "Apri Call Santa dalla schermata Home."
+      ],
+      "desktop": [
+        "Cerca Installa nella barra degli indirizzi o nel menu del browser.",
+        "Scegli Installa e segui le istruzioni del browser.",
+        "Apri Call Santa dalle tue app. Se il browser non offre l’installazione, continua a usare questo sito."
+      ]
+    },
+    "later": "Più tardi",
+    "installUnavailable": "Il browser non è riuscito ad aprire l’installazione. Puoi seguire i passaggi qui sotto."
+  },
+  "seo": {
+    "home": {
+      "title": "Videochiama gratis Babbo Natale · Regala una chiamata di Babbo Natale",
+      "description": "Condividilo con l'adulto del bambino tramite messaggio o WhatsApp. Il bambino risponde, sente Babbo Natale pronunciare il suo nome, quindi può chattare dal vivo.",
+      "shareTitle": "Regala una videochiamata da Babbo Natale",
+      "shareImageTitle": "Videochiamata di Babbo Natale",
+      "shareImageCta": "Regala una chiamata",
+      "shareDescription": "Condividi il link del regalo. Babbo Natale saluta tuo figlio per nome, gli dice chi ha preparato la sorpresa e chiacchiera con lui in diretta."
+    },
+    "how": {
+      "title": "Come chiamare Babbo Natale online — Minuti gratis e FAQ",
+      "description": "Guarda un Babbo Natale animato con IA mentre parli, fino a 2 minuti. La fotocamera è spenta per impostazione predefinita. Durante la chiamata puoi attivare un’anteprima privata di te stesso; la vedi solo tu."
+    },
+    "minutes": {
+      "title": "I tuoi minuti di chiamata — Call Santa Claus",
+      "description": "Controlla il tempo di chiamata rimasto su questo browser e le conversazioni natalizie recenti. Per ora non è possibile acquistare minuti."
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy — Call Santa Claus",
+      "description": "Come Call Santa Claus gestisce l’audio delle chiamate, i dati facoltativi dei bambini, l’archiviazione del browser, le statistiche e la cancellazione dei dati."
+    },
+    "terms": {
+      "title": "Termini di utilizzo — Call Santa Claus",
+      "description": "Termini di Call Santa Claus: conversazioni con l’IA, uso corretto, minuti di chiamata, disponibilità del servizio e privacy."
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "Una chiamata di Babbo Natale ti aspetta: chiama Babbo Natale",
+      "description": "Qualcuno ha preparato una chiamata di Babbo Natale. Aprilo quando il bambino è pronto per sentire Babbo Natale salutarlo.",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "Incolla il link al tuo post pubblico su Facebook, Instagram, YouTube, TikTok o un altro social.",
+      "morePlatforms": "Altri esempi di piattaforme",
+      "url": "Link del post",
+      "submit": "Invia per la verifica",
+      "submitting": "Invio in corso…",
+      "pending": "Il tuo post è in fase di verifica",
+      "sent": "Al termine ti invieremo il risultato all’indirizzo email del tuo account.",
+      "invalid": "Inserisci un link HTTPS valido al post.",
+      "title": "Il tuo primo link regalo è gratuito.",
+      "reward": "Inviaci il link al tuo post. Per ogni nuovo post che approviamo, potrai creare altri 3 link regalo.",
+      "instructions": "Per far arrivare gli auguri di Babbo Natale a più bambini, aiutaci a spargere la voce: condividi sui social il messaggio che hai ricevuto. Se a tuo figlio va di farsi riprendere, ci piacerebbe vedere la sua reazione mentre lo guarda. Inserisci l’hashtag #agora nel video stesso."
+    },
+    "home": {
+      "title": "Regala al tuo bambino una<lineBreak/><emphasis>videochiamata gratuita di Babbo Natale.</emphasis>",
+      "mobileIntro": "Babbo Natale saluta il tuo bambino per nome.",
+      "body": "Condividilo con l'adulto del bambino tramite messaggio o WhatsApp. Il bambino risponde, sente Babbo Natale pronunciare il suo nome, quindi può chattare dal vivo.",
+      "callNow": "Chiama gratis Babbo Natale",
+      "sendCta": "Regala una chiamata di Babbo Natale",
+      "disclosure": "AI Babbo Natale · 10 minuti di benvenuto gratuiti · Si applicano limiti",
+      "stepsLabel": "Come funziona la chiamata di Babbo Natale",
+      "steps": [
+        {
+          "title": "Dillo un po' a Babbo Natale",
+          "body": "Il nome del bambino, da chi proviene e una cosa da menzionare."
+        },
+        {
+          "title": "Invia il collegamento",
+          "body": "Condividilo con l'adulto del bambino tramite messaggio o WhatsApp."
+        },
+        {
+          "title": "Babbo Natale chiama",
+          "body": "Il bambino risponde, sente Babbo Natale pronunciare il suo nome, quindi può chattare dal vivo."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "UN REGALO DAL POLO NORD",
+      "title": "Regala una chiamata di Babbo Natale",
+      "intro": "Babbo Natale dice il nome del bambino, ti menziona e aggiunge un piccolo messaggio. Ottieni un collegamento da inviare all'adulto del bambino.",
+      "name": "Nome del bambino",
+      "namePlaceholder": "Giglio",
+      "from": "Nome o nickname del mittente",
+      "fromPlaceholder": "Nonna May",
+      "topic": "Di cosa dovrebbe parlare Babbo Natale?",
+      "topics": {
+        "wish": "Il loro desiderio di Natale",
+        "proud": "Qualcosa che hanno fatto bene",
+        "cheer": "Un po' di incoraggiamento"
+      },
+      "detail": {
+        "wish": "Ciò che desiderano",
+        "proud": "Cosa hanno fatto",
+        "cheer": "Le tue parole per loro"
+      },
+      "detailPlaceholder": {
+        "wish": "una bicicletta rossa",
+        "proud": "aiutare a casa",
+        "cheer": "Noi crediamo in te!"
+      },
+      "occasion": "Occasione",
+      "occasions": {
+        "christmas": "Natale",
+        "birthday": "Compleanno",
+        "hello": "Solo per salutarti"
+      },
+      "language": "Lingua",
+      "languageHint": "Scegli la lingua per il saluto e la chiamata live del regalo.",
+      "rules": "Babbo Natale legge queste parole ad alta voce a un bambino, quindi mantienilo gentile. Nessun link, numero di telefono o indirizzo.",
+      "preview": "Anteprima delle parole di Babbo Natale",
+      "previewNote": "Se l'audio non è disponibile, il bambino può leggere questo messaggio.",
+      "create": "Crea il collegamento",
+      "creating": "Concludendo…",
+      "signInTitle": "Accedi per inviare il tuo regalo",
+      "signInBody": "Babbo Natale vuole solo sapere chi manda questo regalo. È gratis e il modulo resta compilato.",
+      "signInGoogle": "Continua con Google",
+      "signInUnavailable": "L'accesso non è disponibile al momento. Per favore riprova più tardi.",
+      "signingIn": "Apertura di Google…",
+      "signedInAs": "Accedi come {{email}}",
+      "signOut": "Esci",
+      "freeAllowance": "Il tuo primo link regalo è gratuito.",
+      "allowance": "Link regalo disponibili · {{remaining}}",
+      "cancel": "Non ora",
+      "email": "La tua email",
+      "emailSent": "Abbiamo inviato un link di accesso a {{email}}. Funziona una volta, per 15 minuti.",
+      "relation": "Rapporto con il bambino",
+      "relationPlaceholder": "Nonna",
+      "bengaliHint": "Il saluto bengalese è scritto. La chiamata dal vivo opzionale è in inglese.",
+      "storageNeeded": "Consenti al browser di salvare il modulo durante l’accesso.",
+      "stepFor": "Per chi è?",
+      "stepFrom": "Da parte di chi?",
+      "stepMessage": "Cosa deve dire Babbo Natale?",
+      "relations": {
+        "grandma": "Nonna",
+        "grandpa": "Nonno",
+        "mom": "Mamma",
+        "dad": "Papà",
+        "aunt": "Zia",
+        "uncle": "Zio",
+        "other": "Altro"
+      },
+      "relationCustom": "Parentela, con parole tue",
+      "more": "Altre opzioni",
+      "previewTitle": "Babbo Natale dirà",
+      "previewSample": "Nomi di esempio finché non scrivi i tuoi.",
+      "submitNote": "Gratis. Accederai prima di creare il link e il modulo resta compilato.",
+      "emailPlaceholder": "tu@esempio.it",
+      "emailSentTitle": "Controlla la posta",
+      "resendIn": "Invia di nuovo tra {{seconds}} s",
+      "resend": "Invia di nuovo il link",
+      "changeEmail": "Usa un’altra email",
+      "orEmail": "Oppure continua con l’email",
+      "emailSend": "Invia link",
+      "sending": "Invio…",
+      "emailRequired": "Inserisci prima la tua email.",
+      "signInFinePrint": "Dopo l’accesso riceverai una sola email di benvenuto.",
+      "googleCancelled": "L’accesso con Google non è stato completato. Riprova o usa la tua email."
+    },
+    "ready": {
+      "title": "Il link del regalo è pronto",
+      "copy": "Copia collegamento",
+      "copied": "Collegamento copiato",
+      "linkLabel": "Collegamento regalo",
+      "open": "Guarda il video di Babbo Natale",
+      "another": "Mandane un altro",
+      "voiceLater": "La voce di Babbo Natale non è disponibile al momento, quindi il bambino vedrà il messaggio scritto di Babbo Natale.",
+      "liveUnavailable": "La chat dal vivo per i regali è piena per oggi. Il bambino riceve ancora il messaggio di Babbo Natale.",
+      "sendTo": "Mandalo all’adulto di {{name}}",
+      "previewCaption": "Cosa vedranno",
+      "shareNative": "Condividi…",
+      "sendWith": "Invia con",
+      "orChooseApp": "Oppure scegli un’app",
+      "moreApps": "Altre app",
+      "fewerApps": "Meno app",
+      "qrLabel": "Codice QR del link del regalo per {{app}}",
+      "qrTitle": "Scansiona con {{app}}",
+      "qrBody": "Apri {{app}}, scansiona questo codice e inoltra la pagina in una chat.",
+      "copyMessage": "Copia messaggio e link",
+      "copiedFor": "Messaggio e link copiati. Incollali in {{app}}.",
+      "openApp": "Apri {{app}}",
+      "message": "Messaggio",
+      "editMessage": "Modifica",
+      "resetMessage": "Ripristina",
+      "messageHint": "Il link viene aggiunto alla fine.",
+      "worksUntil": "Valido fino al {{date}}",
+      "liveIncluded": "{{minutes}} min di chiacchierata dal vivo inclusi",
+      "stored": "Conserviamo i nomi fino ad allora. Puoi eliminarli quando vuoi."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, Babbo Natale ha un saluto tutto per te! Apri la videochiamata per ascoltarlo. Con affetto, {{sender}}",
+      "emailSubject": "Un saluto da Babbo Natale per {{name}}",
+      "emailTips": "Apri il link con l’audio attivo e accedi per rispondere.",
+      "emailSignoff": "Con affetto,\n{{sender}}",
+      "ogTitle": "Un saluto da Babbo Natale per {{name}}",
+      "ogDescription": "Apri la videochiamata per ascoltare il suo saluto.",
+      "imageEyebrow": "Chiamata in arrivo",
+      "imageTitle": "{{recipient}}, ti chiama Babbo Natale!",
+      "imageCta": "Tocca per rispondere",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "Messaggi",
+        "email": "Email"
+      }
+    },
+    "mine": {
+      "details": "Vedi dettagli",
+      "title": "Il tuo Babbo Natale chiama",
+      "empty": "I regali che invii verranno visualizzati qui.",
+      "unnamed": "Chiamata di Babbo Natale",
+      "forName": "Per {{name}}",
+      "sent": "Inviato {{date}}",
+      "opened": "Aperto",
+      "played": "Messaggio ascoltato",
+      "called": "Chiacchierato dal vivo",
+      "waiting": "Non ancora aperto",
+      "expired": "Scaduto",
+      "minutesLeft": "{{time}} chat dal vivo rimasta",
+      "storedNames": "Nomi e messaggi vengono eliminati alla scadenza di ogni link. Elimina un regalo per cancellarli prima.",
+      "deleted": "Regalo eliminato. Il suo link non funziona più.",
+      "deleteFailed": "Non siamo riusciti a eliminarlo. Riprova.",
+      "delete": "Elimina",
+      "deleteFor": "Elimina il regalo per {{name}}",
+      "deleteConfirm": "Eliminare questo regalo? Il suo link smetterà di funzionare."
+    },
+    "blessing": {
+      "listenRecording": "Ascolta la registrazione",
+      "audioPlay": "Riproduci la registrazione",
+      "audioPause": "Metti in pausa la registrazione",
+      "audioProgress": "Posizione di riproduzione",
+      "shareLink": "Condividi questo link",
+      "prompt": "Condividi gli auguri di Babbo Natale con chi ami e aggiungi un tuo pensiero.",
+      "saveVideo": "Scarica video",
+      "uploadVideo": "Carica il video scaricato su {{app}}.",
+      "callAgain": "Parla ancora con Babbo Natale",
+      "shareTitle": "Babbo Natale mi ha fatto gli auguri!",
+      "shareDescription": "Sorprendi chi ami con una videochiamata personalizzata di Babbo Natale.",
+      "shareCta": "Regala una chiamata di Babbo Natale",
+      "message": "Ti auguro un Natale pieno di risate, abbracci e un pizzico di magia del Polo Nord.",
+      "signature": "Con affetto, Babbo Natale",
+      "exchange": "Hai già parlato con Babbo Natale!",
+      "greeting": "Un ricordo del saluto speciale di Babbo Natale per te.",
+      "gift": "Babbo Natale ti ha lasciato un augurio speciale.",
+      "save": "Salva immagine",
+      "share": "Condividi gli auguri",
+      "copied": "Copiato. Puoi incollarlo in un messaggio.",
+      "saveFailed": "Impossibile salvare l’immagine. Riprova.",
+      "shareFailed": "Impossibile condividere gli auguri. Puoi salvare l’immagine.",
+      "videoPending": "Preparazione del video di Babbo Natale…",
+      "videoUnavailable": "Il video di Babbo Natale al momento non è disponibile.",
+      "videoShareFailed": "Impossibile condividere il video. Puoi scaricarlo.",
+      "videoReady": "Il video di Babbo Natale è pronto."
+    },
+    "receive": {
+      "loading": "Apertura della chiamata di Babbo Natale...",
+      "waitingTitle": "{{from}} ha preparato una chiamata di Babbo Natale per {{name}}",
+      "waitingBody": "Prepara lo {{name}} e alza il volume. Quando tocchi il pulsante, la chiamata di Babbo Natale inizia a squillare.",
+      "ring": "Lascia che Babbo Natale chiami",
+      "incoming": "Babbo Natale",
+      "incomingStatus": "sta chiamando {{name}}…",
+      "incomingFrom": "Un regalo da {{from}}",
+      "answer": "Rispondi",
+      "decline": "Non ora",
+      "preparing": "Babbo Natale va a prendere...",
+      "playing": "Babbo Natale sta parlando",
+      "replay": "Ascoltalo di nuovo",
+      "showText": "Leggi le parole di Babbo Natale",
+      "textOnly": "La voce di Babbo Natale non può essere riprodotta in questo momento. Ecco il suo messaggio:",
+      "talkLive": "Parla con Babbo Natale dal vivo",
+      "talkLiveIncluded": "{{time}} di chat dal vivo sono inclusi in questo regalo.",
+      "talkLiveOwn": "I minuti live di questo regalo sono esauriti. La chat utilizza i minuti gratuiti di questo browser.",
+      "liveCapacity": "La chat dal vivo per i regali è piena oggi. Riprova domani o chiama Babbo Natale con i minuti gratuiti di questo browser.",
+      "endTitle": "Buon Natale, {{name}}!",
+      "endBody": "Cosa ti piacerebbe fare dopo?",
+      "thank": "Dillo a {{from}} {{name}} capito",
+      "thankText": "{{name}} ha ricevuto la chiamata di Babbo Natale! Grazie, {{from}} 🎅",
+      "thankCopied": "Messaggio copiato. Incollalo su {{from}}.",
+      "sendAnother": "Invia una chiamata di Babbo Natale a un altro bambino",
+      "callSanta": "Chiama Babbo Natale con i tuoi minuti gratuiti",
+      "invalidTitle": "Questo collegamento per la chiamata di Babbo Natale non funziona",
+      "invalidBody": "Potrebbe mancare parte del collegamento. Chiedi al mittente di condividerlo di nuovo o chiama tu stesso Babbo Natale.",
+      "expiredTitle": "Questa chiamata di Babbo Natale è scaduta",
+      "expiredBody": "Chiedi al mittente un nuovo collegamento o chiama tu stesso Babbo Natale.",
+      "removedTitle": "Questa chiamata di Babbo Natale è stata eliminata",
+      "removedBody": "Chi l’ha inviata ha eliminato questo link. Chiedine uno nuovo o chiama tu Babbo Natale.",
+      "limitedBody": "Da questa rete sono stati aperti troppi link. Aspetta un minuto e riaprilo."
+    },
+    "script": {
+      "hello": "Oh oh oh! Ciao, {{name}}! È Babbo Natale, chiama dal Polo Nord.",
+      "from": "{{from}} mi ha chiesto di farti una chiamata molto speciale.",
+      "senderWithRelation": "{{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "Il Natale è alle porte e gli elfi sono impegnati nel laboratorio.",
+        "birthday": "E ho sentito che è il tuo compleanno! Buon compleanno da tutti al Polo Nord.",
+        "hello": "Volevo solo mandarti un caloroso saluto dal nevoso Polo Nord."
+      },
+      "topic": {
+        "wish": "{{from}} mi dice che hai un desiderio speciale per Natale. Adoro ascoltare i desideri dei bambini!",
+        "wishDetail": "{{from}} mi dice che desideri {{detail}}. Che meraviglioso desiderio da sognare!",
+        "proud": "{{from}} è così orgoglioso di te quest'anno, e lo sono anch'io.",
+        "proudDetail": "{{from}} è così orgoglioso di te per {{detail}}. Ciò ha fatto esultare gli elfi!",
+        "cheer": "{{from}} vuole che tu sappia quanto sei amato.",
+        "cheerDetail": "{{from}} mi ha chiesto di dirti questo: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Continua a essere meraviglioso, {{name}}. Buon Natale!",
+        "birthday": "Ti auguro un compleanno magico, {{name}}. Oh oh oh!",
+        "hello": "Continua a brillare, {{name}}. Oh oh oh!"
+      }
+    },
+    "account": {
+      "title": "Conto mittente regalo",
+      "body": "Accedi per chiamare Babbo Natale o rispondere alla sua chiamata. Conserviamo la tua email e, per ogni regalo, ciò che hai inserito (il nome del bambino, il tuo nome e la parentela, l’argomento, il breve messaggio, l’occasione e la lingua) e il suo stato (aperto, messaggio ascoltato, chiacchierata dal vivo). I dati del regalo vengono eliminati alla scadenza del link, 30 giorni dopo la creazione, o appena elimini il regalo. Eliminando l’account li elimini tutti. Le email di accesso vengono inviate tramite Resend.",
+      "notSignedIn": "Accedi per chiamare Babbo Natale o rispondere alla sua chiamata.",
+      "signedInAs": "Accedi come {{email}}",
+      "signOut": "Esci",
+      "delete": "Elimina account",
+      "deleteConfirm": "Eliminare il tuo account, i regali e i relativi collegamenti?",
+      "deleted": "Il tuo account è stato eliminato.",
+      "deleteFailed": "Non siamo riusciti a eliminare il tuo account. Per favore riprova."
+    },
+    "errors": {
+      "invalid": "Qualcosa in questo dono non va. Per favore controllalo e riprova.",
+      "required": "Per favore compila questo campo.",
+      "length": "Si prega di mantenere i caratteri {{max}}.",
+      "characters": "Si prega di utilizzare solo lettere, come il nome.",
+      "link": "I collegamenti non sono consentiti qui.",
+      "contact": "Si prega di omettere numeri di telefono, e-mail e nomi utente.",
+      "blocked": "Babbo Natale non può dirlo. Per favore, scrivi qualcosa di gentile.",
+      "tooMany": "Troppe richieste in questo momento. Per favore riprova più tardi.",
+      "accountLimit": "Invia il mio post",
+      "accountSeason": "Hai inviato tutte le chiamate a Babbo Natale per questa stagione.",
+      "accountDay": "Hai inviato le chiamate di Babbo Natale di oggi. Puoi inviarne altri domani.",
+      "signIn": "Accedi per inviare una chiamata a Babbo Natale.",
+      "voiceUnavailable": "La voce di Babbo Natale non è disponibile al momento.",
+      "expired": "Questo collegamento per la chiamata di Babbo Natale è scaduto.",
+      "removed": "Questa chiamata di Babbo Natale non è più disponibile.",
+      "liveCapacity": "La chat dal vivo per i regali è piena oggi.",
+      "liveBusy": "Qualcuno sta già parlando con Babbo Natale di questo regalo. Riprova tra qualche minuto.",
+      "email": "Si prega di inserire un indirizzo email valido."
+    },
+    "welcomeEmail": {
+      "subject": "Benvenuti su Call Santa Claus",
+      "title": "Un saluto di Babbo Natale per la tua famiglia",
+      "body": "Il primo link regalo è gratuito. Indica il nome del bambino e un dettaglio che Babbo Natale potrà ricordare. Invia il link a chi si prende cura di lui, così potranno aprirlo insieme al momento giusto."
+    },
+    "email": {
+      "subject": "Link di accesso a Your Call Santa Claus",
+      "heading": "Link di accesso a Your Call Santa Claus",
+      "body": "Tocca il pulsante per accedere. Il collegamento funziona una volta e scade tra {{minutes}} minuti.",
+      "button": "Accedi",
+      "ignore": "Se non sei stato tu a richiederlo, puoi ignorare questa email."
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { runInNewContext } from "node:vm";
-import { canRefreshApp, installHelpPlatform, isKeyboardOpen } from "./pwa";
+import { pwaUpdateAction, installHelpPlatform, isKeyboardOpen } from "./pwa";
 
 describe("PWA mobile behavior", () => {
   it("recognizes iPad desktop user agents without treating ordinary Macs as iPhones", () => {
@@ -10,9 +10,13 @@ describe("PWA mobile behavior", () => {
     expect(installHelpPlatform("Mozilla/5.0 (iPhone)", 5)).toBe("ios");
     expect(installHelpPlatform("Mozilla/5.0 (Linux; Android)", 5)).toBe("android");
   });
-  it("never refreshes over a dialog, editing control, or unfinished form", () => {
-    for (const modal of [false, true]) for (const dirty of [false, true]) for (const editing of [false, true]) {
-      expect(canRefreshApp({ modal, dirty, editing })).toBe(!modal && !dirty && !editing);
+  it("activates or reloads only at an online, unblocked update boundary", () => {
+    const state = { pending: true, activated: false, blocked: false, online: true, boundary: true };
+    expect(pwaUpdateAction(state)).toBe("activate");
+    expect(pwaUpdateAction({ ...state, activated: true })).toBe("reload");
+    for (const blocked of [{ pending: false }, { blocked: true }, { online: false }, { boundary: false }]) {
+      expect(pwaUpdateAction({ ...state, ...blocked })).toBe("wait");
+      expect(pwaUpdateAction({ ...state, ...blocked, activated: true })).toBe("wait");
     }
   });
   it("does not mistake pinch zoom, address-bar movement, or a short screen for a keyboard", () => {
@@ -26,7 +30,7 @@ describe("PWA mobile behavior", () => {
 function worker(windows = [{ id: "current" }]) {
   const handlers: Record<string, (event: any) => void> = {};
   const cache = { addAll: vi.fn().mockResolvedValue(undefined), match: vi.fn().mockResolvedValue(new Response("offline content")) };
-  const caches = { open: vi.fn().mockResolvedValue(cache), keys: vi.fn().mockResolvedValue(["santa-offline-v2", "santa-offline-v3", "another-app"]), delete: vi.fn().mockResolvedValue(true) };
+  const caches = { open: vi.fn().mockResolvedValue(cache), keys: vi.fn().mockResolvedValue(["santa-offline-v2", "santa-offline-v3", "santa-offline-v4", "santa-offline-v5", "another-app"]), delete: vi.fn().mockResolvedValue(true) };
   const fetch = vi.fn().mockRejectedValue(new TypeError("offline"));
   const self = { location: { origin: "https://example.com" }, addEventListener: (name: string, fn: typeof handlers[string]) => { handlers[name] = fn; }, skipWaiting: vi.fn().mockResolvedValue(undefined), clients: { claim: vi.fn().mockResolvedValue(undefined), matchAll: vi.fn().mockResolvedValue(windows) } };
   runInNewContext(readFileSync(new URL("../../public/sw.js", import.meta.url), "utf8"), { self, caches, fetch, URL, Response });
@@ -72,20 +76,17 @@ describe("offline and update safety", () => {
   });
   it("cleans only older Santa fallback caches and claims the first page", async () => {
     const w = worker(); await w.dispatch("activate");
-    expect(w.caches.delete.mock.calls).toEqual([["santa-offline-v2"]]);
+    expect(w.caches.delete.mock.calls).toEqual([["santa-offline-v2"], ["santa-offline-v3"], ["santa-offline-v4"]]);
     expect(w.self.clients.claim).toHaveBeenCalledOnce();
   });
-  it("refuses a manual update when another tab might contain an active call", async () => {
-    const w = worker([{ id: "current" }, { id: "other" }]); const postMessage = vi.fn();
-    await w.dispatch("message", { data: { type: "APPLY_UPDATE" }, source: { id: "current" }, ports: [{ postMessage }] });
-    expect(postMessage).toHaveBeenCalledWith({ type: "UPDATE_BLOCKED" });
-    expect(w.self.skipWaiting).not.toHaveBeenCalled();
+  it("accepts the legacy message from an app tab without navigating any client", async () => {
+    const w = worker([{ id: "current" }, { id: "other" }]);
+    await w.dispatch("message", { data: { type: "APPLY_UPDATE" }, source: { id: "current" }, ports: [] });
+    expect(w.self.skipWaiting).toHaveBeenCalledOnce();
   });
-  it("allows an explicit update only from the sole open app window", async () => {
+  it("ignores update messages from unknown clients", async () => {
     const w = worker();
     await w.dispatch("message", { data: { type: "APPLY_UPDATE" }, source: { id: "wrong" }, ports: [] });
     expect(w.self.skipWaiting).not.toHaveBeenCalled();
-    await w.dispatch("message", { data: { type: "APPLY_UPDATE" }, source: { id: "current" }, ports: [] });
-    expect(w.self.skipWaiting).toHaveBeenCalledOnce();
   });
 });

@@ -1,0 +1,947 @@
+{
+  "callCredits": {
+    "voice": "Agente de voz",
+    "avatar": "Avatar digital"
+  },
+  "launch": {
+    "starting": "Abrindo o Call Santa Claus",
+    "poweredBy": "Com tecnologia de"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Algo deu errado. Tente novamente.",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "Navegação principal",
+    "aDirectLineToTheNorthPole": "Uma linha direta com o Polo Norte",
+    "available": "disponíveis",
+    "closeDialog": "Fechar janela",
+    "navCalls": "Chamadas",
+    "navMinutes": "Minutos",
+    "navSettings": "Configurações",
+    "skipToContent": "Pular para o conteúdo",
+    "settingsNotStored": "Suas alterações valem para esta visita, mas este navegador não conseguiu salvar nem remover as configurações. Permita o armazenamento do site e tente novamente.",
+    "tryAgain": "Tentar novamente",
+    "requestTimedOut": "Está demorando demais. Verifique sua conexão e tente novamente.",
+    "networkUnavailable": "Parece que você está sem internet. Reconecte-se e tente novamente.",
+    "close": "Fechar",
+    "websiteLanguage": "Idioma"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "Ligando para o Polo Norte…",
+    "connectedToTheNorthPole": "Conectado ao Polo Norte",
+    "audioCouldNotStartPleaseEndThe": "Não conseguimos tocar o som da chamada. Verifique o som e ligue de novo.",
+    "theConnectionWasLostPleaseTryAgain": "A linha do Polo Norte caiu. Você pode ligar de novo.",
+    "theNorthPoleConnectionHadAProblem": "A conexão com o Polo Norte teve um problema. Tente outra chamada.",
+    "waitingForAMerryHello": "Esperando o Polo Norte atender…",
+    "yourCallHasEnded": "Sua chamada terminou.",
+    "theCallHasEnded": "A chamada terminou.",
+    "thankYouForALittleChristmasMagic": "Obrigado por um pouquinho de magia de Natal.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Permita o acesso ao microfone e tente novamente.",
+    "weCouldntConnectThisCallCheckYour": "Não conseguimos conectar esta chamada. Verifique o microfone e a conexão e tente novamente.",
+    "microphoneControlFailedPleaseEndTheCall": "O controle do microfone falhou. Encerre a chamada.",
+    "liveVoice": "VOZ AO VIVO",
+    "sayHelloTheyreListening": "Diga oi! Estão ouvindo você.",
+    "yourMicrophoneConnectsSecurely": "Seu microfone se conecta com segurança.",
+    "unmuteMicrophone": "Ativar microfone",
+    "muteMicrophone": "Silenciar microfone",
+    "endCall": "Encerrar chamada",
+    "yourMicrophoneIsMuted": "Seu microfone está silenciado.",
+    "aiVoiceConversation": "Conversa por voz com IA",
+    "connecting": "CONECTANDO",
+    "playAudio": "Não está ouvindo? Tocar áudio",
+    "preparingMicrophone": "Preparando seu microfone…",
+    "microphoneDenied": "O acesso ao microfone está bloqueado. Permita o microfone nas configurações do site no navegador e tente novamente.",
+    "microphoneMissing": "Nenhum microfone encontrado. Conecte um microfone ou use um aparelho que tenha um.",
+    "microphoneBusy": "Seu microfone está ocupado ou indisponível. Feche outros apps que o estejam usando e tente novamente.",
+    "browserUnsupported": "As chamadas de voz precisam de um navegador compatível com acesso ao microfone. Abra este site no Safari, Chrome ou Edge.",
+    "connectionTimeout": "Não conseguimos falar com o Polo Norte. Ligue de novo.",
+    "permissionHelp": "Se o navegador pedir, escolha Permitir para usar o microfone. Você pode cancelar a qualquer momento.",
+    "thinking": "{{name}} está pensando…",
+    "speaking": "{{name}} está falando",
+    "listening": "{{name}} está ouvindo",
+    "you": "Você",
+    "timeLeft": "restantes nesta chamada",
+    "lastThirtySeconds": "Faltam uns 30 segundos. Hora de um último desejo de Natal!",
+    "callStopped": "CHAMADA ENCERRADA",
+    "ending": "Encerrando sua chamada…",
+    "backToFriends": "Fechar",
+    "cancelCall": "Cancelar chamada",
+    "interruptHint": "Fale ou toque em Interromper para cortar a resposta. Fones de ouvido ajudam a reduzir o eco.",
+    "captions": "Legendas da conversa ao vivo",
+    "transcribing": "Ouvindo…",
+    "interrupted": "Interrompido",
+    "stopSpeaking": "Interromper",
+    "interrupting": "Parando…",
+    "interruptFailed": "Não deu certo. Tente novamente ou fale para interromper.",
+    "mute": "Silenciar",
+    "unmute": "Ativar mic",
+    "muteRinging": "Silenciar toque",
+    "unmuteRinging": "Ativar toque",
+    "audioBlocked": "Toque para ouvir a chamada",
+    "noFirstAudio": "Não conseguimos ouvir o Polo Norte. Ligue de novo.",
+    "noReply": "A linha do Polo Norte ficou em silêncio. Ligue de novo.",
+    "playbackTimedOut": "O som continuou bloqueado, então encerramos a chamada. Verifique as configurações de som do navegador antes de tentar de novo.",
+    "replyDelayed": "Esperando notícias do Polo Norte…",
+    "failureUsage": "Tempo usado: {{time}}.",
+    "failurePending": "A chamada parou neste aparelho. O uso ainda está sendo confirmado.",
+    "northPole": "O Polo Norte",
+    "more": "Mais",
+    "captionsButton": "Legendas",
+    "reconnecting": "Reconectando ao Polo Norte…",
+    "microphoneDisconnected": "Seu microfone foi desconectado. Conecte-o novamente e tente de novo.",
+    "callAgain": "Ligar de novo"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "Veja um Papai Noel animado por IA enquanto conversa, por até 2 minutos. Sua câmera fica desligada por padrão. Durante a chamada, você pode ligar uma prévia particular de você mesmo; só você vê.",
+    "findYourChristmasFriend": "Encontre seu amigo de Natal",
+    "meetYourChristmasFriends": "Fale com o Papai Noel e os amigos do Polo Norte",
+    "readyToChat": "Pronto para conversar",
+    "aChristmasClassic": "UM CLÁSSICO DE NATAL",
+    "cozyConversations": "CONVERSAS ACONCHEGANTES",
+    "aLittleAdventure": "UMA PEQUENA AVENTURA",
+    "youreInOnTheMagic": "Fácil de preparar juntos",
+    "yourFavoriteCharactersReadyToChat": "Adicione um nome ou desejo de Natal, se quiser. É opcional.",
+    "realConversationLittleWonders": "Conversa de verdade, pequenas maravilhas",
+    "aiVoiceCharactersWhoListenAndRespond": "Personagens de voz com IA que ouvem e respondem.",
+    "personalizeYourCalls": "Personalize suas chamadas",
+    "yourMicrophoneIsNeededNoCameraIs": "Deixe seu filho à vontade e mantenha o aparelho perto o bastante para ouvi-lo. As chamadas usam seu microfone. A prévia opcional da sua câmera só aparece em chamadas de vídeo e fica no seu aparelho.",
+    "characterArtworkIsAnIllustrationThisIs": "Uma conversa ao vivo com um personagem de IA e um retrato ilustrado. Não é uma chamada de vídeo.",
+    "startOurCall": "Iniciar a chamada",
+    "aCallIsAlreadyActiveItWill": "Já existe uma chamada ativa. Ela será liberada logo depois de desconectar.",
+    "viewYourMinutes": "Ver seus minutos",
+    "callCharacter": "Ligar para {{name}}",
+    "callingCharacter": "Ligando para {{name}}",
+    "helloCharacter": "Ligar para {{name}}",
+    "personalizedFor": "Para {{names}}.",
+    "heroTitle": "Ligue para o Papai Noel<lineBreak/><emphasis>e crie a magia do Natal.</emphasis>",
+    "northPoleSeal": "DIRETO DO<lineBreak/><bold>POLO NORTE</bold>",
+    "portraitButton": "{{label}} — Ligar para {{name}}",
+    "callAllowance": "Até {{time}}",
+    "responseHint": "Deixe seu filho responder no tempo dele. Uma resposta curta está ótima, e ele pode interromper.",
+    "headphoneHint": "Verifique o som e fique por perto. Se ouvir eco, abaixe o volume do alto-falante ou use fones de ouvido.",
+    "checkingMinutes": "Verificando seus minutos…",
+    "notEnoughMinutes": "Você precisa de pelo menos 15 segundos para iniciar uma chamada. Minutos extras ainda não estão disponíveis.",
+    "afterCallTitle": "Um momentinho com {{name}}",
+    "afterCallThanks": "Uma pequena lembrança do Polo Norte para compartilhar. Tire um momento para ouvir o que seu filho achou.",
+    "limitReached": "O tempo desta chamada acabou. Obrigado por compartilhar um pouquinho de magia de Natal.",
+    "timeUsed": "tempo de chamada usado",
+    "estimatedTime": "tempo de chamada estimado",
+    "settlementPending": "Sua chamada parou neste aparelho. Ainda não conseguimos confirmar o saldo final; confira Minutos depois de reconectar.",
+    "browserBalance": "Seus minutos restantes e chamadas recentes ficam na aba Minutos deste navegador.",
+    "tryVoiceCall": "Tentar chamada de voz",
+    "callAgain": "Ligar de novo",
+    "heroCallSanta": "Ligue para o Papai Noel para seu filho",
+    "familyStepsLabel": "Preparando a chamada do seu filho",
+    "familySteps": [
+      {
+        "title": "Deixe com a sua cara",
+        "body": "Adicione um nome ou desejo de Natal, se quiser. É opcional."
+      },
+      {
+        "title": "Fiquem à vontade",
+        "body": "Encontre um lugar tranquilo, verifique o som e permita o microfone."
+      },
+      {
+        "title": "Hora de dizer oi",
+        "body": "Fique por perto enquanto seu filho conversa, imagina e interrompe."
+      }
+    ],
+    "santaFeature": "Uma conversa tranquila, no ritmo do seu filho.",
+    "optionalPersonalization": "Adicionar um nome ou desejo (opcional)",
+    "editPersonalization": "Editar detalhes opcionais da chamada",
+    "soundCheck": "Tocar um som de teste",
+    "soundPlaying": "Tocando…",
+    "soundCheckBefore": "Um teste rápido do alto-falante. Não precisa de microfone nem de minutos.",
+    "soundCheckAfter": "Ouviu o som? Está tudo pronto. Se não, verifique o volume ou a saída de áudio.",
+    "soundCheckError": "Não foi possível tocar o som. Verifique o volume do aparelho e tente novamente.",
+    "connectedTimeOnly": "Os minutos começam a contar quando a chamada conecta.",
+    "preflightDisclosure": "Voz com IA · Requer microfone",
+    "noMinutesTitle": "Tempo de chamada insuficiente",
+    "callsInEnglishNotice": "Por enquanto, as chamadas são em inglês.",
+    "signInRequired": "Entre para ligar para o Papai Noel"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "Seus minutos estão prontos. Aproveite um pouco mais de magia!",
+    "timeForALittleWonder": "MINUTOS DE CHAMADA",
+    "moreMomentsMoreMagic": "Seus minutos de chamada",
+    "yourFamilysTimeWithTheNorthPole": "Confira seu tempo restante e as chamadas anteriores.",
+    "yourCallTime": "SEU TEMPO DE CHAMADA",
+    "minutesAvailable": "minutos disponíveis",
+    "onlyConnectedCallTimeIsCounted": "Só o tempo de chamada conectada é contado.",
+    "aLittleMoreTimeTogether": "Um pouco mais de tempo juntos",
+    "noSubscriptionsJustMoments": "Sem assinaturas. Só momentos.",
+    "aFamilyFavorite": "O FAVORITO DAS FAMÍLIAS",
+    "minutes": "minutos",
+    "addMinutes": "Adicionar minutos",
+    "comingSoon": "Em breve",
+    "oneTimePurchase": "Compra única",
+    "minutePacksAreNotOnSaleYet": "Os pacotes de minutos ainda não estão à venda. Aproveite seus minutos de boas-vindas grátis.",
+    "yourLittleMoments": "Histórico de chamadas",
+    "yourFirstMemoryIsJustACall": "Sua primeira lembrança está a uma chamada de distância.",
+    "freePreviewTitle": "10 minutos de boas-vindas por navegador",
+    "freePreviewBody": "Os minutos de boas-vindas não são recarregados todo dia. Minutos extras ainda não estão à venda.",
+    "startAnotherCall": "Conheça seus amigos de Natal"
+  },
+  "parents": {
+    "makeYourselfAtHome": "FIQUE À VONTADE",
+    "yourCallSettings": "Deixe a chamada um pouco mais pessoal",
+    "chooseALanguageOrAddOptionalDetails": "Prepare uma pequena surpresa de Natal. Adicione só o que quiser que o personagem saiba.",
+    "loadingSettings": "Carregando configurações…",
+    "yourFamilyDetailsAndCallHistoryHave": "Os dados da sua família e o histórico de chamadas foram apagados.",
+    "pleaseCheckEachNameAndAge3": "Confira cada nome e idade (3–17).",
+    "savedTheNorthPoleIsReadyFor": "Salvo. O Polo Norte está pronto para sua família.",
+    "personalizeYourCalls": "Personalize suas chamadas",
+    "optionalAddUpToFourProfilesOr": "Opcional. Um nome e um pequeno detalhe podem ajudar a começar a conversa. Você também pode ligar sem adicionar nada.",
+    "youCanCallWithoutAddingAProfile": "Você pode ligar sem adicionar um perfil.",
+    "firstName": "Nome",
+    "whatDoTheyGoBy": "Como a criança é chamada?",
+    "age": "Idade",
+    "aChristmasWish": "Um desejo de Natal",
+    "optional": "Opcional",
+    "aToyTrainASnowyAdventure": "Um trenzinho de brinquedo, uma aventura na neve…",
+    "somethingToCelebrate": "Algo para comemorar",
+    "theyHelpedTheirLittleSisterThisWeek": "Ajudou a irmãzinha esta semana.",
+    "addAChild": "Adicionar criança",
+    "makeYourselvesAtHome": "Fiquem à vontade",
+    "conversationLanguage": "Idioma da conversa",
+    "callProcessingServices": "As chamadas usam Agora, Deepgram, OpenAI e ElevenLabs. Compartilhe só informações que você não se importa de incluir em uma conversa.",
+    "saveSettings": "Salvar configurações",
+    "youreInControl": "Você está no controle.",
+    "theseAreAiStoryCharactersTheyCan": "São personagens de história com IA. Eles podem errar. Encerre a chamada quando quiser.",
+    "noCameraRequired": "Não precisa de câmera.",
+    "noRecordingsSavedByThisApp": "Este app não salva gravações.",
+    "namesAndWishesStayInThisBrowser": "Nomes e desejos ficam neste navegador até você iniciar uma chamada.",
+    "callDurationAndMinuteBalanceAreSaved": "A duração das chamadas e o saldo de minutos ficam salvos no servidor.",
+    "aNoteAboutYourMinutes": "Um aviso sobre seus minutos",
+    "yourBalanceBelongsToThisBrowserClearing": "Seu saldo pertence a este navegador. Ele não é transferido se você limpar os cookies ou trocar de aparelho. No momento, compras não estão disponíveis.",
+    "clearFamilyData": "Apagar dados da família",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "Isso remove os perfis da família, o histórico de chamadas e os minutos restantes da conta deste navegador.",
+    "keepMyData": "Manter meus dados",
+    "yesClearIt": "Sim, apagar",
+    "childNumber": "Criança {{number}}",
+    "removeChild": "Remover criança {{number}}",
+    "settingsTitle": "Configurações da chamada",
+    "settingsIntro": "Alguns detalhes para um olá mais pessoal.",
+    "childrenTitle": "Crianças",
+    "childrenHint": "Opcional. Adicione até quatro crianças.",
+    "installApp": "Adicionar à tela inicial",
+    "nameExample": "Nome",
+    "wishExample": "Um trenzinho de brinquedo",
+    "deedExample": "Ajudou um amigo",
+    "optionalAge": "Idade (opcional, 3–17)",
+    "unsaved": "Alterações não salvas",
+    "saved": "Todas as alterações salvas",
+    "privacyAndData": "Privacidade e dados",
+    "localDetails": "Os detalhes ficam salvos neste navegador e só são compartilhados com nossos serviços de IA quando você liga.",
+    "browserBalance": "Os minutos ficam neste navegador. Este app não salva gravações das chamadas.",
+    "leaveTitle": "Sair sem salvar?",
+    "leaveHint": "Suas alterações não foram salvas.",
+    "keepEditing": "Continuar editando",
+    "discardChanges": "Descartar alterações"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — Um pouquinho de magia de Natal",
+    "makeALittleChristmasMagicPersonalizedConversations": "Dê ao seu filho um pouco de magia de Natal com uma chamada de voz ao vivo com o Papai Noel de IA. Personalização opcional, respostas naturais e sem precisar de câmera.",
+    "thisPathIsALittleSnowy": "Este caminho está um pouco coberto de neve.",
+    "backToTheNorthPole": "Voltar ao Polo Norte",
+    "shareAlt": "O Papai Noel sorri dentro de um círculo dourado acima de uma vila nevada.",
+    "operatingSystem": "Navegador web",
+    "browserRequirements": "Requer JavaScript, acesso à internet e permissão de microfone para as chamadas"
+  },
+  "characters": {
+    "santa": {
+      "name": "Papai Noel",
+      "short": "Papai Noel",
+      "tag": "Um momento só para seu filho",
+      "description": "Um “ho ho ho” bem conhecido, desejos de Natal e espaço para a imaginação do seu filho.",
+      "greeting": "Um olá carinhoso do Papai Noel, pronto quando seu filho estiver."
+    },
+    "mrsClaus": {
+      "name": "Mamãe Noel",
+      "short": "Mamãe Noel",
+      "tag": "Boas-vindas calorosas ao Polo Norte",
+      "description": "Histórias aconchegantes, segredos de biscoitos e um pouquinho de bondade.",
+      "greeting": "Entre, meu bem. Sempre cabe mais uma história."
+    },
+    "comet": {
+      "name": "Cometa",
+      "short": "Cometa",
+      "tag": "Seu novo amigo rena",
+      "description": "Aventuras de trenó e risadas com a turma do Polo Norte.",
+      "greeting": "Pronto para uma pequena aventura de rena?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "Um olá rapidinho",
+      "caption": "Um lindo momento de Natal."
+    },
+    "moments": {
+      "title": "Mais assunto",
+      "caption": "Alguns desejos. Mais alguns sorrisos."
+    },
+    "magic": {
+      "title": "Que a magia continue",
+      "caption": "Mais tempo de Polo Norte para a família."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Use este site para fazer solicitações.",
+    "minutePurchasesAreNotAvailableYetYour": "A compra de minutos ainda não está disponível. Seus minutos de boas-vindas estão prontos para usar.",
+    "chooseAValidMinutePack": "Escolha um pacote de minutos válido.",
+    "checkoutIsTemporarilyUnavailable": "O pagamento está temporariamente indisponível.",
+    "purchasesAreUnavailable": "As compras estão indisponíveis.",
+    "invalidReceipt": "Recibo inválido.",
+    "paymentHasNotBeenVerifiedPleaseTry": "O pagamento ainda não foi verificado. Tente novamente em instantes.",
+    "notFound": "Não encontrado",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "O serviço está temporariamente indisponível. Tente novamente.",
+    "todaysCallLimitHasBeenReachedPlease": "Você já usou as 12 chamadas de hoje neste navegador. Seus minutos restantes continuarão aqui quando o limite for renovado.",
+    "aCallIsAlreadyOpenEndIt": "Já existe uma chamada aberta. Encerre-a antes de iniciar outra.",
+    "youNeedMoreCallMinutes": "Você precisa de mais minutos de chamada.",
+    "callDoesNotMatchThisBrowser": "A chamada não corresponde a este navegador.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Confira os dados da família e tente novamente.",
+    "theNorthPoleCouldNotConnectPlease": "Não foi possível conectar ao Polo Norte. Tente novamente. Nenhum minuto é usado antes de a chamada conectar.",
+    "networkCallLimit": "Esta rede compartilhada atingiu o limite diário de chamadas. Seus minutos restantes estão seguros; tente de novo depois do horário de renovação.",
+    "videoUnavailable": "A imagem do Papai Noel não está chegando. Tentar novamente",
+    "videoCapacityUnavailable": "A linha de vídeo do Papai Noel está lotada agora."
+  },
+  "footer": {
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "contact": "Contato",
+    "navigation": "Links úteis",
+    "how": "Como funciona"
+  },
+  "legal": {
+    "updated": "Última atualização: {{date}}",
+    "contactTitle": "Contato",
+    "contactText": "Dúvidas ou solicitações sobre dados:",
+    "privacy": {
+      "title": "Política de Privacidade",
+      "description": "Como o Call Santa Claus trata o áudio das chamadas, os dados opcionais das crianças, o armazenamento do navegador, as estatísticas e a exclusão de dados.",
+      "intro": "Como tratamos suas informações quando você liga para o Papai Noel.",
+      "sections": [
+        {
+          "title": "Dados que você compartilha",
+          "body": "Os perfis são opcionais. Nomes, idades, desejos e preferências de chamada ficam neste navegador até você iniciar uma chamada; então, os dados selecionados são compartilhados com nossos serviços de IA. Evite compartilhar endereços, nomes de escola ou outras informações sensíveis."
+        },
+        {
+          "title": "Voz e vídeo",
+          "body": "As chamadas enviam o áudio do microfone e o texto da conversa para serviços de comunicação e de IA. As chamadas de vídeo também usam um serviço de avatar. Sua câmera fica desligada por padrão; a prévia opcional de você mesmo fica no seu aparelho. Este app não salva gravações nem transcrições completas das chamadas. Os provedores aplicam suas próprias práticas de retenção. Encerrar a chamada interrompe o acesso ao microfone e à câmera."
+        },
+        {
+          "title": "Chamadas de presente e contas de remetente",
+          "body": "Para enviar uma ligação do Papai Noel, entre com o Google ou com um e-mail de uso único enviado pelo Resend. Guardamos a conta e o e-mail de quem envia. De cada presente guardamos o que foi preenchido: o primeiro nome da criança, o nome e o parentesco de quem envia, o tema, a mensagem curta, a ocasião e o idioma, além de limites e status. Quem tem o link vê o primeiro nome da criança e quem enviou na prévia do link, e a mensagem completa na página do presente. Os dados são apagados quando o link expira (30 dias depois de criado) ou assim que quem enviou apaga o presente; apagar a conta apaga todos os presentes dela. Nossos fornecedores de voz e IA processam os dados para o Papai Noel dizer a saudação durante a ligação. Entre para ligar para o Papai Noel ou atender à ligação dele. Quem envia vê se o presente foi aberto, se a saudação foi ouvida ou se houve ligação, nunca a conversa da criança. Após entrar, você receberá um único e-mail de boas-vindas."
+        },
+        {
+          "title": "Armazenamento e segurança",
+          "body": "Um cookie de sessão, válido por até um ano, vincula este navegador aos seus minutos e ao seu histórico. Se você escolher um idioma para o site, um cookie de preferência o guarda por até um ano. Guardamos seu saldo, até 50 registros de chamadas recentes e informações da sessão ativa. Os serviços de hospedagem e processamento recebem os dados técnicos necessários para funcionar; um valor derivado do IP ajuda a evitar abusos."
+        },
+        {
+          "title": "Suas escolhas",
+          "body": "Em Privacidade e dados, você pode limpar os perfis da família, o histórico de chamadas e os minutos restantes ou excluir sua conta e seus presentes. Os registros de segurança necessários e quaisquer identificadores de pagamento são mantidos separadamente. O armazenamento do navegador também pode ser limpo, mas os minutos não são transferidos entre navegadores. Os relatórios analíticos são separados e não são apagados pela limpeza dos dados familiares. Atualizamos esta política à medida que o serviço muda."
+        },
+        {
+          "title": "Diagnóstico de chamadas",
+          "body": "Para monitorar o serviço e solucionar problemas, enviamos etapas da chamada, categorias de origem e o país ou região aproximados a um canal de operações restrito do Feishu. Para quem fez login, os avisos podem incluir o nome e o ID da conta neste site e o e-mail verificado. Para visitantes, podem mostrar uma referência temporária da visita. Omitimos identidade, origem e localização quando Do Not Track ou Global Privacy Control está ativado. Os avisos não incluem áudio, transcrições ou dados do perfil da criança. Esses mesmos dados da conta podem aparecer em avisos de cliques nos links do Agora Recipes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termos de Uso",
+      "description": "Termos do Call Santa Claus: conversas com IA, uso justo, minutos de chamada, disponibilidade do serviço e privacidade.",
+      "intro": "Ao usar o Call Santa Claus, você concorda com estes termos.",
+      "sections": [
+        {
+          "title": "A experiência",
+          "body": "O Papai Noel e os outros personagens são IA, não pessoas reais. As respostas podem ser imprecisas ou inadequadas e não são aconselhamento profissional, ajuda de emergência nem promessas de presentes. Você pode encerrar uma chamada a qualquer momento."
+        },
+        {
+          "title": "Uso justo",
+          "body": "Use o serviço legalmente. Não ignore limites, faça uso indevido de credenciais, interrompa chamadas ou compartilhe conteúdo sem permissão. Envie ligações de presentes apenas para crianças cujos adultos irão recebê-las e mantenha as mensagens gentis: sem pegadinhas, insultos ou informações pessoais. Evite informações privadas ou confidenciais sobre você ou outras pessoas."
+        },
+        {
+          "title": "Minutos e disponibilidade",
+          "body": "Só o tempo conectado consome seus minutos. Há limites de chamadas e de uso. Os minutos ficam neste navegador e não são transferidos se você limpar os cookies ou trocar de aparelho. No momento, pacotes de minutos não estão à venda. As chamadas precisam de permissão de microfone e acesso à internet; rede, capacidade do serviço ou manutenção podem interrompê-las."
+        },
+        {
+          "title": "Privacidade e mudanças",
+          "body": "Nossa Política de Privacidade explica como tratamos os dados. Sites com links têm suas próprias políticas. Podemos mudar recursos ou estes termos; a data acima mostra a última atualização. Pare de usar o serviço se não concordar."
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "UM POUCO DE SABEDORIA DO POLO NORTE",
+    "title": "Como ligar para o Papai Noel online",
+    "intro": "Veja um Papai Noel animado por IA enquanto conversa, por até 2 minutos. Sua câmera fica desligada por padrão. Durante a chamada, você pode ligar uma prévia particular de você mesmo; só você vê.",
+    "howTitle": "Comece uma chamada com o Papai Noel em três passos",
+    "steps": [
+      {
+        "title": "Prepare uma pequena surpresa",
+        "body": "Entre para ligar para o Papai Noel ou atender à ligação dele. Adicione um nome ou desejo de Natal, se quiser. É opcional."
+      },
+      {
+        "title": "Testem o som juntos",
+        "body": "Encontre um lugar tranquilo e toque o som de teste antes de ligar. Permita o microfone quando for solicitado. A câmera fica desligada por padrão; a prévia opcional de você mesmo fica no seu aparelho."
+      },
+      {
+        "title": "Deixe seu filho dizer oi",
+        "body": "Fique por perto enquanto seu filho fala. Respostas curtas são bem-vindas, e ele pode interromper. Você pode silenciar ou encerrar a chamada a qualquer momento."
+      }
+    ],
+    "faqTitle": "Perguntas frequentes sobre a chamada com o Papai Noel",
+    "faq": [
+      {
+        "question": "Meu filho pode falar com o Papai Noel em tempo real?",
+        "answer": "É uma conversa ao vivo com um personagem interpretado por IA, não com uma pessoa nem com o Papai Noel de verdade. Os personagens ouvem e respondem com voz gerada e podem errar."
+      },
+      {
+        "question": "Posso ligar para o Papai Noel de graça?",
+        "answer": "Seu navegador recebe 10 minutos de boas-vindas grátis na primeira vez que usa o serviço, com limites de uso. Voltar à página não recarrega seu saldo. No momento, não há pacotes de minutos adicionais à venda."
+      },
+      {
+        "question": "Preciso do número de telefone do Papai Noel?",
+        "answer": "Não. Comece aqui uma chamada com o Papai Noel no navegador, usando seu microfone e sua conexão com a internet. Este site não oferece número de telefone nem faz ligações telefônicas comuns. Podem ser cobradas as tarifas habituais do seu provedor de internet."
+      },
+      {
+        "question": "É uma chamada de vídeo ou de FaceTime com o Papai Noel?",
+        "answer": "Veja um Papai Noel animado por IA enquanto conversa, por até 2 minutos. Sua câmera fica desligada por padrão. Durante a chamada, você pode ligar uma prévia particular de você mesmo; só você vê."
+      },
+      {
+        "question": "Posso ligar para o Papai Noel online sem baixar um app?",
+        "answer": "Sim. Abra um link de presente do Papai Noel em um navegador compatível, faça login e permita o acesso ao microfone ao atender. Você precisa de conexão com a internet. A instalação do app é opcional."
+      },
+      {
+        "question": "Papai Noel pode ligar para meu filho?",
+        "answer": "Sim, com um link de presente. Preencha o formulário na página inicial, faça login e envie o link. Quando o adulto da criança o abre, a criança vê uma chamada do Papai Noel, atende e ouve uma curta mensagem pessoal. Este site não faz ligações telefônicas nem agenda ligações."
+      },
+      {
+        "question": "Como faço para enviar uma ligação do Papai Noel para uma criança?",
+        "answer": "Digite o primeiro nome da criança, o nome e o parentesco do remetente, algo para o Papai Noel mencionar e a ocasião. Faça login com o Google ou com um link enviado por e-mail e compartilhe o link com os adultos da criança. Cada presente inclui uma curta mensagem pessoal do Papai Noel e 3 minutos de chat ao vivo que todos que abrem o link compartilham. Seu primeiro link de presente é grátis. Para levar as mensagens do Papai Noel a mais crianças, ajude a divulgar a iniciativa: compartilhe nas redes sociais a mensagem que você recebeu. Se a criança quiser aparecer no vídeo, adoraríamos ver a reação dela ao assistir. Coloque a hashtag #agora no próprio vídeo. Envie o link da sua publicação. A cada nova publicação aprovada, você poderá criar mais 3 links de presente."
+      },
+      {
+        "question": "O que a criança vê quando abre um link de presente?",
+        "answer": "Entre para ligar para o Papai Noel ou atender à ligação dele. Uma chamada recebida do Papai Noel. Depois de atender, o Papai Noel diz o nome, menciona quem enviou a ligação e compartilha uma mensagem curta. A criança pode então conversar com um Papai Noel AI no idioma do presente quando a voz estiver disponível. Quem envia vê se o presente foi aberto, se a saudação foi ouvida ou se houve ligação, nunca a conversa da criança."
+      },
+      {
+        "question": "Quanto tempo dura uma chamada com o Papai Noel?",
+        "answer": "Veja um Papai Noel animado por IA enquanto conversa, por até 2 minutos. Sua câmera fica desligada por padrão. Durante a chamada, você pode ligar uma prévia particular de você mesmo; só você vê. Os minutos começam a contar quando a chamada conecta."
+      },
+      {
+        "question": "Posso personalizar uma chamada com o Papai Noel?",
+        "answer": "Sim. Nomes, idades, desejos e boas ações opcionais podem personalizar a conversa. Você também pode ligar sem adicionar nenhum dado. Evite compartilhar informações sensíveis."
+      },
+      {
+        "question": "Em quais idiomas posso falar com o Papai Noel?",
+        "answer": "Por enquanto, as chamadas são em inglês."
+      },
+      {
+        "question": "As chamadas com o Papai Noel são gravadas?",
+        "answer": "Este aplicativo não salva gravações de áudio nem transcrições completas na sua conta. O áudio ao vivo e o texto da conversa são processados por serviços de comunicação e de IA. A Política de Privacidade descreve o armazenamento do navegador, os registros de chamadas e o processamento."
+      },
+      {
+        "question": "Por que minha chamada com o Papai Noel não funciona?",
+        "answer": "Verifique a permissão do microfone, a saída de som e sua conexão com a internet. O painel de preparação mostra seus minutos disponíveis e sua cota diária de chamadas. Se já houver uma chamada ativa, encerre-a antes de tentar de novo. Use a ação indicada na mensagem de erro; um limite diário pode exigir esperar até o horário de renovação indicado."
+      },
+      {
+        "question": "Posso usar meus minutos em outro aparelho ou offline?",
+        "answer": "As chamadas de voz precisam de conexão com a internet. O app instalado pode mostrar uma página de ajuda offline, mas não faz chamadas offline. O saldo de minutos pertence à sessão deste navegador e não é transferido automaticamente entre aparelhos."
+      }
+    ],
+    "helpTitle": "Ajuda com sua chamada com o Papai Noel",
+    "helpBody": "Se seu microfone estiver bloqueado, permita o acesso nas configurações do site no navegador e tente novamente. Verifique sua conexão com a internet, feche qualquer chamada ativa duplicada e use fones de ouvido se ouvir eco.",
+    "contact": "Fale conosco",
+    "learnMore": "Como funciona e perguntas frequentes",
+    "shortFaq": "Dúvidas sobre ligar para o Papai Noel",
+    "allQuestions": "Leia o guia de chamadas com o Papai Noel e todas as perguntas",
+    "backToCalls": "Ligar para o Papai Noel online"
+  },
+  "offline": {
+    "title": "O Polo Norte está um pouco fora de alcance.",
+    "description": "Parece que você está sem internet. Conecte-se para iniciar uma chamada de voz ou recarregar o site.",
+    "privacy": "Suas chamadas, dados do perfil e saldo de minutos não ficam salvos no cache offline.",
+    "retry": "Tentar novamente",
+    "pageTitle": "Sem conexão — Call Santa Claus",
+    "home": "Voltar ao Polo Norte",
+    "online": "Seu aparelho voltou a ficar online. Tente de novo quando quiser."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "CÓDIGO ABERTO",
+    "title": "Código aberto no Agora Recipes",
+    "body": "Quer criar o seu? Explore exemplos de código aberto e guias passo a passo no Agora Recipes para criar e publicar um brinquedo de voz de Natal para amigos e crianças.",
+    "cta": "Crie o seu",
+    "newTab": "Abre em uma nova aba.",
+    "headerLabel": "Código aberto no <brand/> Recipes",
+    "capacityBody": "Este projeto é de código aberto. Crie seu próprio app para ligar para o Papai Noel no Agora Recipes.",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "Com carinho, do Polo Norte."
+  },
+  "feedback": {
+    "notifications": "Notificações",
+    "dismiss": "Dispensar notificação",
+    "offlineTitle": "Você está offline",
+    "offlineBody": "As chamadas precisam de internet. Reconecte-se e tente novamente.",
+    "onlineTitle": "Você está online de novo",
+    "onlineBody": "Sua conexão voltou. Você pode tentar a chamada de novo.",
+    "actionFailed": "Não deu certo",
+    "checkDetails": "Confira seus dados",
+    "settingsSaved": "Configurações salvas",
+    "dataCleared": "Seus dados foram apagados",
+    "accountFailed": "Não conseguimos carregar seu saldo de chamadas",
+    "progressNotSaved": "O progresso não foi salvo",
+    "dailyLimitTitle": "As chamadas de hoje acabaram",
+    "resetsAt": "Disponível de novo: {{time}}.",
+    "callsRemaining_one": "Cota diária: resta {{count}} chamada. Também é preciso ter minutos disponíveis.",
+    "callsRemaining_other": "Cota diária: restam {{count}} chamadas. Também é preciso ter minutos disponíveis.",
+    "networkRemaining_one": "Cota da rede compartilhada: resta {{count}} chamada hoje. Também é preciso ter minutos disponíveis.",
+    "networkRemaining_other": "Cota da rede compartilhada: restam {{count}} chamadas hoje. Também é preciso ter minutos disponíveis.",
+    "callFailed": "Sua chamada não pôde continuar",
+    "tryAgainHint": "Você pode tentar de novo depois de verificar sua conexão.",
+    "noRetryHint": "Confira Minutos para ver seu tempo de chamada restante.",
+    "audioNeedsTap": "Toque para ouvir seu personagem",
+    "audioNeedsTapBody": "Seu navegador pausou o áudio. Use o botão de tocar áudio na chamada.",
+    "interruptFailed": "Não conseguimos parar a resposta",
+    "micFailed": "Não foi possível alterar seu microfone",
+    "settlementPending": "Seus minutos ainda estão sendo atualizados",
+    "checkingAvailability": "Verificando a disponibilidade de chamadas…",
+    "preparingCall": "Preparando sua chamada…",
+    "callDownloadFailed": "Não conseguimos preparar sua chamada. Verifique sua conexão e recarregue a página.",
+    "reloadPage": "Recarregar página",
+    "dailyPolicy": "Até 12 chamadas conectadas por navegador por dia. Também há um limite por rede compartilhada. Conexões que falham não contam como chamada.",
+    "videoCapacityTitle": "A linha de vídeo do Papai Noel está lotada"
+  },
+  "preparation": {
+    "personalize": "Adicionar um nome ou desejo (opcional)",
+    "scope": "Escolha quem vai participar ou adicione um nome e um desejo. As mudanças aqui valem só para esta chamada; suas configurações salvas continuam iguais.",
+    "who": "Quem vai participar desta chamada?",
+    "nameHint": "Adicione um nome ou remova esta pessoa para ligar sem os dados dela.",
+    "selected_zero": "Nenhum nome selecionado — você pode ligar assim mesmo.",
+    "selected_one": "1 pessoa selecionada para esta chamada.",
+    "selected_many": "{{count}} pessoas selecionadas para esta chamada.",
+    "selected_other": "{{count}} pessoas selecionadas para esta chamada.",
+    "tips": "Dicas para a chamada"
+  },
+  "video": {
+    "choose": "Tipo de chamada",
+    "voiceShort": "Voz",
+    "videoShort": "Vídeo",
+    "voice": "Chamada de voz",
+    "video": "Chamada de vídeo",
+    "start": "Iniciar chamada de vídeo",
+    "disclosure": "Papai Noel de IA · vídeo animado ao vivo",
+    "explanation": "Veja um Papai Noel animado por IA enquanto conversa, por até 2 minutos. Sua câmera fica desligada por padrão. Durante a chamada, você pode ligar uma prévia particular de você mesmo; só você vê.",
+    "pictureUnavailable": "A imagem do Papai Noel não está chegando.",
+    "unavailable": "A imagem do Papai Noel não está chegando. Tentar novamente",
+    "localPreview": "Sua prévia particular da câmera",
+    "cameraOn": "Câmera ligada",
+    "cameraOff": "Câmera desligada",
+    "cameraWaiting": "Abrindo…",
+    "onlyYou": "Só no seu aparelho",
+    "cameraError": "Câmera indisponível. Permita o acesso à câmera no navegador para tentar de novo. Você pode continuar falando.",
+    "focusSanta": "Focar no Papai Noel",
+    "fullScene": "Mostrar a cena inteira",
+    "preflightDisclosure": "Vídeo com IA · Requer microfone · Câmera desligada por padrão"
+  },
+  "pwa": {
+    "title": "Um pouco mais perto do Polo Norte",
+    "description": "Adicione o Call Santa à tela inicial. Abra com um toque e aproveite uma janela de app completa.",
+    "install": "Adicionar à tela inicial",
+    "installedTitle": "Seu app do Polo Norte está pronto",
+    "installedDescription": "Abra o Call Santa pela tela inicial. As chamadas precisam de internet.",
+    "close": "Fechar o guia de instalação",
+    "done": "Entendi",
+    "offline": "Você está offline. As chamadas precisam de internet.",
+    "updateTitle": "Uma nova versão do Call Santa está pronta.",
+    "updateAfterCall": "O app será atualizado ao fim da chamada.",
+    "updateAfterSave": "O app será atualizado quando você salvar as alterações.",
+    "browserNote": "Se você não vir a opção de instalar, abra este site no Safari no iPhone ou no Chrome no Android. A instalação é opcional; você pode continuar usando o site.",
+    "balanceNote": "As chamadas continuam precisando de internet. Instalar não adiciona minutos. Alguns navegadores mantêm o saldo e as configurações do app instalado separados do site.",
+    "steps": {
+      "ios": [
+        "Abra o menu Compartilhar do navegador.",
+        "Escolha Adicionar à Tela de Início. Ative Abrir como App Web, se aparecer.",
+        "Toque em Adicionar e abra o Call Santa pela tela inicial."
+      ],
+      "android": [
+        "Abra o menu do navegador.",
+        "Escolha Instalar app ou Adicionar à tela inicial e siga as instruções.",
+        "Abra o Call Santa pela tela inicial."
+      ],
+      "desktop": [
+        "Procure Instalar na barra de endereço ou no menu do navegador.",
+        "Escolha Instalar e siga as instruções do navegador.",
+        "Abra o Call Santa pelos seus apps. Se o navegador não tiver opção de instalar, continue usando este site."
+      ]
+    },
+    "later": "Depois",
+    "installUnavailable": "Seu navegador não conseguiu abrir o instalador. Você pode seguir os passos abaixo."
+  },
+  "seo": {
+    "home": {
+      "title": "Faça uma videochamada grátis com o Papai Noel · Presentear com uma ligação do Papai Noel",
+      "description": "Compartilhe com os adultos da criança por mensagem ou WhatsApp. A criança atende, ouve o Papai Noel dizer seu nome e depois pode conversar ao vivo.",
+      "shareTitle": "Presenteie com uma videochamada do Papai Noel",
+      "shareImageTitle": "Videochamada do Papai Noel",
+      "shareImageCta": "Envie uma chamada",
+      "shareDescription": "Compartilhe o link do presente. O Papai Noel chama a criança pelo nome, conta quem mandou a surpresa e conversa com ela ao vivo."
+    },
+    "how": {
+      "title": "Como ligar para o Papai Noel online — Minutos grátis e FAQ",
+      "description": "Veja um Papai Noel animado por IA enquanto conversa, por até 2 minutos. Sua câmera fica desligada por padrão. Durante a chamada, você pode ligar uma prévia particular de você mesmo; só você vê."
+    },
+    "minutes": {
+      "title": "Seus minutos de chamada — Call Santa Claus",
+      "description": "Veja o tempo de chamada que resta neste navegador e suas conversas de Natal recentes. Ainda não é possível comprar minutos."
+    },
+    "privacy": {
+      "title": "Política de Privacidade — Call Santa Claus",
+      "description": "Como o Call Santa Claus trata o áudio das chamadas, as informações opcionais das crianças, o armazenamento do navegador, as estatísticas e a exclusão de dados."
+    },
+    "terms": {
+      "title": "Termos de Uso — Call Santa Claus",
+      "description": "Termos do Call Santa Claus: conversas com IA, uso justo, minutos de chamada, disponibilidade do serviço e privacidade."
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "Uma ligação do Papai Noel está esperando - Ligue para o Papai Noel",
+      "description": "Alguém preparou uma ligação do Papai Noel. Abra-o quando a criança estiver pronta para ouvir o Papai Noel dizer olá.",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "Cole o link da sua publicação pública no Facebook, Instagram, YouTube, TikTok ou em outra rede social.",
+      "morePlatforms": "Mais exemplos de plataformas",
+      "url": "Link da publicação",
+      "submit": "Enviar para análise",
+      "submitting": "Enviando…",
+      "pending": "Sua publicação está em análise",
+      "sent": "Quando a análise terminar, enviaremos o resultado para o e-mail da sua conta.",
+      "invalid": "Insira um link HTTPS válido para a publicação.",
+      "title": "Seu primeiro link de presente é grátis.",
+      "reward": "Envie o link da sua publicação. A cada nova publicação aprovada, você poderá criar mais 3 links de presente.",
+      "instructions": "Para levar as mensagens do Papai Noel a mais crianças, ajude a divulgar a iniciativa: compartilhe nas redes sociais a mensagem que você recebeu. Se a criança quiser aparecer no vídeo, adoraríamos ver a reação dela ao assistir. Coloque a hashtag #agora no próprio vídeo."
+    },
+    "home": {
+      "title": "Presenteie seu filho com uma<lineBreak/><emphasis>videochamada grátis do Papai Noel.</emphasis>",
+      "mobileIntro": "O Papai Noel chama seu filho pelo nome.",
+      "body": "Compartilhe com os adultos da criança por mensagem ou WhatsApp. A criança atende, ouve o Papai Noel dizer seu nome e depois pode conversar ao vivo.",
+      "callNow": "Ligar para o Papai Noel grátis",
+      "sendCta": "Presentear com uma ligação do Papai Noel",
+      "disclosure": "AI Santa · 10 minutos de boas-vindas grátis · Aplicam-se limites",
+      "stepsLabel": "Como funciona uma ligação do Papai Noel",
+      "steps": [
+        {
+          "title": "Conte um pouco ao Papai Noel",
+          "body": "O primeiro nome da criança, de quem é e algo a mencionar."
+        },
+        {
+          "title": "Envie o link",
+          "body": "Compartilhe com os adultos da criança por mensagem ou WhatsApp."
+        },
+        {
+          "title": "Papai Noel chama",
+          "body": "A criança atende, ouve o Papai Noel dizer seu nome e depois pode conversar ao vivo."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "UM PRESENTE DO PÓLO NORTE",
+      "title": "Presentear com uma ligação do Papai Noel",
+      "intro": "Papai Noel diz o nome da criança, menciona você e acrescenta uma pequena mensagem. Você recebe um link para enviar ao adulto da criança.",
+      "name": "Primeiro nome da criança",
+      "namePlaceholder": "Lírio",
+      "from": "Nome ou apelido do remetente",
+      "fromPlaceholder": "Vovó maio",
+      "topic": "O que o Papai Noel deve mencionar?",
+      "topics": {
+        "wish": "Seu desejo de Natal",
+        "proud": "Algo que eles fizeram bem",
+        "cheer": "Algum incentivo"
+      },
+      "detail": {
+        "wish": "O que eles desejam",
+        "proud": "O que eles fizeram",
+        "cheer": "Suas palavras para eles"
+      },
+      "detailPlaceholder": {
+        "wish": "uma bicicleta vermelha",
+        "proud": "ajudando em casa",
+        "cheer": "Nós acreditamos em você!"
+      },
+      "occasion": "Ocasião",
+      "occasions": {
+        "christmas": "Natal",
+        "birthday": "Aniversário",
+        "hello": "Só para dizer olá"
+      },
+      "language": "Idioma",
+      "languageHint": "Escolha o idioma da saudação e da chamada ao vivo do presente.",
+      "rules": "Papai Noel lê essas palavras em voz alta para uma criança, então seja gentil. Sem links, números de telefone ou endereços.",
+      "preview": "Visualize as palavras do Papai Noel",
+      "previewNote": "Se o áudio não estiver disponível, a criança poderá ler esta mensagem.",
+      "create": "Crie o link",
+      "creating": "Resumindo…",
+      "signInTitle": "Faça login para enviar seu presente",
+      "signInBody": "O Papai Noel só precisa saber quem está mandando este presente. É grátis, e seu formulário continua preenchido.",
+      "signInGoogle": "Continuar com o Google",
+      "signInUnavailable": "O login não está disponível no momento. Por favor, tente novamente mais tarde.",
+      "signingIn": "Abrindo o Google…",
+      "signedInAs": "Conectado como {{email}}",
+      "signOut": "Sair",
+      "freeAllowance": "Seu primeiro link de presente é grátis.",
+      "allowance": "Links de presente disponíveis · {{remaining}}",
+      "cancel": "Agora não",
+      "email": "Seu e-mail",
+      "emailSent": "Enviamos um link de acesso para {{email}}. Ele funciona uma vez, por 15 minutos.",
+      "relation": "Relacionamento com a criança",
+      "relationPlaceholder": "Avó",
+      "bengaliHint": "A saudação bengali está escrita. A chamada ao vivo opcional é em inglês.",
+      "storageNeeded": "Permita o armazenamento no navegador para manter o formulário durante o login.",
+      "stepFor": "Para quem é?",
+      "stepFrom": "De quem é?",
+      "stepMessage": "O que o Papai Noel deve dizer?",
+      "relations": {
+        "grandma": "Vovó",
+        "grandpa": "Vovô",
+        "mom": "Mamãe",
+        "dad": "Papai",
+        "aunt": "Tia",
+        "uncle": "Tio",
+        "other": "Outro"
+      },
+      "relationCustom": "Parentesco, com suas palavras",
+      "more": "Mais opções",
+      "previewTitle": "O Papai Noel vai dizer",
+      "previewSample": "Nomes de exemplo até você escrever os seus.",
+      "submitNote": "Grátis. Você entra na conta antes de criar o link, e o formulário continua preenchido.",
+      "emailPlaceholder": "voce@exemplo.com",
+      "emailSentTitle": "Confira seu e-mail",
+      "resendIn": "Reenviar em {{seconds}} s",
+      "resend": "Reenviar link",
+      "changeEmail": "Usar outro e-mail",
+      "orEmail": "Ou continue com seu e-mail",
+      "emailSend": "Enviar link",
+      "sending": "Enviando…",
+      "emailRequired": "Digite seu e-mail primeiro.",
+      "signInFinePrint": "Após entrar, você receberá um único e-mail de boas-vindas.",
+      "googleCancelled": "O login com o Google não foi concluído. Tente de novo ou use seu e-mail."
+    },
+    "ready": {
+      "title": "O link do presente está pronto",
+      "copy": "Copiar link",
+      "copied": "Link copiado",
+      "linkLabel": "Link de presente",
+      "open": "Ver o vídeo do Papai Noel",
+      "another": "Envie outro",
+      "voiceLater": "A voz do Papai Noel não está disponível no momento, então a criança verá a mensagem escrita do Papai Noel.",
+      "liveUnavailable": "O chat ao vivo para presentes está lotado hoje. A criança ainda recebe a mensagem do Papai Noel.",
+      "sendTo": "Envie para o responsável de {{name}}",
+      "previewCaption": "O que vão ver",
+      "shareNative": "Compartilhar…",
+      "sendWith": "Enviar por",
+      "orChooseApp": "Ou escolha um app",
+      "moreApps": "Mais apps",
+      "fewerApps": "Menos apps",
+      "qrLabel": "QR code do link do presente para {{app}}",
+      "qrTitle": "Escaneie com o {{app}}",
+      "qrBody": "Abra o {{app}}, escaneie este código e encaminhe a página para uma conversa.",
+      "copyMessage": "Copiar mensagem e link",
+      "copiedFor": "Mensagem e link copiados. Cole no {{app}}.",
+      "openApp": "Abrir {{app}}",
+      "message": "Mensagem",
+      "editMessage": "Editar",
+      "resetMessage": "Restaurar",
+      "messageHint": "O link é adicionado no final.",
+      "worksUntil": "Válido até {{date}}",
+      "liveIncluded": "{{minutes}} min de conversa ao vivo incluídos",
+      "stored": "Guardamos os nomes até lá. Você pode apagá-los quando quiser."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, o Papai Noel tem um recadinho só para você! Abra a videochamada para ouvir. Com carinho, {{sender}}",
+      "emailSubject": "Um recado do Papai Noel para {{name}}",
+      "emailTips": "Abra o link com o som ligado e entre na sua conta para atender.",
+      "emailSignoff": "Com carinho,\n{{sender}}",
+      "ogTitle": "Um recado do Papai Noel para {{name}}",
+      "ogDescription": "Abra a videochamada para ouvir o recado dele.",
+      "imageEyebrow": "Chamada recebida",
+      "imageTitle": "{{recipient}}, o Papai Noel está ligando!",
+      "imageCta": "Toque para atender",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "Mensagens",
+        "email": "E-mail"
+      }
+    },
+    "mine": {
+      "details": "Ver detalhes",
+      "title": "Seu Papai Noel liga",
+      "empty": "Os presentes que você enviar aparecerão aqui.",
+      "unnamed": "Chamada do Papai Noel",
+      "forName": "Para {{name}}",
+      "sent": "Enviado {{date}}",
+      "opened": "Aberto",
+      "played": "Mensagem ouvida",
+      "called": "Bate-papo ao vivo",
+      "waiting": "Ainda não abriu",
+      "expired": "Expirado",
+      "minutesLeft": "Bate-papo ao vivo {{time}} restante",
+      "storedNames": "Nomes e mensagens são apagados quando cada link expira. Apague um presente para removê-los antes.",
+      "deleted": "Presente apagado. O link dele não funciona mais.",
+      "deleteFailed": "Não conseguimos apagar. Tente de novo.",
+      "delete": "Apagar",
+      "deleteFor": "Apagar o presente para {{name}}",
+      "deleteConfirm": "Apagar este presente? O link vai parar de funcionar."
+    },
+    "blessing": {
+      "listenRecording": "Ouvir a gravação",
+      "audioPlay": "Reproduzir gravação",
+      "audioPause": "Pausar gravação",
+      "audioProgress": "Posição da reprodução",
+      "shareLink": "Compartilhar este link",
+      "prompt": "Compartilhe os votos de Natal com quem você ama e escreva uma mensagem sua.",
+      "saveVideo": "Baixar vídeo",
+      "uploadVideo": "Envie o vídeo baixado para {{app}}.",
+      "callAgain": "Falar com o Papai Noel de novo",
+      "shareTitle": "Recebi uma mensagem de Natal do Papai Noel!",
+      "shareDescription": "Surpreenda alguém especial com uma videochamada personalizada do Papai Noel.",
+      "shareCta": "Envie uma chamada do Papai Noel",
+      "message": "Que seu Natal seja cheio de risadas, abraços e um pouquinho de magia do Polo Norte.",
+      "signature": "Com carinho, Papai Noel",
+      "exchange": "Você já conversou com o Papai Noel!",
+      "greeting": "Uma lembrança da saudação especial do Papai Noel para você.",
+      "gift": "O Papai Noel deixou uma mensagem de Natal especial para você.",
+      "save": "Salvar imagem",
+      "share": "Compartilhar mensagem",
+      "copied": "Copiado. Você pode colar em uma mensagem.",
+      "saveFailed": "Não foi possível salvar a imagem. Tente novamente.",
+      "shareFailed": "Não foi possível compartilhar. Você pode salvar a imagem.",
+      "videoPending": "Preparando o vídeo do Papai Noel…",
+      "videoUnavailable": "O vídeo do Papai Noel está indisponível no momento.",
+      "videoShareFailed": "Não foi possível compartilhar o vídeo. Você pode baixá-lo.",
+      "videoReady": "O vídeo do Papai Noel está pronto."
+    },
+    "receive": {
+      "loading": "Abrindo sua ligação do Papai Noel…",
+      "waitingTitle": "{{from}} preparou uma ligação do Papai Noel para {{name}}",
+      "waitingBody": "Prepare o {{name}} e aumente o som. Quando você toca no botão, a chamada do Papai Noel começa a tocar.",
+      "ring": "Deixe o Papai Noel ligar",
+      "incoming": "Papai Noel",
+      "incomingStatus": "está ligando para {{name}}…",
+      "incomingFrom": "Um presente de {{from}}",
+      "answer": "Atender",
+      "decline": "Agora não",
+      "preparing": "Papai Noel está pegando…",
+      "playing": "Papai Noel está falando",
+      "replay": "Ouça de novo",
+      "showText": "Leia as palavras do Papai Noel",
+      "textOnly": "A voz do Papai Noel não pode ser reproduzida agora. Aqui está sua mensagem:",
+      "talkLive": "Fale com o Papai Noel ao vivo",
+      "talkLiveIncluded": "{{time}} de chat ao vivo estão incluídos neste presente.",
+      "talkLiveOwn": "Os minutos ao vivo deste presente se esgotaram. O chat usa os minutos grátis deste navegador.",
+      "liveCapacity": "O chat ao vivo para presentes está lotado hoje. Tente novamente amanhã ou ligue para o Papai Noel com os minutos grátis deste navegador.",
+      "endTitle": "Feliz Natal, {{name}}!",
+      "endBody": "O que você gostaria de fazer a seguir?",
+      "thank": "Diga a {{from}} que {{name}} entendeu",
+      "thankText": "{{name}} recebeu a ligação do Papai Noel! Obrigado, {{from}} 🎅",
+      "thankCopied": "Mensagem copiada. Cole-o em {{from}}.",
+      "sendAnother": "Envie uma ligação do Papai Noel para outra criança",
+      "callSanta": "Ligue para o Papai Noel com seus minutos grátis",
+      "invalidTitle": "Este link de chamada do Papai Noel não está funcionando",
+      "invalidBody": "Parte do link pode estar faltando. Peça ao remetente para compartilhá-lo novamente ou ligue você mesmo para o Papai Noel.",
+      "expiredTitle": "Esta chamada do Papai Noel expirou",
+      "expiredBody": "Peça ao remetente um novo link ou ligue você mesmo para o Papai Noel.",
+      "removedTitle": "Esta ligação do Papai Noel foi apagada",
+      "removedBody": "Quem enviou apagou este link. Peça um novo ou ligue você mesmo para o Papai Noel.",
+      "limitedBody": "Muitos links foram abertos desta rede. Espere um minuto e abra de novo."
+    },
+    "script": {
+      "hello": "Ho-ho-ho! Olá, {{name}}! É o Papai Noel, ligando do Pólo Norte.",
+      "from": "{{from}} me pediu para fazer uma ligação muito especial.",
+      "senderWithRelation": "{{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "O Natal está chegando e os elfos estão ocupados na oficina.",
+        "birthday": "E ouvi dizer que é seu aniversário! Feliz aniversário para todos do Pólo Norte.",
+        "hello": "Eu só queria lhe enviar um caloroso olá do nevado Pólo Norte."
+      },
+      "topic": {
+        "wish": "{{from}} me disse que você tem um desejo especial de Natal. Adoro ouvir os desejos das crianças!",
+        "wishDetail": "{{from}} me disse que você deseja {{detail}}. Que desejo maravilhoso de sonhar!",
+        "proud": "{{from}} está muito orgulhoso de você este ano, e eu também.",
+        "proudDetail": "{{from}} está muito orgulhoso de você pelo {{detail}}. Isso fez os elfos comemorarem!",
+        "cheer": "{{from}} quer que você saiba o quanto você é amado.",
+        "cheerDetail": "{{from}} me pediu para te contar isso: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Continue sendo maravilhoso, {{name}}. Feliz Natal!",
+        "birthday": "Tenha um aniversário mágico, {{name}}. Ho-ho-ho!",
+        "hello": "Continue brilhando, {{name}}. Ho-ho-ho!"
+      }
+    },
+    "account": {
+      "title": "Conta do remetente do presente",
+      "body": "Entre para ligar para o Papai Noel ou atender à ligação dele. Guardamos seu e-mail e, de cada presente, o que você preencheu (o primeiro nome da criança, seu nome e parentesco, o tema, a mensagem curta, a ocasião e o idioma) e o status (aberto, mensagem ouvida, conversa ao vivo). Os dados do presente são apagados quando o link expira, 30 dias depois de criado, ou assim que você apaga o presente. Apagar sua conta apaga todos. Os e-mails de acesso são enviados pelo Resend.",
+      "notSignedIn": "Entre para ligar para o Papai Noel ou atender à ligação dele.",
+      "signedInAs": "Conectado como {{email}}",
+      "signOut": "Sair",
+      "delete": "Excluir conta",
+      "deleteConfirm": "Excluir sua conta, presentes e seus links?",
+      "deleted": "Sua conta foi excluída.",
+      "deleteFailed": "Não foi possível excluir sua conta. Por favor, tente novamente."
+    },
+    "errors": {
+      "invalid": "Algo neste presente não está certo. Verifique e tente novamente.",
+      "required": "Por favor preencha isto.",
+      "length": "Por favor, mantenha isso nos caracteres {{max}}.",
+      "characters": "Use apenas letras, como o primeiro nome.",
+      "link": "Links não são permitidos aqui.",
+      "contact": "Por favor, deixe de fora números de telefone, e-mails e nomes de usuário.",
+      "blocked": "Papai Noel não pode dizer isso. Por favor, escreva algo gentil.",
+      "tooMany": "Muitos pedidos agora. Por favor, tente novamente mais tarde.",
+      "accountLimit": "Enviar minha publicação",
+      "accountSeason": "Você enviou todas as ligações do Papai Noel para esta temporada.",
+      "accountDay": "Você enviou as ligações do Papai Noel de hoje. Você pode enviar mais amanhã.",
+      "signIn": "Faça login para enviar uma ligação para o Papai Noel.",
+      "voiceUnavailable": "A voz do Papai Noel não está disponível no momento.",
+      "expired": "Este link de chamada do Papai Noel expirou.",
+      "removed": "Esta chamada do Papai Noel não está mais disponível.",
+      "liveCapacity": "O chat ao vivo para presentes está lotado hoje.",
+      "liveBusy": "Alguém já está conversando com o Papai Noel sobre esse presente. Tente novamente em alguns minutos.",
+      "email": "Insira um endereço de e-mail válido."
+    },
+    "welcomeEmail": {
+      "subject": "Boas-vindas ao Call Santa Claus",
+      "title": "Um recado do Papai Noel para sua família",
+      "body": "Seu primeiro link de presente é grátis. Informe o primeiro nome da criança e algo que o Papai Noel possa mencionar. Depois, envie o link ao responsável para que abram juntos quando quiserem."
+    },
+    "email": {
+      "subject": "Link de login do Your Call Papai Noel",
+      "heading": "Link de login do Your Call Papai Noel",
+      "body": "Toque no botão para fazer login. O link funciona uma vez e expira em {{minutes}} minutos.",
+      "button": "Faça login",
+      "ignore": "Se você não solicitou isso, pode ignorar este e-mail."
+    }
+  }
+}

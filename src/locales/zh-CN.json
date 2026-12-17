@@ -1,0 +1,943 @@
+{
+  "callCredits": {
+    "voice": "语音智能体",
+    "avatar": "数字人"
+  },
+  "launch": {
+    "starting": "正在打开 Call Santa Claus",
+    "poweredBy": "技术支持"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "出了点问题，请重试。",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "主导航",
+    "aDirectLineToTheNorthPole": "直通北极的专线",
+    "available": "可用",
+    "closeDialog": "关闭对话框",
+    "navCalls": "通话",
+    "navMinutes": "时长",
+    "navSettings": "设置",
+    "skipToContent": "跳到正文",
+    "settingsNotStored": "本次访问中更改仍然有效，但此浏览器无法保存或删除设置。请允许网站存储后重试。",
+    "tryAgain": "重试",
+    "requestTimedOut": "等待时间过长。请检查网络连接后重试。",
+    "networkUnavailable": "你似乎处于离线状态。请重新连接网络后重试。",
+    "close": "关闭",
+    "websiteLanguage": "语言"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "正在呼叫北极…",
+    "connectedToTheNorthPole": "已接通北极",
+    "audioCouldNotStartPleaseEndThe": "无法播放通话声音。请检查声音后重新拨打。",
+    "theConnectionWasLostPleaseTryAgain": "北极线路断了。你可以重新拨打。",
+    "theNorthPoleConnectionHadAProblem": "与北极的连接出现问题。请再试一次通话。",
+    "waitingForAMerryHello": "正在等待北极接听…",
+    "yourCallHasEnded": "你的通话已结束。",
+    "theCallHasEnded": "通话已结束。",
+    "thankYouForALittleChristmasMagic": "谢谢你一起分享这份圣诞魔法。",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "请允许使用麦克风后重试。",
+    "weCouldntConnectThisCallCheckYour": "无法接通这次通话。请检查麦克风和网络连接后重试。",
+    "microphoneControlFailedPleaseEndTheCall": "麦克风控制失败，请结束通话。",
+    "liveVoice": "实时语音",
+    "sayHelloTheyreListening": "打个招呼吧！对方在听。",
+    "yourMicrophoneConnectsSecurely": "你的麦克风会安全连接。",
+    "unmuteMicrophone": "取消麦克风静音",
+    "muteMicrophone": "麦克风静音",
+    "endCall": "结束通话",
+    "yourMicrophoneIsMuted": "你的麦克风已静音。",
+    "aiVoiceConversation": "AI 语音对话",
+    "connecting": "连接中",
+    "playAudio": "听不到？播放声音",
+    "preparingMicrophone": "正在准备麦克风…",
+    "microphoneDenied": "麦克风权限被阻止。请在浏览器的网站设置中允许麦克风后重试。",
+    "microphoneMissing": "未找到麦克风。请连接麦克风，或换一台带麦克风的设备。",
+    "microphoneBusy": "麦克风被占用或不可用。请关闭正在使用麦克风的其他应用后重试。",
+    "browserUnsupported": "语音通话需要可使用麦克风的受支持浏览器。请在 Safari、Chrome 或 Edge 中打开本网站。",
+    "connectionTimeout": "无法联系到北极。请重新拨打。",
+    "permissionHelp": "如果浏览器询问，请选择“允许”以使用麦克风。你可以随时取消。",
+    "thinking": "{{name}}正在思考…",
+    "speaking": "{{name}}正在说话",
+    "listening": "{{name}}正在听",
+    "you": "你",
+    "timeLeft": "本次通话剩余",
+    "lastThirtySeconds": "大约还剩 30 秒。来许最后一个圣诞愿望吧！",
+    "callStopped": "通话已停止",
+    "ending": "正在结束通话…",
+    "backToFriends": "关闭",
+    "cancelCall": "取消通话",
+    "interruptHint": "直接说话或点按“打断”，就能让角色停下。戴耳机可以减少回声。",
+    "captions": "实时对话字幕",
+    "transcribing": "正在听…",
+    "interrupted": "已打断",
+    "stopSpeaking": "打断",
+    "interrupting": "正在停止…",
+    "interruptFailed": "没有成功。请重试，或直接说话打断。",
+    "mute": "静音",
+    "unmute": "取消静音",
+    "muteRinging": "关闭铃声",
+    "unmuteRinging": "打开铃声",
+    "audioBlocked": "点按收听通话",
+    "noFirstAudio": "没有听到北极的声音。请重新拨打。",
+    "noReply": "北极线路安静下来了。请重新拨打。",
+    "playbackTimedOut": "声音一直被阻止，所以我们停止了通话。重试前请检查浏览器的声音设置。",
+    "replyDelayed": "正在等待北极的回复…",
+    "failureUsage": "已用时长：{{time}}。",
+    "failurePending": "通话已在此设备上停止，用量仍在确认中。",
+    "northPole": "北极",
+    "more": "更多",
+    "captionsButton": "字幕",
+    "reconnecting": "正在重新连接北极…",
+    "microphoneDisconnected": "麦克风已断开。请重新连接后再试。",
+    "callAgain": "再打一次"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "说话时可以看到 AI 驱动的圣诞老人动画，最长 2 分钟。摄像头默认关闭。通话中你可以打开只有自己能看到的私密预览。",
+    "findYourChristmasFriend": "找到你的圣诞好朋友",
+    "meetYourChristmasFriends": "和圣诞老人及北极的朋友们聊聊天",
+    "readyToChat": "准备好聊天了",
+    "aChristmasClassic": "圣诞经典",
+    "cozyConversations": "温馨聊天",
+    "aLittleAdventure": "小小冒险",
+    "youreInOnTheMagic": "一起轻松准备",
+    "yourFavoriteCharactersReadyToChat": "愿意的话，可以填写名字或圣诞愿望。均为可选。",
+    "realConversationLittleWonders": "真实的对话，小小的惊喜",
+    "aiVoiceCharactersWhoListenAndRespond": "会倾听、会回应的 AI 语音角色。",
+    "personalizeYourCalls": "个性化你的通话",
+    "yourMicrophoneIsNeededNoCameraIs": "让孩子放松下来，把设备放在能听清孩子说话的位置。通话会使用麦克风。可选的摄像头自我预览只在视频通话中提供，并且只留在你的设备上。",
+    "characterArtworkIsAnIllustrationThisIs": "与 AI 角色进行的实时对话，配有插画肖像。这不是视频通话。",
+    "startOurCall": "开始通话",
+    "aCallIsAlreadyActiveItWill": "已有一通正在进行的通话。断开后很快就会释放。",
+    "viewYourMinutes": "查看你的时长",
+    "callCharacter": "呼叫{{name}}",
+    "callingCharacter": "正在呼叫{{name}}",
+    "helloCharacter": "呼叫{{name}}",
+    "personalizedFor": "为{{names}}准备。",
+    "heroTitle": "给圣诞老人打个电话<lineBreak/><emphasis>创造圣诞魔法。</emphasis>",
+    "northPoleSeal": "来自<lineBreak/><bold>北极</bold>",
+    "portraitButton": "{{label}} — 呼叫{{name}}",
+    "callAllowance": "最长 {{time}}",
+    "responseHint": "让孩子按自己的节奏回答。简短的回答也没关系，孩子也可以随时打断。",
+    "headphoneHint": "检查声音并留在旁边。如果听到回声，请调低扬声器音量或戴上耳机。",
+    "checkingMinutes": "正在查看你的时长…",
+    "notEnoughMinutes": "开始通话至少需要 15 秒时长。额外时长暂未开放。",
+    "afterCallTitle": "和{{name}}的小小时光",
+    "afterCallThanks": "一段可以分享的北极小回忆。花点时间听听孩子的感受吧。",
+    "limitReached": "本次通话时间到了。谢谢你一起分享这份圣诞魔法。",
+    "timeUsed": "已用通话时长",
+    "estimatedTime": "预计通话时长",
+    "settlementPending": "通话已在此设备上停止。我们暂时无法确认最终余额；重新联网后请查看“时长”。",
+    "browserBalance": "剩余时长和最近的通话可在此浏览器的“时长”页查看。",
+    "tryVoiceCall": "试试语音通话",
+    "callAgain": "再打一次",
+    "heroCallSanta": "为孩子给圣诞老人打电话",
+    "familyStepsLabel": "为孩子的通话做准备",
+    "familySteps": [
+      {
+        "title": "加点专属内容",
+        "body": "愿意的话，可以填写名字或圣诞愿望。均为可选。"
+      },
+      {
+        "title": "找个舒服的地方",
+        "body": "找一个安静的地方，检查声音并允许使用麦克风。"
+      },
+      {
+        "title": "让孩子打个招呼",
+        "body": "在孩子聊天、想象、打断时陪在旁边。"
+      }
+    ],
+    "santaFeature": "按孩子的节奏，进行一场温柔的对话。",
+    "optionalPersonalization": "添加名字或愿望（可选）",
+    "editPersonalization": "编辑可选的通话信息",
+    "soundCheck": "播放测试铃声",
+    "soundPlaying": "正在播放铃声…",
+    "soundCheckBefore": "快速检查扬声器，不需要麦克风，也不消耗时长。",
+    "soundCheckAfter": "听到铃声了吗？那就准备好了。如果没听到，请检查音量或音频输出。",
+    "soundCheckError": "铃声无法播放。请检查设备音量后重试。",
+    "connectedTimeOnly": "接通后才开始计时。",
+    "preflightDisclosure": "AI 语音 · 需要麦克风",
+    "noMinutesTitle": "通话时长不足",
+    "callsInEnglishNotice": "通话目前仅支持英语。",
+    "signInRequired": "登录后与圣诞老人通话"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "你的时长已到账，再享受一点魔法吧！",
+    "timeForALittleWonder": "通话时长",
+    "moreMomentsMoreMagic": "你的通话时长",
+    "yourFamilysTimeWithTheNorthPole": "查看剩余时长和过往通话。",
+    "yourCallTime": "你的通话时长",
+    "minutesAvailable": "分钟可用",
+    "onlyConnectedCallTimeIsCounted": "只计算已接通的通话时间。",
+    "aLittleMoreTimeTogether": "多一点相处的时间",
+    "noSubscriptionsJustMoments": "不用订阅，只有美好时光。",
+    "aFamilyFavorite": "家庭最爱",
+    "minutes": "分钟",
+    "addMinutes": "增加时长",
+    "comingSoon": "即将推出",
+    "oneTimePurchase": "一次性购买",
+    "minutePacksAreNotOnSaleYet": "时长包暂未开售。先享用免费的欢迎时长吧。",
+    "yourLittleMoments": "通话记录",
+    "yourFirstMemoryIsJustACall": "第一段回忆，只差一通电话。",
+    "freePreviewTitle": "每个浏览器 10 分钟欢迎时长",
+    "freePreviewBody": "欢迎时长不会每天补充。额外时长暂未开售。",
+    "startAnotherCall": "去见圣诞朋友们"
+  },
+  "parents": {
+    "makeYourselfAtHome": "就像在家一样",
+    "yourCallSettings": "让孩子的通话更有专属感",
+    "chooseALanguageOrAddOptionalDetails": "准备一个小小的圣诞惊喜。只填写你希望角色知道的内容。",
+    "loadingSettings": "正在加载设置…",
+    "yourFamilyDetailsAndCallHistoryHave": "你的家庭信息和通话记录已清除。",
+    "pleaseCheckEachNameAndAge3": "请检查每个名字和年龄（3–17 岁）。",
+    "savedTheNorthPoleIsReadyFor": "已保存。北极已为你的家人准备就绪。",
+    "personalizeYourCalls": "个性化你的通话",
+    "optionalAddUpToFourProfilesOr": "可选。一个名字和一点小细节可以帮助开启对话。你也可以什么都不填直接拨打。",
+    "youCanCallWithoutAddingAProfile": "不添加资料也可以拨打。",
+    "firstName": "名字",
+    "whatDoTheyGoBy": "平时怎么称呼孩子？",
+    "age": "年龄",
+    "aChristmasWish": "圣诞愿望",
+    "optional": "可选",
+    "aToyTrainASnowyAdventure": "一列玩具火车、一场雪地冒险…",
+    "somethingToCelebrate": "值得庆祝的事",
+    "theyHelpedTheirLittleSisterThisWeek": "这周帮了妹妹的忙。",
+    "addAChild": "添加孩子",
+    "makeYourselvesAtHome": "就像在家一样",
+    "conversationLanguage": "对话语言",
+    "callProcessingServices": "通话使用 Agora、Deepgram、OpenAI 和 ElevenLabs。请只分享你愿意在对话中提到的信息。",
+    "saveSettings": "保存设置",
+    "youreInControl": "一切由你掌控。",
+    "theseAreAiStoryCharactersTheyCan": "这些是 AI 故事角色，可能会出错。你可以随时结束通话。",
+    "noCameraRequired": "无需摄像头。",
+    "noRecordingsSavedByThisApp": "本应用不保存录音。",
+    "namesAndWishesStayInThisBrowser": "在开始通话前，名字和愿望只保存在此浏览器中。",
+    "callDurationAndMinuteBalanceAreSaved": "通话时长和余额保存在服务器上。",
+    "aNoteAboutYourMinutes": "关于时长的说明",
+    "yourBalanceBelongsToThisBrowserClearing": "你的余额属于此浏览器。清除 Cookie 或更换设备后不会转移。目前暂不支持购买。",
+    "clearFamilyData": "清除家庭数据",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "这会从此浏览器的账户中删除家庭资料、通话记录和剩余时长。",
+    "keepMyData": "保留我的数据",
+    "yesClearIt": "确定清除",
+    "childNumber": "孩子 {{number}}",
+    "removeChild": "移除孩子 {{number}}",
+    "settingsTitle": "通话设置",
+    "settingsIntro": "填写一些细节，让问候更贴心。",
+    "childrenTitle": "孩子",
+    "childrenHint": "可选。最多添加四个孩子。",
+    "installApp": "添加到主屏幕",
+    "nameExample": "名字",
+    "wishExample": "一列玩具火车",
+    "deedExample": "帮助了朋友",
+    "optionalAge": "年龄（可选，3–17 岁）",
+    "unsaved": "有未保存的更改",
+    "saved": "所有更改已保存",
+    "privacyAndData": "隐私与数据",
+    "localDetails": "信息保存在此浏览器中，只在通话时分享给我们的 AI 服务。",
+    "browserBalance": "时长留在此浏览器中。本应用不保存通话录音。",
+    "leaveTitle": "不保存就离开吗？",
+    "leaveHint": "你的更改尚未保存。",
+    "keepEditing": "继续编辑",
+    "discardChanges": "放弃更改"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — 一点圣诞魔法",
+    "makeALittleChristmasMagicPersonalizedConversations": "通过与 AI 圣诞老人的实时语音通话，为孩子带来一点圣诞魔法。个性化可选，回应自然，无需摄像头。",
+    "thisPathIsALittleSnowy": "这条路被雪盖住了。",
+    "backToTheNorthPole": "返回北极",
+    "shareAlt": "白雪覆盖的小镇上方，圣诞老人在金色圆环里微笑。",
+    "operatingSystem": "网页浏览器",
+    "browserRequirements": "通话需要 JavaScript、网络连接和麦克风权限"
+  },
+  "characters": {
+    "santa": {
+      "name": "圣诞老人",
+      "short": "圣诞老人",
+      "tag": "只属于孩子的时刻",
+      "description": "熟悉的“嚯嚯嚯”、圣诞愿望，还有让孩子尽情想象的空间。",
+      "greeting": "来自圣诞老人的温暖问候，孩子准备好就可以开始。"
+    },
+    "mrsClaus": {
+      "name": "圣诞老奶奶",
+      "short": "圣诞老奶奶",
+      "tag": "北极的温暖欢迎",
+      "description": "温馨的故事、饼干的小秘密，还有一点点善意。",
+      "greeting": "快进来吧，亲爱的。这里永远有空讲下一个故事。"
+    },
+    "comet": {
+      "name": "彗星",
+      "short": "彗星",
+      "tag": "你的新驯鹿朋友",
+      "description": "和北极小伙伴一起的雪橇冒险和欢笑。",
+      "greeting": "准备好来一场驯鹿小冒险了吗？"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "打个小招呼",
+      "caption": "一个美好的圣诞时刻。"
+    },
+    "moments": {
+      "title": "多聊一会儿",
+      "caption": "几个愿望，更多笑容。"
+    },
+    "magic": {
+      "title": "让魔法继续",
+      "caption": "给全家更多北极时光。"
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "请通过本网站发起请求。",
+    "minutePurchasesAreNotAvailableYetYour": "暂不支持购买时长。你的欢迎时长已可使用。",
+    "chooseAValidMinutePack": "请选择有效的时长包。",
+    "checkoutIsTemporarilyUnavailable": "支付暂时不可用。",
+    "purchasesAreUnavailable": "暂不支持购买。",
+    "invalidReceipt": "收据无效。",
+    "paymentHasNotBeenVerifiedPleaseTry": "支付尚未验证，请稍后重试。",
+    "notFound": "未找到",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "服务暂时不可用，请重试。",
+    "todaysCallLimitHasBeenReachedPlease": "此浏览器今天的 12 次通话已用完。限额重置后，剩余时长仍会保留。",
+    "aCallIsAlreadyOpenEndIt": "已有一通正在进行的通话。请先结束再开始新的通话。",
+    "youNeedMoreCallMinutes": "你需要更多通话时长。",
+    "callDoesNotMatchThisBrowser": "该通话不属于此浏览器。",
+    "pleaseCheckTheFamilyDetailsAndTry": "请检查家庭信息后重试。",
+    "theNorthPoleCouldNotConnectPlease": "北极无法接通，请重试。通话接通前不会消耗时长。",
+    "networkCallLimit": "此共享网络已达到每日通话上限。你的剩余时长不受影响；请在重置时间后再试。",
+    "videoUnavailable": "圣诞老人的画面没有传过来。 重试",
+    "videoCapacityUnavailable": "圣诞老人的视频线路目前已满。"
+  },
+  "footer": {
+    "privacy": "隐私",
+    "terms": "条款",
+    "contact": "联系我们",
+    "navigation": "实用链接",
+    "how": "使用说明"
+  },
+  "legal": {
+    "updated": "最后更新：{{date}}",
+    "contactTitle": "联系我们",
+    "contactText": "问题或数据请求：",
+    "privacy": {
+      "title": "隐私政策",
+      "description": "Call Santa Claus 如何处理通话音频、可选的孩子信息、浏览器存储、统计分析和数据删除。",
+      "intro": "你给圣诞老人打电话时，我们如何处理你的信息。",
+      "sections": [
+        {
+          "title": "你分享的信息",
+          "body": "资料是可选的。名字、年龄、愿望和通话偏好在你开始通话前都保存在此浏览器中；开始通话时，所选信息会分享给我们的 AI 服务。请不要分享地址、学校名称或其他敏感信息。"
+        },
+        {
+          "title": "语音与视频",
+          "body": "通话会将麦克风音频和对话文本发送给通信服务和 AI 服务。视频通话还会使用数字人服务。摄像头默认关闭；可选的自我预览只留在你的设备上。本应用不保存通话录音或完整的对话记录。各服务提供方适用其自己的保留规则。结束通话会停止对麦克风和摄像头的访问。"
+        },
+        {
+          "title": "礼品通话和发送者帐户",
+          "body": "送出圣诞老人来电需要用 Google 或 Resend 发送的一次性邮件登录。我们保存送礼人的账号和邮箱。每份礼物会保存送礼人填写的内容：孩子的名字、送礼人的名字和称呼、话题、一句话留言、场合和语言，以及额度和状态。拿到链接的人能在链接预览里看到孩子的名字和送礼人，在礼物页面看到完整留言。礼物内容在链接到期（创建后 30 天）或送礼人删除礼物时立即删除；删除账号会删除该账号的全部礼物。为了让圣诞老人在通话中说出祝福，我们的语音和 AI 服务商会处理这些内容。拨打或接听圣诞老人的电话前，请先登录。送礼人只能看到礼物是否被打开、祝福是否播完、是否接通过通话，看不到孩子的对话。 登录后，你会收到一封欢迎邮件。"
+        },
+        {
+          "title": "存储与安全",
+          "body": "一个有效期最长一年的会话 Cookie 将此浏览器与你的时长和记录关联。如果你选择了网站语言，一个偏好 Cookie 会记住该选择，最长一年。我们保存你的余额、最多 50 条最近通话记录以及进行中会话的信息。托管和处理服务会收到运行所需的技术数据；一个由 IP 推导出的值用于防止滥用。"
+        },
+        {
+          "title": "你的选择",
+          "body": "在「隐私与数据」里，可以清除家庭档案、通话记录和剩余时长，也可以删除礼物账号及礼物记录。必要的安全记录和任何付款标识符均单独保存。浏览器存储也可以清除，但分钟数不会在浏览器之间传输。分析报告是独立的，不会因清除家庭数据而被删除。我们会随着服务的变化更新本政策。"
+        },
+        {
+          "title": "通话诊断",
+          "body": "为监控和排查服务问题，我们会向受限的飞书运营群发送通话阶段、来源类别和大致国家或地区。已登录用户的通知可包含账号名称、站内账号 ID 和已验证邮箱。访客的通知可显示临时访问编号。启用「请勿追踪」或「全球隐私控制」后，通知不包含身份、来源和地理信息。通知不包含通话音频、转录或儿童资料。Agora Recipes 链接的点击通知也可包含这些账号信息。"
+        }
+      ]
+    },
+    "terms": {
+      "title": "使用条款",
+      "description": "Call Santa Claus 使用条款：AI 对话、合理使用、通话时长、服务可用性和隐私。",
+      "intro": "使用 Call Santa Claus 即表示你同意这些条款。",
+      "sections": [
+        {
+          "title": "体验说明",
+          "body": "圣诞老人和其他角色都是 AI，不是真人。回复可能不准确或不合适，不构成专业建议、紧急帮助或礼物承诺。你可以随时结束通话。"
+        },
+        {
+          "title": "合理使用",
+          "body": "合法使用该服务。未经许可，请勿绕过限制、滥用凭据、中断通话或共享内容。仅向大人欢迎的孩子发送礼物电话，并保持友善的信息：不要恶作剧、侮辱或个人信息。避免有关您自己或他人的私人或敏感信息。"
+        },
+        {
+          "title": "时长与可用性",
+          "body": "只有接通的时间才会消耗时长。通话次数和用量有上限。时长保留在此浏览器中，清除 Cookie 或更换设备后不会转移。时长包目前暂未开售。通话需要麦克风权限和网络连接；网络、服务容量或维护都可能导致中断。"
+        },
+        {
+          "title": "隐私与变更",
+          "body": "我们的隐私政策说明了数据处理方式。链接的网站有各自的政策。我们可能更改功能或这些条款；上方日期为最近更新时间。如果你不同意，请停止使用本服务。"
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "北极小知识",
+    "title": "如何在线给圣诞老人打电话",
+    "intro": "说话时可以看到 AI 驱动的圣诞老人动画，最长 2 分钟。摄像头默认关闭。通话中你可以打开只有自己能看到的私密预览。",
+    "howTitle": "三步给圣诞老人打电话",
+    "steps": [
+      {
+        "title": "准备一个小惊喜",
+        "body": "拨打或接听圣诞老人的电话前，请先登录。愿意的话，可以填写名字或圣诞愿望。均为可选。"
+      },
+      {
+        "title": "一起检查声音",
+        "body": "找一个安静的地方，拨打前先播放测试铃声。出现提示时允许使用麦克风。摄像头默认关闭；可选的自我预览只留在你的设备上。"
+      },
+      {
+        "title": "让孩子打个招呼",
+        "body": "孩子说话时请陪在旁边。简短回答也很好，孩子也可以随时打断。你可以随时静音或结束通话。"
+      }
+    ],
+    "faqTitle": "圣诞老人通话常见问题",
+    "faq": [
+      {
+        "question": "孩子能和圣诞老人实时对话吗？",
+        "answer": "这是与 AI 扮演角色进行的实时对话，不是真人，也不是真正的圣诞老人。角色会倾听并用合成语音回应，也可能出错。"
+      },
+      {
+        "question": "可以免费给圣诞老人打电话吗？",
+        "answer": "你的浏览器首次使用本服务时会获得 10 分钟免费欢迎时长，有使用限制。重新访问页面不会补充余额。额外时长包目前暂未开售。"
+      },
+      {
+        "question": "需要圣诞老人的电话号码吗？",
+        "answer": "不需要。在这里用浏览器、麦克风和网络连接就能开始通话。本网站不提供电话号码，也不拨打普通电话。可能产生你的网络服务商的常规费用。"
+      },
+      {
+        "question": "这是和圣诞老人的视频通话或 FaceTime 吗？",
+        "answer": "说话时可以看到 AI 驱动的圣诞老人动画，最长 2 分钟。摄像头默认关闭。通话中你可以打开只有自己能看到的私密预览。"
+      },
+      {
+        "question": "不下载应用也能在线给圣诞老人打电话吗？",
+        "answer": "可以。在支持的浏览器里打开圣诞老人礼物链接，登录后接听，并允许访问麦克风。通话需要联网，应用可选择安装。"
+      },
+      {
+        "question": "圣诞老人可以给我的孩子打电话吗？",
+        "answer": "是的，有礼物链接。填写主页上的表格，登录并发送链接。当孩子的成年人打开它时，孩子会看到圣诞老人打来的电话，接听电话，并听到一条简短的个人信息。本网站不拨打电话或安排通话。"
+      },
+      {
+        "question": "如何向孩子发送圣诞老人的电话？",
+        "answer": "输入孩子的名字、发件人的姓名和关系、圣诞老人需要提及的一件事以及场合。使用 Google 或通过电子邮件发送的链接登录，然后与孩子的成年人分享该链接。每份礼物都包含来自圣诞老人的简短个人消息以及每个打开链接的人都会分享的 3 分钟实时聊天内容。第一个祝福链接免费。 想把圣诞老人的祝福送给更多孩子？请帮我们把这份祝福传出去：把你收到的圣诞老人祝福分享到社交媒体。如果孩子愿意出镜，我们很想看看他们收到祝福时的反应。请在视频画面中加上 #agora 标签。 把社媒帖子链接发给我们。每有一条新帖子通过审核，你就可以再创建 3 个祝福链接。"
+      },
+      {
+        "question": "当孩子打开礼物链接时会看到什么？",
+        "answer": "拨打或接听圣诞老人的电话前，请先登录。圣诞老人打来的电话。接听后，圣诞老人说出他们的名字，提及是谁打来的电话，并分享一条短信。当语音可用时，孩子可以用礼物语言与人工智能圣诞老人交谈。送礼人只能看到礼物是否被打开、祝福是否播完、是否接通过通话，看不到孩子的对话。"
+      },
+      {
+        "question": "和圣诞老人能通话多久？",
+        "answer": "说话时可以看到 AI 驱动的圣诞老人动画，最长 2 分钟。摄像头默认关闭。通话中你可以打开只有自己能看到的私密预览。 接通后才开始计时。"
+      },
+      {
+        "question": "可以个性化圣诞老人的通话吗？",
+        "answer": "可以。可选填写名字、年龄、愿望和好事，让对话更个性化。你也可以什么都不填直接拨打。请避免分享敏感信息。"
+      },
+      {
+        "question": "可以用哪些语言和圣诞老人聊天？",
+        "answer": "通话目前仅支持英语。"
+      },
+      {
+        "question": "和圣诞老人的通话会被录音吗？",
+        "answer": "本应用不会在你的账户中保存音频录音或完整的对话记录。实时音频和对话文本会由通信服务和 AI 服务处理。隐私政策介绍了浏览器存储、通话记录和处理方式。"
+      },
+      {
+        "question": "为什么我的圣诞老人通话无法使用？",
+        "answer": "请检查麦克风权限、声音输出和网络连接。准备面板会显示你的可用时长和每日通话额度。如果已有通话正在进行，请先结束再重试。请按错误提示中的操作恢复；若达到每日上限，可能需要等到显示的重置时间。"
+      },
+      {
+        "question": "可以在其他设备或离线时使用时长吗？",
+        "answer": "语音通话需要网络连接。已安装的应用可以显示离线帮助页面，但不能离线通话。时长余额属于此浏览器会话，不会自动在设备之间转移。"
+      }
+    ],
+    "helpTitle": "圣诞老人通话帮助",
+    "helpBody": "如果麦克风被阻止，请在浏览器的网站设置中允许访问后重试。检查网络连接，关闭重复的通话；如果听到回声，请使用耳机。",
+    "contact": "联系我们",
+    "learnMore": "使用说明与常见问题",
+    "shortFaq": "关于给圣诞老人打电话的问题",
+    "allQuestions": "阅读圣诞老人通话指南和全部常见问题",
+    "backToCalls": "在线给圣诞老人打电话"
+  },
+  "offline": {
+    "title": "北极暂时联系不上。",
+    "description": "你似乎处于离线状态。请连接网络后开始语音通话或重新加载网站。",
+    "privacy": "你的通话、资料信息和时长余额不会保存在离线缓存中。",
+    "retry": "重试",
+    "pageTitle": "离线 — Call Santa Claus",
+    "home": "返回北极",
+    "online": "你的设备已恢复联网。准备好后再试一次。"
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "开源",
+    "title": "在 Agora Recipes 开源",
+    "body": "想自己做一个吗？在 Agora Recipes 浏览开源示例和分步指南，为朋友和孩子构建并部署一个圣诞语音玩具。",
+    "cta": "自己动手做",
+    "newTab": "在新标签页中打开。",
+    "headerLabel": "在 <brand/> Recipes 开源",
+    "capacityBody": "本项目已开源。到 Agora Recipes 构建你自己的圣诞老人通话应用。",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "来自北极的爱。"
+  },
+  "feedback": {
+    "notifications": "通知",
+    "dismiss": "关闭通知",
+    "offlineTitle": "你已离线",
+    "offlineBody": "通话需要网络连接。请重新联网后重试。",
+    "onlineTitle": "已恢复联网",
+    "onlineBody": "网络已恢复，你可以再次尝试通话。",
+    "actionFailed": "操作未成功",
+    "checkDetails": "请检查填写内容",
+    "settingsSaved": "设置已保存",
+    "dataCleared": "你的数据已清除",
+    "accountFailed": "无法加载你的通话余额",
+    "progressNotSaved": "进度未保存",
+    "dailyLimitTitle": "今天的通话次数已用完",
+    "resetsAt": "{{time}} 后可再次使用。",
+    "callsRemaining_other": "每日额度：还剩 {{count}} 次通话。同时需要有可用时长。",
+    "networkRemaining_other": "共享网络额度：今天还剩 {{count}} 次通话。同时需要有可用时长。",
+    "callFailed": "通话无法继续",
+    "tryAgainHint": "检查网络连接后可以重试。",
+    "noRetryHint": "请在“时长”中查看剩余通话时间。",
+    "audioNeedsTap": "点按收听角色的声音",
+    "audioNeedsTapBody": "浏览器暂停了音频播放。请使用通话中的播放声音按钮。",
+    "interruptFailed": "无法停止回复",
+    "micFailed": "无法切换麦克风",
+    "settlementPending": "你的时长仍在更新中",
+    "checkingAvailability": "正在检查是否可以通话…",
+    "preparingCall": "正在准备通话…",
+    "callDownloadFailed": "无法准备你的通话。请检查网络连接并重新加载页面。",
+    "reloadPage": "重新加载页面",
+    "dailyPolicy": "每个浏览器每天最多接通 12 次通话。共享网络也有上限。连接失败不计入次数。",
+    "videoCapacityTitle": "圣诞老人的视频线路已满"
+  },
+  "preparation": {
+    "personalize": "添加名字或愿望（可选）",
+    "scope": "选择谁参加，或添加名字和愿望。这里的更改只对本次通话有效，已保存的设置不会改变。",
+    "who": "谁参加这次通话？",
+    "nameHint": "添加名字，或移除这个人，不带其信息直接拨打。",
+    "selected_zero": "未选择名字 — 也可以直接拨打。",
+    "selected_other": "已为本次通话选择 {{count}} 人。",
+    "tips": "通话小贴士"
+  },
+  "video": {
+    "choose": "通话类型",
+    "voiceShort": "语音",
+    "videoShort": "视频",
+    "voice": "语音通话",
+    "video": "视频通话",
+    "start": "开始视频通话",
+    "disclosure": "AI 圣诞老人 · 实时动画视频",
+    "explanation": "说话时可以看到 AI 驱动的圣诞老人动画，最长 2 分钟。摄像头默认关闭。通话中你可以打开只有自己能看到的私密预览。",
+    "pictureUnavailable": "圣诞老人的画面没有传过来。",
+    "unavailable": "圣诞老人的画面没有传过来。 重试",
+    "localPreview": "你的私密摄像头预览",
+    "cameraOn": "摄像头已开",
+    "cameraOff": "摄像头已关",
+    "cameraWaiting": "正在打开…",
+    "onlyYou": "仅在你的设备上",
+    "cameraError": "摄像头不可用。请在浏览器中允许摄像头权限后重试。你可以继续聊天。",
+    "focusSanta": "聚焦圣诞老人",
+    "fullScene": "显示完整场景",
+    "preflightDisclosure": "AI 视频 · 需要麦克风 · 摄像头默认关闭"
+  },
+  "pwa": {
+    "title": "离北极更近一点",
+    "description": "把 Call Santa 添加到主屏幕。一键打开，享受完整的应用窗口。",
+    "install": "添加到主屏幕",
+    "installedTitle": "你的北极应用已准备好",
+    "installedDescription": "从主屏幕打开 Call Santa。通话需要网络连接。",
+    "close": "关闭安装指南",
+    "done": "知道了",
+    "offline": "你已离线。通话需要网络连接。",
+    "updateTitle": "Call Santa 有新版本可用。",
+    "updateAfterCall": "通话结束后，应用会自动更新。",
+    "updateAfterSave": "完成保存后，应用会自动更新。",
+    "browserNote": "如果看不到安装选项，请在 iPhone 的 Safari 或 Android 的 Chrome 中打开本网站。安装是可选的，你也可以继续使用网站。",
+    "balanceNote": "通话仍需要网络。安装不会增加时长。部分浏览器会将已安装应用的余额和设置与网站分开保存。",
+    "steps": {
+      "ios": [
+        "打开浏览器的分享菜单。",
+        "选择“添加到主屏幕”。如果出现“作为 Web App 打开”，请将其打开。",
+        "点按“添加”，然后从主屏幕打开 Call Santa。"
+      ],
+      "android": [
+        "打开浏览器菜单。",
+        "选择“安装应用”或“添加到主屏幕”，然后按提示操作。",
+        "从主屏幕打开 Call Santa。"
+      ],
+      "desktop": [
+        "在浏览器地址栏或菜单中找到“安装”。",
+        "选择“安装”，并按浏览器提示操作。",
+        "从应用列表中打开 Call Santa。如果浏览器没有安装选项，继续使用本网站即可。"
+      ]
+    },
+    "later": "以后再说",
+    "installUnavailable": "浏览器无法打开安装程序。你可以按照下面的步骤操作。"
+  },
+  "seo": {
+    "home": {
+      "title": "免费和圣诞老人视频通话 · 送一通圣诞来电",
+      "description": "通过消息或 WhatsApp 把链接发给孩子的家长。 孩子接听来电，听完祝福，还可以和圣诞老人聊几句。",
+      "shareTitle": "送孩子一通圣诞老人的视频来电",
+      "shareImageTitle": "圣诞老人的视频来电",
+      "shareImageCta": "送出圣诞来电",
+      "shareDescription": "分享礼物链接。孩子接听后，圣诞老人会叫出孩子的名字，告诉孩子这份惊喜是谁送的，还能实时视频聊天。"
+    },
+    "how": {
+      "title": "如何在线给圣诞老人打电话 — 免费时长、设置与常见问题",
+      "description": "说话时可以看到 AI 驱动的圣诞老人动画，最长 2 分钟。摄像头默认关闭。通话中你可以打开只有自己能看到的私密预览。"
+    },
+    "minutes": {
+      "title": "通话时长 — Call Santa Claus",
+      "description": "查看这个浏览器剩余的通话时长和最近的圣诞对话。暂不支持购买时长。"
+    },
+    "privacy": {
+      "title": "隐私政策 — Call Santa Claus",
+      "description": "说明 Call Santa Claus 如何处理通话音频、可选的孩子信息、浏览器存储、统计分析和数据删除。"
+    },
+    "terms": {
+      "title": "使用条款 — Call Santa Claus",
+      "description": "Call Santa Claus 使用条款：AI 对话、合理使用、通话时长、服务可用性和隐私。"
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "圣诞老人的电话正在等待 — 呼叫圣诞老人",
+      "description": "有人准备了圣诞老人的电话。当孩子准备好听到圣诞老人打招呼时打开它。",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "请粘贴你在小红书、抖音、微信视频号或其他社交平台发布的公开帖子链接。",
+      "morePlatforms": "更多平台示例",
+      "url": "帖子链接",
+      "submit": "提交审核",
+      "submitting": "正在提交…",
+      "pending": "你的申请正在审核中",
+      "sent": "审核完成后，我们会将结果发送到你的注册邮箱。",
+      "invalid": "请输入有效的 HTTPS 帖子链接。",
+      "title": "第一个祝福链接免费。",
+      "reward": "把社媒帖子链接发给我们。每有一条新帖子通过审核，你就可以再创建 3 个祝福链接。",
+      "instructions": "想把圣诞老人的祝福送给更多孩子？请帮我们把这份祝福传出去：把你收到的圣诞老人祝福分享到社交媒体。如果孩子愿意出镜，我们很想看看他们收到祝福时的反应。请在视频画面中加上 #agora 标签。"
+    },
+    "home": {
+      "title": "送给孩子一通<lineBreak/><emphasis>免费的圣诞老人视频来电。</emphasis>",
+      "mobileIntro": "圣诞老人会叫着孩子的名字打招呼。",
+      "body": "通过消息或 WhatsApp 把链接发给孩子的家长。 孩子接听来电，听完祝福，还可以和圣诞老人聊几句。",
+      "callNow": "现在免费给圣诞老人打电话",
+      "sendCta": "送一通圣诞来电",
+      "disclosure": "AI 圣诞老人 · 赠送 10 分钟通话时长 · 有使用限制",
+      "stepsLabel": "怎样送一通圣诞来电",
+      "steps": [
+        {
+          "title": "告诉圣诞老人一点",
+          "body": "填上孩子的名字、送礼人和一件想聊的事。"
+        },
+        {
+          "title": "发送链接",
+          "body": "通过消息或 WhatsApp 把链接发给孩子的家长。"
+        },
+        {
+          "title": "圣诞老人来电",
+          "body": "孩子接听来电，听完祝福，还可以和圣诞老人聊几句。"
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "来自北极的礼物",
+      "title": "送一通圣诞来电",
+      "intro": "告诉圣诞老人孩子叫什么、谁送的礼物，以及想聊的一件事。你会得到一个可以发给家长的来电链接。",
+      "name": "孩子的名字",
+      "namePlaceholder": "百合",
+      "from": "发件人姓名或昵称",
+      "fromPlaceholder": "梅奶奶",
+      "topic": "想让圣诞老人聊什么？",
+      "topics": {
+        "wish": "他们的圣诞愿望",
+        "proud": "他们做得很好的事情",
+        "cheer": "一些鼓励"
+      },
+      "detail": {
+        "wish": "他们的愿望是什么",
+        "proud": "他们做了什么",
+        "cheer": "你对他们的话"
+      },
+      "detailPlaceholder": {
+        "wish": "一辆红色自行车",
+        "proud": "帮忙做家务",
+        "cheer": "我们相信你！"
+      },
+      "occasion": "场合",
+      "occasions": {
+        "christmas": "圣诞节",
+        "birthday": "生日",
+        "hello": "只是打个招呼"
+      },
+      "language": "语言",
+      "languageHint": "选择问候语和礼物实时通话的语言。",
+      "rules": "圣诞老人会向孩子大声朗读这些话，所以请保持友善。没有链接、电话号码或地址。",
+      "preview": "预览圣诞老人的话",
+      "previewNote": "如果音频不可用，孩子可以阅读此消息。",
+      "create": "创建链接",
+      "creating": "总结一下……",
+      "signInTitle": "登录以发送您的礼物",
+      "signInBody": "圣诞老人只需要知道这份礼物是谁送的。免费，填好的内容会保留。",
+      "signInGoogle": "使用 Google 账号继续",
+      "signInUnavailable": "目前无法登录。请稍后重试。",
+      "signingIn": "打开谷歌...",
+      "signedInAs": "以 {{email}} 身份登录",
+      "signOut": "退出",
+      "freeAllowance": "第一个祝福链接免费。",
+      "allowance": "可用祝福链接 · {{remaining}}",
+      "cancel": "暂不登录",
+      "email": "你的邮箱",
+      "emailSent": "登录链接已发送到 {{email}}，15 分钟内有效，只能使用一次。",
+      "relation": "与孩子的关系",
+      "relationPlaceholder": "祖母",
+      "bengaliHint": "写有孟加拉语问候语。可选的实时通话以英语进行。",
+      "storageNeeded": "请允许浏览器存储，以便登录后恢复表单。",
+      "stepFor": "送给谁？",
+      "stepFrom": "谁送的？",
+      "stepMessage": "让圣诞老人说什么？",
+      "relations": {
+        "grandma": "奶奶",
+        "grandpa": "爷爷",
+        "mom": "妈妈",
+        "dad": "爸爸",
+        "aunt": "阿姨",
+        "uncle": "叔叔",
+        "other": "其他"
+      },
+      "relationCustom": "自己填写关系",
+      "more": "更多选项",
+      "previewTitle": "圣诞老人会这样说",
+      "previewSample": "填写前先用示例名字。",
+      "submitNote": "免费。生成链接前需要登录，已填内容会保留。",
+      "emailPlaceholder": "you@example.com",
+      "emailSentTitle": "去邮箱查收",
+      "resendIn": "{{seconds}} 秒后可重发",
+      "resend": "重新发送",
+      "changeEmail": "换一个邮箱",
+      "orEmail": "或使用邮箱继续",
+      "emailSend": "发送链接",
+      "sending": "正在发送…",
+      "emailRequired": "请先输入邮箱。",
+      "signInFinePrint": "登录后，你会收到一封欢迎邮件。",
+      "googleCancelled": "Google 登录没有完成。可以再试一次，或改用邮箱。"
+    },
+    "ready": {
+      "title": "礼物链接已准备好",
+      "copy": "复制链接",
+      "copied": "链接已复制",
+      "linkLabel": "礼物链接",
+      "open": "预览圣诞老人的视频",
+      "another": "再发送一个",
+      "voiceLater": "目前无法听到圣诞老人的声音，因此孩子会看到圣诞老人的书面信息。",
+      "liveUnavailable": "今天的礼物实时聊天已满。孩子仍然收到圣诞老人的消息。",
+      "sendTo": "发给{{name}}的家长",
+      "previewCaption": "对方会看到",
+      "shareNative": "分享…",
+      "sendWith": "发送到",
+      "orChooseApp": "或选择应用",
+      "moreApps": "更多应用",
+      "fewerApps": "收起",
+      "qrLabel": "{{app}}礼物链接二维码",
+      "qrTitle": "用{{app}}扫一扫",
+      "qrBody": "打开{{app}}扫描这个二维码，再把页面转发到聊天里。",
+      "copyMessage": "复制文案和链接",
+      "copiedFor": "文案和链接已复制，粘贴到{{app}}即可。",
+      "openApp": "打开{{app}}",
+      "message": "文案",
+      "editMessage": "编辑",
+      "resetMessage": "恢复默认",
+      "messageHint": "链接会附在最后。",
+      "worksUntil": "{{date}}前有效",
+      "liveIncluded": "含{{minutes}}分钟实时通话",
+      "stored": "名字保存到那天为止，你可以随时删除。"
+    },
+    "share": {
+      "sender": "{{name}}{{relation}}",
+      "message": "🎅 {{name}}，圣诞老人从北极给你送来祝福啦！点开视频，听听他想对你说什么。爱你的{{sender}}",
+      "emailSubject": "圣诞老人给{{name}}送来祝福",
+      "emailTips": "打开链接，调高音量，登录后即可接听。",
+      "emailSignoff": "爱你的\n{{sender}}",
+      "ogTitle": "圣诞老人给{{name}}送来祝福",
+      "ogDescription": "打开视频，听圣诞老人亲口说给你的祝福。",
+      "imageEyebrow": "来电",
+      "imageTitle": "圣诞老人给{{recipient}}打电话啦！",
+      "imageCta": "点击接听",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "微信",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "微博",
+        "sms": "短信",
+        "email": "邮件"
+      }
+    },
+    "mine": {
+      "details": "查看详情",
+      "title": "你的圣诞老人打来电话",
+      "empty": "您发送的礼物将显示在这里。",
+      "unnamed": "圣诞老人来电",
+      "forName": "适用于{{name}}",
+      "sent": "已发送 {{date}}",
+      "opened": "已开通",
+      "played": "已听到消息",
+      "called": "现场聊天",
+      "waiting": "尚未开放",
+      "expired": "已过期",
+      "minutesLeft": "{{time}} 实时聊天离开",
+      "storedNames": "名字和留言会在链接到期时删除；想更早删除，可以删掉这份礼物。",
+      "deleted": "礼物已删除，链接不再可用。",
+      "deleteFailed": "删除失败，请重试。",
+      "delete": "删除",
+      "deleteFor": "删除给{{name}}的礼物",
+      "deleteConfirm": "删除这份礼物？链接将无法再打开。"
+    },
+    "blessing": {
+      "listenRecording": "听祝福录音",
+      "audioPlay": "播放录音",
+      "audioPause": "暂停录音",
+      "audioProgress": "播放进度",
+      "shareLink": "分享此链接",
+      "prompt": "写几句自己的心里话，把圣诞老人的祝福分享给在乎的人吧。",
+      "saveVideo": "下载祝福视频",
+      "uploadVideo": "请将下载的视频上传到 {{app}}。",
+      "callAgain": "再聊一次",
+      "shareTitle": "我收到圣诞老人的祝福啦！",
+      "shareDescription": "送给你在乎的人一通专属的圣诞老人视频电话，给他们一个惊喜。",
+      "shareCta": "送一通圣诞电话",
+      "message": "愿你的圣诞节有好多笑声、暖暖的拥抱，还有一点来自北极的魔法。",
+      "signature": "爱你的圣诞老人",
+      "exchange": "你已经和圣诞老人聊过啦！",
+      "greeting": "把圣诞老人专门送给你的问候留作纪念。",
+      "gift": "圣诞老人给你留下了祝福。",
+      "save": "保存图片",
+      "share": "分享祝福",
+      "copied": "已复制，可以粘贴到消息里。",
+      "saveFailed": "图片保存失败，请再试一次。",
+      "shareFailed": "暂时无法分享，可以保存图片。",
+      "videoPending": "正在准备圣诞老人的视频…",
+      "videoUnavailable": "暂时无法观看圣诞老人的视频。",
+      "videoShareFailed": "视频分享失败，你可以下载视频。",
+      "videoReady": "圣诞老人的视频已准备好。"
+    },
+    "receive": {
+      "loading": "正在打开圣诞老人的电话……",
+      "waitingTitle": "{{from}} 为 {{name}} 准备了圣诞老人的电话",
+      "waitingBody": "准备好{{name}}并调高声音。当您点击按钮时，圣诞老人的电话就会响起。",
+      "ring": "让圣诞老人打电话",
+      "incoming": "圣诞老人",
+      "incomingStatus": "正在给 {{name}} 打电话…",
+      "incomingFrom": "{{from}}的礼物",
+      "answer": "接听",
+      "decline": "现在不行",
+      "preparing": "圣诞老人正在接……",
+      "playing": "圣诞老人正在说话",
+      "replay": "再听一遍",
+      "showText": "阅读圣诞老人的话",
+      "textOnly": "目前无法播放圣诞老人的声音。这是他的信息：",
+      "talkLive": "与圣诞老人现场交谈",
+      "talkLiveIncluded": "此礼物包含 {{time}} 实时聊天功能。",
+      "talkLiveOwn": "这份礼物的直播时间已用完。聊天使用该浏览器的免费分钟数。",
+      "liveCapacity": "今天的礼物实时聊天已满。请明天重试，或使用此浏览器的免费分钟数致电圣诞老人。",
+      "endTitle": "圣诞快乐，{{name}}！",
+      "endBody": "接下来您想做什么？",
+      "thank": "告诉{{from}} {{name}} 明白了",
+      "thankText": "{{name}}接到圣诞老人的电话！谢谢你，{{from}}🎅",
+      "thankCopied": "消息已复制。将其粘贴到{{from}}。",
+      "sendAnother": "向另一个孩子发送圣诞老人电话",
+      "callSanta": "使用您的免费分钟数致电圣诞老人",
+      "invalidTitle": "此圣诞老人通话链接无效",
+      "invalidBody": "部分链接可能丢失。请发件人再次分享，或亲自致电圣诞老人。",
+      "expiredTitle": "此圣诞老人电话已过期",
+      "expiredBody": "向发件人询问新链接，或亲自致电圣诞老人。",
+      "removedTitle": "这通圣诞老人来电已被删除",
+      "removedBody": "发送人已删除这个链接。请向对方要一个新链接，或者自己给圣诞老人打电话。",
+      "limitedBody": "这个网络打开的链接太多了，请等一分钟再打开。"
+    },
+    "script": {
+      "hello": "嗬嗬嗬！您好，{{name}}！是圣诞老人，从北极远道而来。",
+      "from": "{{from}} 特地请我给你打个电话。",
+      "senderWithRelation": "{{name}}{{relation}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "圣诞节快到了，小精灵们在工作室里忙碌着。",
+        "birthday": "听说今天是你的生日！我和北极的小精灵们一起祝你生日快乐。",
+        "hello": "我只是想从白雪皑皑的北极向你致以温暖的问候。"
+      },
+      "topic": {
+        "wish": "{{from}} 告诉我你有一个特别的圣诞愿望。我喜欢听孩子们的愿望！",
+        "wishDetail": "{{from}} 告诉我你想要 {{detail}}。这是一个多么美好的愿望啊！",
+        "proud": "{{from}}今年为你感到骄傲，我也是。",
+        "proudDetail": "{{from}} 为 {{detail}} 感到骄傲。这让精灵们欢呼雀跃！",
+        "cheer": "{{from}}想让你知道你有多么被爱。",
+        "cheerDetail": "{{from}} 让我告诉你这个：{{detail}}"
+      },
+      "goodbye": {
+        "christmas": "继续精彩，{{name}}。圣诞快乐！",
+        "birthday": "祝你生日快乐，{{name}}。嗬嗬嗬！",
+        "hello": "继续闪耀，{{name}}。嗬嗬嗬！"
+      }
+    },
+    "account": {
+      "title": "礼物发送者帐户",
+      "body": "拨打或接听圣诞老人的电话前，请先登录。我们保存你的邮箱，以及每份礼物里你填写的内容（孩子的名字、你的名字和称呼、话题、一句话留言、场合、语言）和状态（已打开、已听完留言、已实时通话）。礼物内容会在链接到期（创建后 30 天）或你删除礼物时立即删除。删除账号会删除全部内容。登录邮件通过 Resend 发送。",
+      "notSignedIn": "拨打或接听圣诞老人的电话前，请先登录。",
+      "signedInAs": "以 {{email}} 身份登录",
+      "signOut": "退出",
+      "delete": "删除账户",
+      "deleteConfirm": "删除您的帐户、礼物及其链接？",
+      "deleted": "您的帐户已被删除。",
+      "deleteFailed": "我们无法删除您的帐户。请再试一次。"
+    },
+    "errors": {
+      "invalid": "这份礼物有些不对劲。请检查并重试。",
+      "required": "请填写此内容。",
+      "length": "请将其保留为 {{max}} 字符。",
+      "characters": "请仅使用字母，例如名字。",
+      "link": "这里不允许链接。",
+      "contact": "请留下电话号码、电子邮件和用户名。",
+      "blocked": "圣诞老人不能这么说。请写一些善意的东西。",
+      "tooMany": "现在请求太多。请稍后重试。",
+      "accountLimit": "提交我的帖子",
+      "accountSeason": "您已用完本季的圣诞来电赠送次数。",
+      "accountDay": "您已发送今天的圣诞老人电话。明天您可以发送更多。",
+      "signIn": "请登录以发送圣诞老人电话。",
+      "voiceUnavailable": "目前无法听到圣诞老人的声音。",
+      "expired": "此圣诞老人通话链接已过期。",
+      "removed": "此圣诞老人电话不再可用。",
+      "liveCapacity": "今天的礼物实时聊天已满。",
+      "liveBusy": "有人已经在与圣诞老人讨论这份礼物了。请几分钟后重试。",
+      "email": "请输入有效的电子邮件地址。"
+    },
+    "welcomeEmail": {
+      "subject": "欢迎来到 Call Santa Claus",
+      "title": "一份给家人的圣诞老人祝福",
+      "body": "你的第一份祝福链接免费。填上孩子的名字，再告诉圣诞老人一件你希望他提起的小事。把链接发给孩子的家长，他们就能挑个合适的时刻，一起打开这份祝福。"
+    },
+    "email": {
+      "subject": "Your Call Santa Claus 登录链接",
+      "heading": "Your Call Santa Claus 登录链接",
+      "body": "点击按钮登录。该链接有效一次，并在 {{minutes}} 分钟后过期。",
+      "button": "登录",
+      "ignore": "如果您没有要求这样做，您可以忽略这封电子邮件。"
+    }
+  }
+}

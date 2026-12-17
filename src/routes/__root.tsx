@@ -4,17 +4,31 @@ import { iosAppMeta } from "../lib/app-chrome";
 import "../app-chrome.css";
 import { ProductToaster } from "../components/ProductToaster";
 import { PwaProvider } from "../components/PwaSupport";
-import { defaultT as t } from "../i18n";
-import { I18nextProvider } from "react-i18next";
-import { getDocumentLocale } from "../i18n";
-import { createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
-import { useState, type ReactNode } from "react";
-import { AppProvider, Shell } from "../components/App";
+import { defaultLocale, fixedT, getDocumentLocale, loadLocaleResources, type UiLocale } from "../i18n";
+import { I18nextProvider, useTranslation } from "react-i18next";
+import { preferredLocale } from "../lib/request-locale";
+import { localizedPath } from "../lib/locale-path";
+import { headLocale } from "../lib/seo";
+import { createRootRouteWithContext, HeadContent, Link, Scripts, useLocation } from "@tanstack/react-router";
+import { useEffect, useState, type ReactNode } from "react";
+import { Shell } from "../components/App";
 import "../styles.css";
 import "../christmas.css";
 import "../pwa.css";
-export const Route = createRootRoute({
-  head: () => ({
+import "../ui.css";
+export const Route = createRootRouteWithContext<{ locale: () => UiLocale }>()({
+  // The URL prefix picks the page language; the active dictionary is
+  // serialized with the SSR payload so hydration renders the same text.
+  loader: async ({ context }) => {
+    const locale = context.locale();
+    return { locale, resources: locale === "en" ? undefined : await loadLocaleResources(locale) };
+  },
+  staleTime: Infinity,
+  shouldReload: false,
+  head: ctx => {
+    const { locale, resources } = headLocale(ctx);
+    const t = fixedT(locale, resources);
+    return {
     meta: [
       { charSet: "utf-8" },
       {
@@ -56,17 +70,35 @@ export const Route = createRootRoute({
         crossOrigin: "anonymous" as const,
       })),
     ],
-  }),
+  };
+  },
   shellComponent: Document,
-  notFoundComponent: () => (
+  notFoundComponent: NotFound,
+});
+function NotFound() {
+  const { t } = useTranslation();
+  return (
     <main className="empty">
       <h1>{t("meta.thisPathIsALittleSnowy")}</h1>
-      <a href="/">{t("meta.backToTheNorthPole")}</a>
+      <Link className="button secondary" to="/">{t("meta.backToTheNorthPole")}</Link>
     </main>
-  ),
-});
+  );
+}
+const PAGE_PATHS = new Set(["/", "/how-it-works", "/privacy", "/terms"]);
 function Document({ children }: { children: ReactNode }) {
-  const [i18n] = useState(getDocumentLocale);
+  const data = Route.useLoaderData();
+  const [i18n] = useState(() => getDocumentLocale(data?.locale, data?.resources));
+  const path = useLocation({ select: location => location.pathname });
+  // The English root URLs act as x-default: a visitor arriving from outside the site
+  // whose browser prefers (or chose) another language goes to that translation.
+  // Navigation within the site, unknown paths and translated URLs are never redirected,
+  // so English stays reachable even when the language cookie cannot be stored.
+  useEffect(() => {
+    if (data?.locale !== defaultLocale || !PAGE_PATHS.has(path)) return;
+    try { if (document.referrer && new URL(document.referrer).origin === location.origin) return; } catch {}
+    const preferred = preferredLocale();
+    if (preferred !== defaultLocale) location.replace(localizedPath(preferred, path) + location.search + location.hash);
+  }, [data?.locale]);
   return (
     <html lang={i18n.resolvedLanguage}>
       <head>
@@ -74,13 +106,13 @@ function Document({ children }: { children: ReactNode }) {
       </head>
       <body>
         <I18nextProvider i18n={i18n}>
-          <LaunchScreen />
-          <PwaProvider>
-            <AppProvider>
+          {path === "/gift-replay" ? children : <>
+            {path !== "/gift" && !path.startsWith("/gift/") && <LaunchScreen />}
+            <PwaProvider>
               <ProductToaster />
               <Shell>{children}</Shell>
-            </AppProvider>
-          </PwaProvider>
+            </PwaProvider>
+          </>}
         </I18nextProvider>
         <Scripts />
       </body>

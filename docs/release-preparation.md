@@ -4,8 +4,10 @@ The public source is an independently reviewed example, not a mirror of the prod
 
 ## Public boundaries
 
+The application includes sender authentication, D1-backed gift links, recipient calls, blessings and optional video export. Configure a new deployment with your own domain, provider credentials, D1 and R2.
+
 - Operator prompts and greetings are optional server-only configuration; voice IDs must be supplied by the operator.
-- Model/VAD tuning is optional and validated. Empty values use SDK/provider defaults. Example quotas live in `src/lib/demo-policy.json`.
+- Model/VAD tuning is optional and validated. Empty values use SDK/provider defaults. Gift quotas live in `src/lib/gift-config.ts`.
 - Payments are unsupported. Both purchase endpoints return unavailable; no preset sale prices or purchase UI are included.
 - Production account bindings and analytics IDs are absent; origin defaults to `https://example.com`. Analytics scripts, event collection and reporting storage are not included.
 - English/Chinese README and tutorial changes must stay synchronized. Public docs and generated artifacts must not repeat excluded content.

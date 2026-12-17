@@ -11,12 +11,17 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ActivitiesRouteImport } from './routes/activities'
+import { Route as BlessingRouteImport } from './routes/blessing'
+import { Route as CallRouteImport } from './routes/call'
+import { Route as GiftRouteImport } from './routes/gift'
+import { Route as GiftReplayRouteImport } from './routes/gift-replay'
 import { Route as HowItWorksRouteImport } from './routes/how-it-works'
 import { Route as MinutesRouteImport } from './routes/minutes'
 import { Route as ParentsRouteImport } from './routes/parents'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ApiSplatRouteImport } from './routes/api.$'
+import { Route as GiftIdRouteImport } from './routes/gift_.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -26,6 +31,26 @@ const IndexRoute = IndexRouteImport.update({
 const ActivitiesRoute = ActivitiesRouteImport.update({
   id: '/activities',
   path: '/activities',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlessingRoute = BlessingRouteImport.update({
+  id: '/blessing',
+  path: '/blessing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CallRoute = CallRouteImport.update({
+  id: '/call',
+  path: '/call',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GiftRoute = GiftRouteImport.update({
+  id: '/gift',
+  path: '/gift',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GiftReplayRoute = GiftReplayRouteImport.update({
+  id: '/gift-replay',
+  path: '/gift-replay',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HowItWorksRoute = HowItWorksRouteImport.update({
@@ -58,80 +83,120 @@ const ApiSplatRoute = ApiSplatRouteImport.update({
   path: '/api/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GiftIdRoute = GiftIdRouteImport.update({
+  id: '/gift_/$id',
+  path: '/gift/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
+  '/blessing': typeof BlessingRoute
+  '/call': typeof CallRoute
+  '/gift': typeof GiftRoute
+  '/gift-replay': typeof GiftReplayRoute
   '/how-it-works': typeof HowItWorksRoute
   '/minutes': typeof MinutesRoute
   '/parents': typeof ParentsRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/api/$': typeof ApiSplatRoute
+  '/gift/$id': typeof GiftIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
+  '/blessing': typeof BlessingRoute
+  '/call': typeof CallRoute
+  '/gift': typeof GiftRoute
+  '/gift-replay': typeof GiftReplayRoute
   '/how-it-works': typeof HowItWorksRoute
   '/minutes': typeof MinutesRoute
   '/parents': typeof ParentsRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/api/$': typeof ApiSplatRoute
+  '/gift/$id': typeof GiftIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
+  '/blessing': typeof BlessingRoute
+  '/call': typeof CallRoute
+  '/gift': typeof GiftRoute
+  '/gift-replay': typeof GiftReplayRoute
   '/how-it-works': typeof HowItWorksRoute
   '/minutes': typeof MinutesRoute
   '/parents': typeof ParentsRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/api/$': typeof ApiSplatRoute
+  '/gift_/$id': typeof GiftIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/activities'
+    | '/blessing'
+    | '/call'
+    | '/gift'
+    | '/gift-replay'
     | '/how-it-works'
     | '/minutes'
     | '/parents'
     | '/privacy'
     | '/terms'
     | '/api/$'
+    | '/gift/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/activities'
+    | '/blessing'
+    | '/call'
+    | '/gift'
+    | '/gift-replay'
     | '/how-it-works'
     | '/minutes'
     | '/parents'
     | '/privacy'
     | '/terms'
     | '/api/$'
+    | '/gift/$id'
   id:
     | '__root__'
     | '/'
     | '/activities'
+    | '/blessing'
+    | '/call'
+    | '/gift'
+    | '/gift-replay'
     | '/how-it-works'
     | '/minutes'
     | '/parents'
     | '/privacy'
     | '/terms'
     | '/api/$'
+    | '/gift_/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ActivitiesRoute: typeof ActivitiesRoute
+  BlessingRoute: typeof BlessingRoute
+  CallRoute: typeof CallRoute
+  GiftRoute: typeof GiftRoute
+  GiftReplayRoute: typeof GiftReplayRoute
   HowItWorksRoute: typeof HowItWorksRoute
   MinutesRoute: typeof MinutesRoute
   ParentsRoute: typeof ParentsRoute
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
   ApiSplatRoute: typeof ApiSplatRoute
+  GiftIdRoute: typeof GiftIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -148,6 +213,34 @@ declare module '@tanstack/react-router' {
       path: '/activities'
       fullPath: '/activities'
       preLoaderRoute: typeof ActivitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blessing': {
+      id: '/blessing'
+      path: '/blessing'
+      fullPath: '/blessing'
+      preLoaderRoute: typeof BlessingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/call': {
+      id: '/call'
+      path: '/call'
+      fullPath: '/call'
+      preLoaderRoute: typeof CallRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gift': {
+      id: '/gift'
+      path: '/gift'
+      fullPath: '/gift'
+      preLoaderRoute: typeof GiftRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gift-replay': {
+      id: '/gift-replay'
+      path: '/gift-replay'
+      fullPath: '/gift-replay'
+      preLoaderRoute: typeof GiftReplayRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/how-it-works': {
@@ -192,18 +285,30 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/gift_/$id': {
+      id: '/gift_/$id'
+      path: '/gift/$id'
+      fullPath: '/gift/$id'
+      preLoaderRoute: typeof GiftIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ActivitiesRoute: ActivitiesRoute,
+  BlessingRoute: BlessingRoute,
+  CallRoute: CallRoute,
+  GiftRoute: GiftRoute,
+  GiftReplayRoute: GiftReplayRoute,
   HowItWorksRoute: HowItWorksRoute,
   MinutesRoute: MinutesRoute,
   ParentsRoute: ParentsRoute,
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
   ApiSplatRoute: ApiSplatRoute,
+  GiftIdRoute: GiftIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -1,11 +1,6 @@
 /* App-shell details stay independent of the voice/video presentation. */
 :where(a, button, input, select, textarea) { touch-action: manipulation; }
 html[data-app-mode="standalone"] { overscroll-behavior-y: none; }
-.pwa-install-card { display:flex; align-items:center; gap:18px; margin:0 0 28px; padding:22px; border:1px solid #d4dcc6; border-radius:24px; background:#edf1e3; color:#123d2f; }
-.pwa-install-card > svg { flex-shrink:0; }
-.pwa-install-card > div { flex:1; }
-.pwa-install-card h2 { margin:0 0 6px; font-size:1.2rem; }
-.pwa-install-card p { margin:0; line-height:1.5; }
 .pwa-footer-install { font:inherit; color:inherit; border:0; background:transparent; padding:10px 0; text-decoration:underline; cursor:pointer; }
 .pwa-install-dialog { width:min(440px,calc(100vw - 32px)); max-height:calc(100dvh - 32px); box-sizing:border-box; overflow:auto; overscroll-behavior:contain; border:1px solid #ddc995; border-radius:28px; background:#fff9ee; color:#123d2f; padding:32px; box-shadow:0 24px 80px #082b2360; }
 .pwa-install-dialog::backdrop { background:#0b2d25aa; }
@@ -17,26 +12,15 @@ html[data-app-mode="standalone"] { overscroll-behavior-y: none; }
 .pwa-install-dialog .pwa-note { font-size:.875rem; color:#53684f; }
 .pwa-close { position:absolute; right:14px; top:14px; width:44px; height:44px; display:grid; place-items:center; background:#efebd9; border:0; border-radius:50%; color:#123d2f; cursor:pointer; }
 .pwa-network { position:fixed; z-index:80; top:max(12px,env(safe-area-inset-top)); left:50%; transform:translateX(-50%); width:max-content; max-width:calc(100vw - 32px); box-sizing:border-box; padding:10px 16px; border-radius:14px; background:#123d2f; color:#fff9ee; box-shadow:0 4px 20px #123d2f22; font-size:.875rem; text-align:center; pointer-events:none; }
-.pwa-update { position:fixed; z-index:75; bottom:20px; right:20px; max-width:330px; padding:16px; border-radius:18px; background:#fff9ee; border:1px solid #ddc995; box-shadow:0 8px 32px #123d2f30; }
-.pwa-update p { margin:0 0 10px; line-height:1.4; }
+.pwa-update { position:fixed; z-index:75; top:max(20px,env(safe-area-inset-top)); right:20px; max-width:330px; padding:14px 16px; border-radius:18px; background:#fff9ee; color:#123d2f; border:1px solid #ddc995; box-shadow:0 8px 32px #123d2f30; }
+.pwa-update p { margin:0 0 6px; line-height:1.4; }
 .pwa-update button { min-height:44px; padding:8px 18px; border:0; border-radius:24px; background:#123d2f; color:white; font:inherit; cursor:pointer; }
-.pwa-update button:disabled { opacity:.55; cursor:default; }
-.pwa-update .pwa-update-later { background:transparent; color:#123d2f; margin-left:6px; }
-body:has(dialog[open], .phone-call) .pwa-update { display:none; }
-/* Give errors and action feedback the shared bottom corner before offering updates. */
-body:has([data-sonner-toast]) .pwa-update { visibility:hidden; pointer-events:none; }
+.pwa-update button:focus-visible { outline:2px solid #123d2f; outline-offset:3px; }
+dialog > .pwa-update { position:absolute; inset:max(10px,env(safe-area-inset-top)) 56px auto 10px; }
+dialog.phone-dialog > .pwa-update { right:10px; }
+.ui-dialog > .pwa-update { position:relative; inset:auto; max-width:none; margin:10px; }
 @media(max-width:767px) {
-  .sidebar { padding-left:max(10px,env(safe-area-inset-left)); padding-right:max(10px,env(safe-area-inset-right)); }
-  .topbar { margin-left:max(18px,env(safe-area-inset-left)); margin-right:max(18px,env(safe-area-inset-right)); }
   input,textarea,select { font-size:16px; }
-  .nav-item { -webkit-tap-highlight-color:transparent; }
-  .nav-item:active { background:#dce7d2; }
-  html[data-keyboard-open="true"] .sidebar { visibility:hidden; pointer-events:none; }
-  html[data-keyboard-open="true"] .main-wrap { padding-bottom:16px; }
-  html[data-keyboard-open="true"] .pwa-update { display:none; }
-  .pwa-install-card { flex-wrap:wrap; padding:18px; gap:12px; }
-  .pwa-install-card > div { min-width:calc(100% - 44px); }
-  .pwa-install-card > button { width:100%; }
   .pwa-install-dialog { padding:28px 22px max(24px,env(safe-area-inset-bottom)); }
-  .pwa-update { right:max(12px,env(safe-area-inset-right)); left:max(12px,env(safe-area-inset-left)); bottom:calc(84px + env(safe-area-inset-bottom)); max-width:none; }
+  .pwa-update { right:max(12px,env(safe-area-inset-right)); left:max(12px,env(safe-area-inset-left)); max-width:none; }
 }

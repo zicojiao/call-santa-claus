@@ -1,3 +1,4 @@
+import { trackEvent } from "../lib/product-tracking";
 import { useEffect, useRef, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -24,7 +25,7 @@ export function SoundCheck() {
         gain.gain.setValueAtTime(0, now); gain.gain.linearRampToValueAtTime(.08, now + .025); gain.gain.exponentialRampToValueAtTime(.001, now + .55);
         tone.connect(gain); gain.connect(ctx.destination); tone.start(now); tone.stop(now + .6);
       }
-      setPlaying(true); setPlayed(true);
+      setPlaying(true); setPlayed(true); trackEvent("sound_check_started", { placement: "preflight" });
       timer.current = setTimeout(() => { void ctx.close().catch(() => {}); context.current = null; setPlaying(false); }, 1100);
     } catch {
       void context.current?.close().catch(() => {}); context.current = null; setPlaying(false);

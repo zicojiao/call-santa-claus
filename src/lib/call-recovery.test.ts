@@ -12,3 +12,13 @@ describe('call recovery actions', () => {
     expect(callCanRetry(new RequestError('service', 'Unavailable', 502))).toBe(true);
   });
 });
+
+import { isVideoCapacityError } from './call-recovery';
+it('offers capacity recovery only for a confirmed video-credit error', () => {
+  const credits = new RequestError('errors.videoCapacityUnavailable', 'Capacity', 503);
+  expect(isVideoCapacityError(credits, 'video')).toBe(true);
+  expect(isVideoCapacityError(credits, 'voice')).toBe(false);
+  expect(isVideoCapacityError(new RequestError('errors.videoUnavailable', 'Unavailable', 503), 'video')).toBe(false);
+  expect(isVideoCapacityError(new RequestError('errors.todaysCallLimitHasBeenReachedPlease', 'Limit', 429), 'video')).toBe(false);
+  expect(isVideoCapacityError(new Error('credits'), 'video')).toBe(false);
+});

@@ -1,0 +1,943 @@
+{
+  "callCredits": {
+    "voice": "Agen suara",
+    "avatar": "Avatar digital"
+  },
+  "launch": {
+    "starting": "Membuka Telepon Sinterklas",
+    "poweredBy": "Didukung oleh"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Terjadi kesalahan. Silakan coba lagi.",
+    "callSantaClaus": "Telepon Sinterklas",
+    "mainNavigation": "Navigasi utama",
+    "aDirectLineToTheNorthPole": "Sambungan langsung ke Kutub Utara",
+    "available": "tersedia",
+    "closeDialog": "Tutup dialog",
+    "navCalls": "Panggilan",
+    "navMinutes": "Menit",
+    "navSettings": "Pengaturan",
+    "skipToContent": "Lewati ke konten",
+    "settingsNotStored": "Perubahan berlaku selama kunjungan ini, tetapi browser tidak dapat menyimpan atau menghapus pengaturan. Izinkan penyimpanan situs, lalu coba lagi.",
+    "tryAgain": "Coba lagi",
+    "requestTimedOut": "Prosesnya terlalu lama. Periksa koneksi, lalu coba lagi.",
+    "networkUnavailable": "Sepertinya Anda sedang offline. Sambungkan kembali ke internet, lalu coba lagi.",
+    "close": "Tutup",
+    "websiteLanguage": "Bahasa"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "Menelepon Kutub Utara…",
+    "connectedToTheNorthPole": "Terhubung ke Kutub Utara",
+    "audioCouldNotStartPleaseEndThe": "Suara panggilan tidak dapat diputar. Periksa pengaturan suara, lalu telepon lagi.",
+    "theConnectionWasLostPleaseTryAgain": "Sambungan ke Kutub Utara terputus. Anda dapat menelepon lagi.",
+    "theNorthPoleConnectionHadAProblem": "Ada masalah pada sambungan ke Kutub Utara. Silakan coba menelepon lagi.",
+    "waitingForAMerryHello": "Menunggu jawaban dari Kutub Utara…",
+    "yourCallHasEnded": "Panggilan Anda telah berakhir.",
+    "theCallHasEnded": "Panggilan telah berakhir.",
+    "thankYouForALittleChristmasMagic": "Terima kasih sudah berbagi keceriaan Natal.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Izinkan akses mikrofon, lalu coba lagi.",
+    "weCouldntConnectThisCallCheckYour": "Panggilan tidak dapat tersambung. Periksa mikrofon dan koneksi, lalu coba lagi.",
+    "microphoneControlFailedPleaseEndTheCall": "Pengaturan mikrofon gagal. Akhiri panggilan.",
+    "liveVoice": "SUARA LANGSUNG",
+    "sayHelloTheyreListening": "Ayo, bilang halo! Dia sedang mendengarkan.",
+    "yourMicrophoneConnectsSecurely": "Mikrofon Anda tersambung dengan aman.",
+    "unmuteMicrophone": "Aktifkan suara mikrofon",
+    "muteMicrophone": "Bisukan mikrofon",
+    "endCall": "Akhiri panggilan",
+    "yourMicrophoneIsMuted": "Mikrofon Anda dibisukan.",
+    "aiVoiceConversation": "Percakapan suara dengan AI",
+    "connecting": "MENGHUBUNGKAN",
+    "playAudio": "Tidak terdengar? Putar suara",
+    "preparingMicrophone": "Menyiapkan mikrofon…",
+    "microphoneDenied": "Akses mikrofon diblokir. Izinkan mikrofon di pengaturan situs pada browser, lalu coba lagi.",
+    "microphoneMissing": "Mikrofon tidak ditemukan. Sambungkan mikrofon atau gunakan perangkat yang memilikinya.",
+    "microphoneBusy": "Mikrofon sedang digunakan atau tidak tersedia. Tutup aplikasi lain yang menggunakannya, lalu coba lagi.",
+    "browserUnsupported": "Panggilan suara memerlukan browser yang mendukung akses mikrofon. Buka situs ini di Safari, Chrome, atau Edge.",
+    "connectionTimeout": "Kutub Utara belum bisa dihubungi. Silakan telepon lagi.",
+    "permissionHelp": "Jika browser meminta izin, pilih Izinkan untuk menggunakan mikrofon. Anda dapat membatalkannya kapan saja.",
+    "thinking": "{{name}} sedang berpikir…",
+    "speaking": "{{name}} sedang berbicara",
+    "listening": "{{name}} sedang mendengarkan",
+    "you": "Anda",
+    "timeLeft": "tersisa dalam panggilan ini",
+    "lastThirtySeconds": "Tersisa sekitar 30 detik. Saatnya menyampaikan satu harapan Natal terakhir!",
+    "callStopped": "PANGGILAN DIHENTIKAN",
+    "ending": "Mengakhiri panggilan…",
+    "backToFriends": "Tutup",
+    "cancelCall": "Batalkan panggilan",
+    "interruptHint": "Bicara atau ketuk Hentikan balasan untuk menyela. Headphone membantu mengurangi gema.",
+    "captions": "Takarir percakapan langsung",
+    "transcribing": "Mendengarkan…",
+    "interrupted": "Disela",
+    "stopSpeaking": "Hentikan balasan",
+    "interrupting": "Menghentikan…",
+    "interruptFailed": "Balasan belum terhenti. Coba lagi atau bicara untuk menyela.",
+    "mute": "Bisukan",
+    "unmute": "Aktifkan suara",
+    "muteRinging": "Bisukan nada panggil",
+    "unmuteRinging": "Aktifkan nada panggil",
+    "audioBlocked": "Ketuk untuk mendengar panggilan",
+    "noFirstAudio": "Suara dari Kutub Utara belum terdengar. Silakan telepon lagi.",
+    "noReply": "Tak ada lagi jawaban dari Kutub Utara. Silakan telepon lagi.",
+    "playbackTimedOut": "Suara masih diblokir sehingga panggilan dihentikan. Periksa pengaturan suara browser sebelum mencoba lagi.",
+    "replyDelayed": "Menunggu balasan dari Kutub Utara…",
+    "failureUsage": "Waktu terpakai: {{time}}.",
+    "failurePending": "Panggilan telah berhenti di perangkat ini. Pemakaian masih dikonfirmasi.",
+    "northPole": "Kutub Utara",
+    "more": "Lainnya",
+    "captionsButton": "Takarir",
+    "reconnecting": "Menyambungkan kembali ke Kutub Utara…",
+    "microphoneDisconnected": "Mikrofon Anda terputus. Sambungkan kembali, lalu coba lagi.",
+    "callAgain": "Telepon lagi"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "Lihat Sinterklas dalam animasi AI langsung saat mengobrol, hingga 2 menit. Kamera Anda awalnya mati. Saat panggilan berlangsung, Anda bisa menyalakan kamera untuk melihat diri sendiri. Tampilannya hanya ada di perangkat Anda.",
+    "findYourChristmasFriend": "Temukan teman Natal Anda",
+    "meetYourChristmasFriends": "Mengobrol dengan Sinterklas dan teman-temannya dari Kutub Utara",
+    "readyToChat": "Siap mengobrol",
+    "aChristmasClassic": "TOKOH NATAL KLASIK",
+    "cozyConversations": "OBROLAN HANGAT",
+    "aLittleAdventure": "PETUALANGAN KECIL",
+    "youreInOnTheMagic": "Mudah disiapkan bersama",
+    "yourFavoriteCharactersReadyToChat": "Tambahkan nama depan atau harapan Natal jika diinginkan. Ini opsional.",
+    "realConversationLittleWonders": "Obrolan langsung, kejutan kecil",
+    "aiVoiceCharactersWhoListenAndRespond": "Tokoh bersuara AI yang mendengarkan dan menanggapi.",
+    "personalizeYourCalls": "Personalisasi panggilan Anda",
+    "yourMicrophoneIsNeededNoCameraIs": "Bantu anak Anda merasa nyaman dan dekatkan perangkat agar suaranya terdengar. Panggilan menggunakan mikrofon. Pratinjau kamera diri bersifat opsional, hanya saat panggilan video, dan tetap di perangkat Anda.",
+    "characterArtworkIsAnIllustrationThisIs": "Percakapan langsung dengan tokoh AI dan potret ilustrasi. Ini adalah panggilan suara.",
+    "startOurCall": "Mulai panggilan",
+    "aCallIsAlreadyActiveItWill": "Masih ada panggilan aktif. Statusnya akan hilang sesaat setelah sambungan terputus.",
+    "viewYourMinutes": "Lihat sisa menit panggilan",
+    "callCharacter": "Telepon {{name}}",
+    "callingCharacter": "Menelepon {{name}}",
+    "helloCharacter": "Telepon {{name}}",
+    "personalizedFor": "Untuk {{names}}.",
+    "heroTitle": "Telepon Sinterklas secara online<lineBreak/><emphasis>dan rasakan keajaiban Natal.</emphasis>",
+    "northPoleSeal": "DARI<lineBreak/><bold>KUTUB UTARA</bold>",
+    "portraitButton": "{{label}} — Telepon {{name}}",
+    "callAllowance": "Hingga {{time}}",
+    "responseHint": "Beri anak waktu untuk menjawab. Jawaban singkat boleh, dan mereka dapat menyela.",
+    "headphoneHint": "Periksa suara dan tetaplah di dekat anak. Jika terdengar gema, kecilkan volume pengeras suara atau gunakan headphone.",
+    "checkingMinutes": "Memeriksa sisa menit…",
+    "notEnoughMinutes": "Sisa waktu panggilan harus minimal 15 detik untuk mulai menelepon. Menit tambahan belum tersedia.",
+    "afterCallTitle": "Momen singkat bersama {{name}}",
+    "afterCallThanks": "Kenangan kecil dari Kutub Utara. Luangkan waktu untuk mendengar kesan anak Anda.",
+    "limitReached": "Waktu panggilan ini habis. Terima kasih sudah berbagi keceriaan Natal.",
+    "timeUsed": "waktu panggilan terpakai",
+    "estimatedTime": "perkiraan waktu panggilan",
+    "settlementPending": "Panggilan telah berhenti di perangkat ini. Saldo akhir belum dapat dipastikan. Periksa tab Menit setelah tersambung kembali.",
+    "browserBalance": "Sisa menit dan panggilan terbaru tersedia di tab Menit pada browser ini.",
+    "tryVoiceCall": "Coba panggilan suara",
+    "callAgain": "Telepon lagi",
+    "heroCallSanta": "Telepon Sinterklas untuk anak Anda",
+    "familyStepsLabel": "Persiapan panggilan anak Anda",
+    "familySteps": [
+      {
+        "title": "Beri sentuhan pribadi",
+        "body": "Tambahkan nama depan atau harapan Natal jika diinginkan. Ini opsional."
+      },
+      {
+        "title": "Cari tempat yang nyaman",
+        "body": "Pilih tempat yang tenang, periksa suara, dan izinkan akses mikrofon."
+      },
+      {
+        "title": "Biarkan anak menyapa",
+        "body": "Dampingi anak saat mereka mengobrol, bertanya, atau menyela."
+      }
+    ],
+    "santaFeature": "Obrolan hangat mengikuti ritme anak Anda.",
+    "optionalPersonalization": "Tambahkan nama atau harapan (opsional)",
+    "editPersonalization": "Ubah detail panggilan opsional",
+    "soundCheck": "Tes suara speaker",
+    "soundPlaying": "Memutar bunyi…",
+    "soundCheckBefore": "Periksa pengeras suara. Tidak memerlukan mikrofon atau menit panggilan.",
+    "soundCheckAfter": "Bunyinya terdengar? Anda siap. Jika belum, periksa volume atau perangkat keluaran suara.",
+    "soundCheckError": "Bunyi uji tidak dapat diputar. Periksa volume perangkat dan coba lagi.",
+    "connectedTimeOnly": "Menit mulai terpakai saat panggilan tersambung.",
+    "preflightDisclosure": "Suara AI · Mikrofon diperlukan",
+    "noMinutesTitle": "Waktu panggilan tidak cukup",
+    "callsInEnglishNotice": "Panggilan suara dan video saat ini hanya dalam bahasa Inggris.",
+    "signInRequired": "Masuk untuk menelepon Sinterklas"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "Menit Anda siap digunakan. Selamat menikmati keceriaan Natal!",
+    "timeForALittleWonder": "MENIT PANGGILAN",
+    "moreMomentsMoreMagic": "Menit panggilan Anda",
+    "yourFamilysTimeWithTheNorthPole": "Lihat sisa waktu dan riwayat panggilan.",
+    "yourCallTime": "WAKTU PANGGILAN ANDA",
+    "minutesAvailable": "menit tersedia",
+    "onlyConnectedCallTimeIsCounted": "Hanya waktu saat panggilan tersambung yang dihitung.",
+    "aLittleMoreTimeTogether": "Lebih banyak waktu bersama",
+    "noSubscriptionsJustMoments": "Tanpa langganan, hanya momen bersama.",
+    "aFamilyFavorite": "FAVORIT KELUARGA",
+    "minutes": "menit",
+    "addMinutes": "Tambah menit",
+    "comingSoon": "Segera hadir",
+    "oneTimePurchase": "Pembelian sekali bayar",
+    "minutePacksAreNotOnSaleYet": "Paket menit belum dijual. Gunakan menit gratis yang Anda dapat saat pertama memakai layanan.",
+    "yourLittleMoments": "Riwayat panggilan",
+    "yourFirstMemoryIsJustACall": "Mulailah panggilan untuk membuat kenangan pertama Anda.",
+    "freePreviewTitle": "10 menit gratis per browser saat pertama memakai layanan",
+    "freePreviewBody": "Menit gratis ini tidak bertambah setiap hari. Menit tambahan belum dijual.",
+    "startAnotherCall": "Temui teman-teman Natal Anda"
+  },
+  "parents": {
+    "makeYourselfAtHome": "MERASA SEPERTI DI RUMAH",
+    "yourCallSettings": "Buat panggilan mereka lebih personal",
+    "chooseALanguageOrAddOptionalDetails": "Siapkan kejutan Natal kecil. Tambahkan hanya informasi yang Anda ingin tokoh itu ketahui.",
+    "loadingSettings": "Memuat pengaturan…",
+    "yourFamilyDetailsAndCallHistoryHave": "Detail keluarga dan riwayat panggilan telah dihapus.",
+    "pleaseCheckEachNameAndAge3": "Periksa setiap nama dan usia (3–17 tahun).",
+    "savedTheNorthPoleIsReadyFor": "Tersimpan. Kutub Utara siap menyambut keluarga Anda.",
+    "personalizeYourCalls": "Personalisasi panggilan Anda",
+    "optionalAddUpToFourProfilesOr": "Opsional. Nama depan dan sedikit informasi bisa membantu memulai obrolan. Anda juga bisa menelepon tanpa menambahkan apa pun.",
+    "youCanCallWithoutAddingAProfile": "Anda bisa menelepon tanpa menambahkan profil.",
+    "firstName": "Nama depan",
+    "whatDoTheyGoBy": "Apa nama panggilannya?",
+    "age": "Usia",
+    "aChristmasWish": "Harapan Natal",
+    "optional": "Opsional",
+    "aToyTrainASnowyAdventure": "Kereta mainan, petualangan di salju…",
+    "somethingToCelebrate": "Hal yang patut dirayakan",
+    "theyHelpedTheirLittleSisterThisWeek": "Minggu ini ia membantu adik perempuannya.",
+    "addAChild": "Tambahkan anak",
+    "makeYourselvesAtHome": "Anggap saja rumah sendiri",
+    "conversationLanguage": "Bahasa percakapan",
+    "callProcessingServices": "Panggilan menggunakan Agora, Deepgram, OpenAI, dan ElevenLabs. Bagikan hanya informasi yang Anda rasa nyaman untuk disertakan dalam percakapan.",
+    "saveSettings": "Simpan pengaturan",
+    "youreInControl": "Anda yang memegang kendali.",
+    "theseAreAiStoryCharactersTheyCan": "Ini adalah tokoh cerita AI. Mereka bisa keliru. Anda dapat mengakhiri panggilan kapan saja.",
+    "noCameraRequired": "Kamera tidak diperlukan.",
+    "noRecordingsSavedByThisApp": "Aplikasi ini tidak menyimpan rekaman.",
+    "namesAndWishesStayInThisBrowser": "Nama dan harapan tetap di browser ini sampai Anda memulai panggilan.",
+    "callDurationAndMinuteBalanceAreSaved": "Durasi panggilan dan saldo menit disimpan di server.",
+    "aNoteAboutYourMinutes": "Tentang menit Anda",
+    "yourBalanceBelongsToThisBrowserClearing": "Saldo Anda terikat pada browser ini. Menghapus cookie atau mengganti perangkat tidak akan memindahkan saldo. Pembelian saat ini tidak tersedia.",
+    "clearFamilyData": "Hapus data keluarga",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "Tindakan ini menghapus profil keluarga, riwayat panggilan, dan sisa menit dari akun browser ini.",
+    "keepMyData": "Simpan data saya",
+    "yesClearIt": "Ya, hapus",
+    "childNumber": "Anak {{number}}",
+    "removeChild": "Hapus anak {{number}}",
+    "settingsTitle": "Pengaturan panggilan",
+    "settingsIntro": "Tambahkan sedikit detail agar sapaan terasa lebih personal.",
+    "childrenTitle": "Anak",
+    "childrenHint": "Opsional. Tambahkan profil untuk hingga empat anak.",
+    "installApp": "Tambahkan ke Layar Utama",
+    "nameExample": "Nama depan",
+    "wishExample": "Kereta mainan",
+    "deedExample": "Membantu teman",
+    "optionalAge": "Usia (opsional, 3–17 tahun)",
+    "unsaved": "Perubahan belum disimpan",
+    "saved": "Semua perubahan tersimpan",
+    "privacyAndData": "Privasi dan data",
+    "localDetails": "Detail disimpan di browser ini dan hanya dibagikan ke layanan AI kami saat Anda menelepon.",
+    "browserBalance": "Menit tetap di browser ini. Aplikasi ini tidak menyimpan rekaman panggilan.",
+    "leaveTitle": "Keluar tanpa menyimpan?",
+    "leaveHint": "Perubahan Anda belum disimpan.",
+    "keepEditing": "Lanjutkan mengedit",
+    "discardChanges": "Keluar tanpa menyimpan"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Telepon Sinterklas — Keajaiban kecil Natal",
+    "makeALittleChristmasMagicPersonalizedConversations": "Hadirkan keceriaan Natal untuk anak Anda dengan panggilan suara langsung bersama Sinterklas AI. Personalisasi opsional, balasan alami, dan tanpa kamera.",
+    "thisPathIsALittleSnowy": "Jalan ini tertutup salju.",
+    "backToTheNorthPole": "Kembali ke Kutub Utara",
+    "shareAlt": "Sinterklas tersenyum di dalam lingkaran emas di atas desa bersalju.",
+    "operatingSystem": "Browser web",
+    "browserRequirements": "Panggilan memerlukan JavaScript, akses internet, dan izin mikrofon"
+  },
+  "characters": {
+    "santa": {
+      "name": "Sinterklas",
+      "short": "Sinterklas",
+      "tag": "Momen istimewa untuk anak Anda",
+      "description": "Tawa ho ho ho yang akrab, harapan Natal, dan ruang untuk imajinasi anak Anda.",
+      "greeting": "Sapaan hangat dari Sinterklas, kapan pun anak Anda siap."
+    },
+    "mrsClaus": {
+      "name": "Ibu Sinterklas",
+      "short": "Ibu Sinterklas",
+      "tag": "Sambutan hangat dari Kutub Utara",
+      "description": "Cerita hangat, rahasia kue, dan sedikit kebaikan.",
+      "greeting": "Mari masuk, Sayang. Selalu ada waktu untuk satu cerita lagi."
+    },
+    "comet": {
+      "name": "Comet",
+      "short": "Comet",
+      "tag": "Teman rusa kutub baru Anda",
+      "description": "Petualangan kereta luncur dan tawa bersama teman-teman dari Kutub Utara.",
+      "greeting": "Siap untuk petualangan kecil bersama rusa kutub?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "Sapaan singkat",
+      "caption": "Satu momen Natal yang menyenangkan."
+    },
+    "moments": {
+      "title": "Lebih banyak cerita",
+      "caption": "Beberapa harapan. Lebih banyak senyuman."
+    },
+    "magic": {
+      "title": "Lanjutkan keajaiban Natal",
+      "caption": "Lebih banyak waktu di Kutub Utara bersama keluarga."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Gunakan situs ini untuk mengirim permintaan.",
+    "minutePurchasesAreNotAvailableYetYour": "Menit belum bisa dibeli. Menit gratis yang Anda dapat saat pertama memakai layanan siap digunakan.",
+    "chooseAValidMinutePack": "Pilih paket menit yang valid.",
+    "checkoutIsTemporarilyUnavailable": "Halaman pembayaran untuk sementara tidak tersedia.",
+    "purchasesAreUnavailable": "Pembelian tidak tersedia.",
+    "invalidReceipt": "Bukti pembayaran tidak valid.",
+    "paymentHasNotBeenVerifiedPleaseTry": "Pembayaran belum terverifikasi. Coba lagi sebentar lagi.",
+    "notFound": "Tidak ditemukan",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "Layanan untuk sementara tidak tersedia. Silakan coba lagi.",
+    "todaysCallLimitHasBeenReachedPlease": "Anda sudah menggunakan 12 panggilan hari ini di browser ini. Sisa menit tetap tersedia saat batas harian diperbarui.",
+    "aCallIsAlreadyOpenEndIt": "Masih ada panggilan aktif. Akhiri sebelum memulai panggilan lain.",
+    "youNeedMoreCallMinutes": "Anda memerlukan lebih banyak menit panggilan.",
+    "callDoesNotMatchThisBrowser": "Panggilan ini bukan milik sesi browser ini.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Periksa detail keluarga, lalu coba lagi.",
+    "theNorthPoleCouldNotConnectPlease": "Sambungan ke Kutub Utara gagal. Silakan coba lagi. Menit belum terpakai sebelum panggilan tersambung.",
+    "networkCallLimit": "Jaringan bersama ini telah mencapai batas panggilan harian. Sisa menit Anda tetap tersimpan. Coba lagi setelah waktu pembaruan batas.",
+    "videoUnavailable": "Gambar Sinterklas belum tampil. Coba lagi",
+    "videoCapacityUnavailable": "Kapasitas panggilan video Sinterklas sedang penuh."
+  },
+  "footer": {
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "contact": "Kontak",
+    "navigation": "Tautan berguna",
+    "how": "Cara kerja"
+  },
+  "legal": {
+    "updated": "Terakhir diperbarui: {{date}}",
+    "contactTitle": "Kontak",
+    "contactText": "Pertanyaan atau permintaan terkait data:",
+    "privacy": {
+      "title": "Kebijakan Privasi",
+      "description": "Cara Telepon Sinterklas menangani audio panggilan, detail opsional tentang anak, penyimpanan browser, analitik, dan penghapusan data.",
+      "intro": "Cara kami menangani informasi Anda saat menelepon Sinterklas.",
+      "sections": [
+        {
+          "title": "Detail yang Anda bagikan",
+          "body": "Profil bersifat opsional. Nama, usia, harapan, dan preferensi panggilan tetap di browser ini sampai Anda memulai panggilan. Saat itu, detail yang dipilih dibagikan kepada layanan AI kami. Hindari membagikan alamat, nama sekolah, atau informasi sensitif lainnya."
+        },
+        {
+          "title": "Suara dan video",
+          "body": "Selama panggilan, audio mikrofon dan teks percakapan dikirim ke layanan komunikasi dan AI. Panggilan video juga memakai layanan avatar. Kamera Anda mati secara default. Pratinjau diri bersifat opsional dan tetap di perangkat Anda. Aplikasi ini tidak menyimpan rekaman panggilan atau transkrip lengkap. Penyedia menerapkan kebijakan penyimpanan data masing-masing. Mengakhiri panggilan menghentikan akses mikrofon dan kamera."
+        },
+        {
+          "title": "Panggilan hadiah dan akun pengirim",
+          "body": "Untuk mengirim telepon Sinterklas, masuk dengan Google atau email sekali pakai dari Resend. Kami menyimpan akun dan email pengirim. Untuk setiap hadiah, kami menyimpan isian pengirim: nama depan anak, nama dan hubungan pengirim, topik, pesan singkat, acara, dan bahasa, ditambah batas dan status. Siapa pun yang punya tautan melihat nama depan anak dan pengirim di pratinjau tautan, serta pesan lengkap di halaman hadiah. Data dihapus saat tautan kedaluwarsa (30 hari setelah dibuat) atau begitu pengirim menghapus hadiah; menghapus akun menghapus semua hadiahnya. Penyedia suara dan AI kami memproses data ini agar Sinterklas mengucapkan salam selama panggilan. Masuk untuk menelepon Sinterklas atau menjawab panggilannya. Pengirim hanya melihat apakah hadiah dibuka, salam didengar, atau panggilan tersambung, tidak pernah percakapan anak. Setelah masuk, Anda akan menerima satu email sambutan."
+        },
+        {
+          "title": "Penyimpanan dan keamanan",
+          "body": "Cookie sesi yang berlaku hingga satu tahun menghubungkan browser ini dengan menit serta riwayat panggilan Anda. Jika Anda memilih bahasa situs, cookie preferensi mengingatnya hingga satu tahun. Kami menyimpan saldo, hingga 50 catatan panggilan terbaru, serta informasi sesi aktif. Layanan hosting dan pemrosesan menerima data teknis yang diperlukan untuk menjalankan layanan. Nilai yang diturunkan dari alamat IP membantu mencegah penyalahgunaan."
+        },
+        {
+          "title": "Pilihan Anda",
+          "body": "Di Privasi dan data, Anda dapat menghapus profil keluarga, riwayat panggilan, dan sisa menit, atau menghapus akun dan hadiah Anda. Catatan keamanan yang diperlukan dan pengidentifikasi pembayaran apa pun disimpan secara terpisah. Penyimpanan browser juga dapat dihapus, tetapi menit tidak berpindah antar browser. Laporan Analytics terpisah dan tidak dihapus dengan menghapus data keluarga. Kami memperbarui kebijakan ini seiring perubahan layanan."
+        },
+        {
+          "title": "Diagnostik panggilan",
+          "body": "Untuk memantau layanan dan mengatasi masalah, kami mengirimkan tahapan panggilan, kategori asal kunjungan, dan perkiraan negara atau wilayah ke kanal operasional Feishu yang aksesnya terbatas. Untuk pengguna yang masuk, notifikasi dapat memuat nama akun, ID akun situs, dan email terverifikasi. Untuk tamu, notifikasi dapat memuat nomor kunjungan sementara. Kami menghilangkan identitas, asal kunjungan, dan lokasi jika Do Not Track atau Global Privacy Control diaktifkan. Notifikasi tidak memuat audio panggilan, transkrip, atau informasi profil anak. Rincian akun yang sama juga dapat muncul dalam notifikasi klik tautan Agora Recipes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Ketentuan Penggunaan",
+      "description": "Ketentuan Telepon Sinterklas tentang percakapan AI, penggunaan wajar, menit panggilan, ketersediaan layanan, dan privasi.",
+      "intro": "Dengan menggunakan Telepon Sinterklas, Anda menyetujui ketentuan ini.",
+      "sections": [
+        {
+          "title": "Pengalaman panggilan",
+          "body": "Sinterklas dan tokoh lainnya adalah karakter AI, bukan orang sungguhan. Tanggapan bisa keliru atau tidak sesuai dan tidak boleh dianggap sebagai nasihat profesional, bantuan darurat, atau janji pemberian hadiah. Anda dapat mengakhiri panggilan kapan saja."
+        },
+        {
+          "title": "Penggunaan wajar",
+          "body": "Gunakan layanan ini secara sah. Jangan melewati batas, menyalahgunakan kredensial, mengganggu panggilan, atau membagikan konten tanpa izin. Kirimkan panggilan hadiah hanya kepada anak-anak yang orang dewasanya akan menyambut mereka, dan jaga pesan tetap baik: tidak ada lelucon, hinaan, atau informasi pribadi. Hindari informasi pribadi atau sensitif tentang diri Anda atau orang lain."
+        },
+        {
+          "title": "Menit dan ketersediaan",
+          "body": "Menit hanya terpakai selama panggilan tersambung. Batas panggilan dan penggunaan berlaku. Menit terikat pada browser ini dan tidak berpindah ketika Anda menghapus cookie atau berganti perangkat. Paket menit saat ini belum dijual. Panggilan memerlukan izin mikrofon dan internet. Kondisi jaringan, kapasitas layanan, atau pemeliharaan bisa mengganggu panggilan."
+        },
+        {
+          "title": "Privasi dan perubahan",
+          "body": "Kebijakan Privasi menjelaskan cara kami menangani data. Situs yang ditautkan memiliki kebijakan sendiri. Kami dapat mengubah fitur atau ketentuan ini. Tanggal di atas menunjukkan pembaruan terakhir. Berhenti menggunakan layanan jika Anda tidak setuju."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Panggilan video gratis dengan Sinterklas · Hadiahkan panggilan dari Sinterklas",
+      "description": "Bagikan dengan orang dewasa anak tersebut melalui pesan atau WhatsApp. Anak menjawab, mendengar Santa menyebut namanya, lalu bisa ngobrol langsung.",
+      "shareTitle": "Hadiahkan panggilan video dari Sinterklas",
+      "shareImageTitle": "Panggilan video dari Sinterklas",
+      "shareImageCta": "Kirim panggilan Sinterklas",
+      "shareDescription": "Bagikan tautan hadiah. Sinterklas menyapa anak dengan namanya, memberi tahu siapa pengirim kejutan, lalu mengobrol langsung lewat video."
+    },
+    "how": {
+      "title": "Cara Menelepon Sinterklas Online — Panggilan Gratis, Persiapan, dan FAQ",
+      "description": "Lihat Sinterklas dalam animasi AI langsung saat mengobrol, hingga 2 menit. Kamera Anda awalnya mati. Saat panggilan berlangsung, Anda bisa menyalakan kamera untuk melihat diri sendiri. Tampilannya hanya ada di perangkat Anda."
+    },
+    "minutes": {
+      "title": "Menit Panggilan Anda — Telepon Sinterklas",
+      "description": "Lihat sisa waktu panggilan dan riwayat obrolan Natal terbaru di browser ini. Pembelian menit saat ini tidak tersedia."
+    },
+    "privacy": {
+      "title": "Kebijakan Privasi — Telepon Sinterklas",
+      "description": "Cara Telepon Sinterklas menangani audio panggilan, detail opsional tentang anak, penyimpanan browser, analitik, dan penghapusan data."
+    },
+    "terms": {
+      "title": "Ketentuan Penggunaan — Telepon Sinterklas",
+      "description": "Ketentuan Telepon Sinterklas tentang percakapan AI, penggunaan wajar, menit panggilan, ketersediaan layanan, dan privasi."
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "Panggilan dari Sinterklas Sedang Menunggu — Hubungi Sinterklas",
+      "description": "Seseorang menyiapkan telepon dari Santa. Bukalah saat anak siap mendengar Santa menyapa.",
+      "index": false
+    }
+  },
+  "publicContent": {
+    "eyebrow": "PANDUAN DARI KUTUB UTARA",
+    "title": "Cara menelepon Sinterklas online",
+    "intro": "Lihat Sinterklas dalam animasi AI langsung saat mengobrol, hingga 2 menit. Kamera Anda awalnya mati. Saat panggilan berlangsung, Anda bisa menyalakan kamera untuk melihat diri sendiri. Tampilannya hanya ada di perangkat Anda.",
+    "howTitle": "Mulai panggilan Sinterklas dalam tiga langkah",
+    "steps": [
+      {
+        "title": "Siapkan kejutan kecil",
+        "body": "Masuk untuk menelepon Sinterklas atau menjawab panggilannya. Tambahkan nama depan atau harapan Natal jika diinginkan. Ini opsional."
+      },
+      {
+        "title": "Periksa suara bersama",
+        "body": "Cari tempat yang tenang dan tes suara speaker sebelum menelepon. Izinkan akses mikrofon saat diminta. Kamera awalnya mati. Saat panggilan video, Anda bisa melihat diri sendiri di kamera. Tampilannya hanya ada di perangkat Anda."
+      },
+      {
+        "title": "Biarkan anak menyapa",
+        "body": "Dampingi anak saat mereka berbicara. Jawaban singkat boleh, dan mereka dapat menyela. Anda bisa membisukan mikrofon atau mengakhiri panggilan kapan saja."
+      }
+    ],
+    "faqTitle": "Pertanyaan umum tentang panggilan Sinterklas",
+    "faq": [
+      {
+        "question": "Bisakah anak saya mengobrol langsung dengan Sinterklas?",
+        "answer": "Ini adalah percakapan langsung dengan tokoh AI yang memerankan Sinterklas, bukan orang sungguhan atau Sinterklas asli. Tokoh-tokoh itu mendengarkan dan menanggapi dengan suara buatan, dan bisa keliru."
+      },
+      {
+        "question": "Bisakah saya menelepon Sinterklas gratis?",
+        "answer": "Saat pertama kali memakai layanan, Anda mendapat 10 menit gratis di browser ini. Batas penggunaan tetap berlaku. Membuka kembali halaman ini tidak menambah menit. Paket menit tambahan belum dijual."
+      },
+      {
+        "question": "Apakah saya perlu nomor telepon Sinterklas?",
+        "answer": "Tidak. Mulai panggilan Sinterklas di browser ini dengan mikrofon dan koneksi internet. Situs ini tidak menyediakan nomor telepon atau melakukan panggilan telepon biasa. Tarif biasa dari penyedia internet Anda mungkin berlaku."
+      },
+      {
+        "question": "Apakah ini panggilan video Sinterklas atau FaceTime?",
+        "answer": "Lihat Sinterklas dalam animasi AI langsung saat mengobrol, hingga 2 menit. Kamera Anda awalnya mati. Saat panggilan berlangsung, Anda bisa menyalakan kamera untuk melihat diri sendiri. Tampilannya hanya ada di perangkat Anda."
+      },
+      {
+        "question": "Bisakah saya menelepon Sinterklas tanpa mengunduh aplikasi?",
+        "answer": "Ya. Buka tautan hadiah Sinterklas di browser yang didukung, masuk, dan izinkan akses mikrofon saat menjawab. Anda memerlukan koneksi internet. Memasang aplikasi bersifat opsional."
+      },
+      {
+        "question": "Bisakah Santa menelepon anak saya?",
+        "answer": "Ya, dengan tautan hadiah. Isi formulir di halaman beranda, masuk, dan kirim tautannya. Ketika orang dewasa membukanya, anak tersebut melihat panggilan masuk dari Santa, menjawab, dan mendengar pesan pribadi singkat. Situs web ini tidak melakukan panggilan telepon atau menjadwalkan panggilan."
+      },
+      {
+        "question": "Bagaimana cara mengirim panggilan dari Santa ke seorang anak?",
+        "answer": "Masukkan nama depan anak, nama pengirim dan hubungannya, satu hal yang ingin disebutkan oleh Sinterklas, dan acaranya. Masuk dengan Google atau tautan melalui email, lalu bagikan tautan tersebut kepada orang dewasa anak tersebut. Setiap hadiah mencakup pesan pribadi singkat dari Sinterklas dan obrolan langsung selama 3 menit yang dibagikan oleh setiap orang yang membuka tautan. Tautan hadiah pertama Anda gratis. Bantu kami menjangkau lebih banyak anak dengan membagikan ucapan yang Anda terima dari Santa di media sosial. Jika anak Anda bersedia direkam, kami ingin melihat reaksinya saat menonton ucapan itu. Cantumkan tagar #agora di dalam videonya. Kirim tautan unggahan Anda. Untuk setiap unggahan baru yang kami setujui, Anda bisa membuat 3 tautan hadiah lagi."
+      },
+      {
+        "question": "Apa yang dilihat anak ketika membuka tautan hadiah?",
+        "answer": "Masuk untuk menelepon Sinterklas atau menjawab panggilannya. Panggilan masuk dari Santa. Setelah menjawab, Santa menyebutkan nama mereka, menyebutkan siapa yang mengirim panggilan, dan membagikan pesan singkat. Anak tersebut kemudian dapat berbicara dengan AI Santa dalam bahasa hadiah saat suara tersedia. Pengirim hanya melihat apakah hadiah dibuka, salam didengar, atau panggilan tersambung, tidak pernah percakapan anak."
+      },
+      {
+        "question": "Berapa lama panggilan Sinterklas bisa berlangsung?",
+        "answer": "Lihat Sinterklas dalam animasi AI langsung saat mengobrol, hingga 2 menit. Kamera Anda awalnya mati. Saat panggilan berlangsung, Anda bisa menyalakan kamera untuk melihat diri sendiri. Tampilannya hanya ada di perangkat Anda. Menit mulai terpakai saat panggilan tersambung."
+      },
+      {
+        "question": "Bisakah saya mempersonalisasi panggilan Sinterklas?",
+        "answer": "Bisa. Nama depan, usia, harapan, dan perbuatan baik dapat ditambahkan untuk mempersonalisasi percakapan. Anda juga bisa menelepon tanpa menambahkan detail apa pun. Hindari membagikan informasi sensitif."
+      },
+      {
+        "question": "Dalam bahasa apa saya bisa berbicara dengan Sinterklas?",
+        "answer": "Panggilan suara dan video saat ini hanya dalam bahasa Inggris."
+      },
+      {
+        "question": "Apakah panggilan Sinterklas direkam?",
+        "answer": "Aplikasi ini tidak menyimpan rekaman audio atau transkrip lengkap di akun Anda. Layanan komunikasi dan AI memproses audio serta teks percakapan secara langsung. Kebijakan Privasi menjelaskan penyimpanan browser, catatan panggilan, dan pemrosesan data."
+      },
+      {
+        "question": "Mengapa panggilan Sinterklas saya tidak berfungsi?",
+        "answer": "Periksa izin mikrofon, perangkat keluaran suara, dan koneksi internet. Panel persiapan menampilkan sisa menit dan jatah panggilan harian. Jika ada panggilan aktif, akhiri sebelum mencoba lagi. Ikuti langkah pada pesan kesalahan. Jika batas harian telah tercapai, Anda mungkin perlu menunggu hingga waktu pembaruan yang ditampilkan."
+      },
+      {
+        "question": "Bisakah saya memakai menit di perangkat lain atau saat offline?",
+        "answer": "Panggilan suara memerlukan koneksi internet. Aplikasi yang terpasang dapat menampilkan halaman bantuan saat offline, tetapi tidak dapat melakukan panggilan saat offline. Saldo menit terikat pada sesi browser ini dan tidak berpindah otomatis antarperangkat."
+      }
+    ],
+    "helpTitle": "Bantuan untuk panggilan Sinterklas",
+    "helpBody": "Jika mikrofon diblokir, izinkan akses di pengaturan situs pada browser, lalu coba lagi. Periksa koneksi internet, akhiri panggilan lain yang masih aktif, dan gunakan headphone jika terdengar gema.",
+    "contact": "Hubungi kami",
+    "learnMore": "Cara kerja dan pertanyaan umum",
+    "shortFaq": "Pertanyaan tentang menelepon Sinterklas",
+    "allQuestions": "Baca panduan dan semua pertanyaan umum",
+    "backToCalls": "Telepon Sinterklas online"
+  },
+  "offline": {
+    "title": "Kutub Utara sedang sulit dijangkau.",
+    "description": "Sepertinya Anda sedang offline. Sambungkan ke internet untuk memulai panggilan suara atau memuat ulang situs.",
+    "privacy": "Panggilan, detail profil, dan saldo menit tidak disimpan di cache offline.",
+    "retry": "Coba lagi",
+    "pageTitle": "Offline — Telepon Sinterklas",
+    "home": "Kembali ke Kutub Utara",
+    "online": "Perangkat Anda sudah tersambung kembali. Coba lagi jika sudah siap."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "SUMBER TERBUKA",
+    "title": "Buat versi Anda dengan Agora Recipes",
+    "body": "Ingin membuat versi Anda sendiri? Jelajahi contoh sumber terbuka dan panduan langkah demi langkah di Agora Recipes untuk membuat dan menerbitkan mainan suara Natal bagi teman dan anak-anak.",
+    "cta": "Buat versi Anda sendiri",
+    "newTab": "Dibuka di tab baru.",
+    "headerLabel": "Contoh sumber terbuka di <brand/> Recipes",
+    "capacityBody": "Proyek ini bersumber terbuka. Buat aplikasi panggilan Sinterklas Anda sendiri di Agora Recipes.",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "Salam hangat dari Kutub Utara."
+  },
+  "feedback": {
+    "notifications": "Notifikasi",
+    "dismiss": "Tutup notifikasi",
+    "offlineTitle": "Anda sedang offline",
+    "offlineBody": "Panggilan memerlukan koneksi internet. Sambungkan kembali, lalu coba lagi.",
+    "onlineTitle": "Anda kembali online",
+    "onlineBody": "Koneksi sudah pulih. Anda dapat mencoba menelepon lagi.",
+    "actionFailed": "Tindakan gagal",
+    "checkDetails": "Periksa detail Anda",
+    "settingsSaved": "Pengaturan tersimpan",
+    "dataCleared": "Data Anda telah dihapus",
+    "accountFailed": "Saldo panggilan tidak dapat dimuat",
+    "progressNotSaved": "Progres tidak tersimpan",
+    "dailyLimitTitle": "Jatah panggilan hari ini habis",
+    "resetsAt": "Anda bisa menelepon lagi mulai {{time}}.",
+    "callsRemaining_other": "Jatah harian: tersisa {{count}} panggilan. Sisa menit juga diperlukan.",
+    "networkRemaining_other": "Jatah jaringan bersama: tersisa {{count}} panggilan hari ini. Sisa menit juga diperlukan.",
+    "callFailed": "Panggilan Anda tidak dapat dilanjutkan",
+    "tryAgainHint": "Periksa koneksi, lalu coba lagi.",
+    "noRetryHint": "Periksa tab Menit untuk melihat sisa waktu panggilan.",
+    "audioNeedsTap": "Ketuk untuk mendengar tokoh Anda",
+    "audioNeedsTapBody": "Browser memblokir pemutaran suara. Pilih ‘Ketuk untuk mendengar panggilan’ pada layar panggilan.",
+    "interruptFailed": "Balasan tidak dapat dihentikan",
+    "micFailed": "Pengaturan mikrofon tidak dapat diubah",
+    "settlementPending": "Menit Anda masih diperbarui",
+    "checkingAvailability": "Memeriksa ketersediaan panggilan…",
+    "preparingCall": "Menyiapkan panggilan…",
+    "callDownloadFailed": "Panggilan tidak dapat disiapkan. Periksa koneksi dan muat ulang halaman.",
+    "reloadPage": "Muat ulang halaman",
+    "dailyPolicy": "Maksimal 12 panggilan tersambung per browser per hari. Batas jaringan bersama juga berlaku. Sambungan yang gagal tidak mengurangi jatah panggilan.",
+    "videoCapacityTitle": "Panggilan video Sinterklas sedang penuh"
+  },
+  "preparation": {
+    "personalize": "Tambahkan nama atau harapan (opsional)",
+    "scope": "Pilih siapa yang ikut, atau tambahkan nama dan harapan. Perubahan ini hanya berlaku untuk panggilan ini. Pengaturan tersimpan tetap sama.",
+    "who": "Siapa yang akan ikut panggilan ini?",
+    "nameHint": "Tambahkan nama depan, atau hapus orang ini untuk menelepon tanpa detailnya.",
+    "selected_zero": "Belum ada nama yang dipilih. Anda tetap bisa menelepon.",
+    "selected_other": "{{count}} orang dipilih untuk panggilan ini.",
+    "tips": "Tips panggilan"
+  },
+  "video": {
+    "choose": "Jenis panggilan",
+    "voiceShort": "Suara",
+    "videoShort": "Video",
+    "voice": "Panggilan suara",
+    "video": "Panggilan video",
+    "start": "Mulai panggilan video",
+    "disclosure": "Sinterklas AI · Video animasi langsung",
+    "explanation": "Lihat Sinterklas dalam animasi AI langsung saat mengobrol, hingga 2 menit. Kamera Anda awalnya mati. Saat panggilan berlangsung, Anda bisa menyalakan kamera untuk melihat diri sendiri. Tampilannya hanya ada di perangkat Anda.",
+    "pictureUnavailable": "Gambar Sinterklas belum tampil.",
+    "unavailable": "Gambar Sinterklas belum tampil. Coba lagi",
+    "localPreview": "Tampilan kamera Anda (hanya di perangkat ini)",
+    "cameraOn": "Nyalakan kamera",
+    "cameraOff": "Matikan kamera",
+    "cameraWaiting": "Membuka…",
+    "onlyYou": "Hanya di perangkat Anda",
+    "cameraError": "Kamera tidak tersedia. Izinkan akses kamera di browser untuk mencoba lagi. Anda dapat tetap berbicara.",
+    "focusSanta": "Fokus pada Sinterklas",
+    "fullScene": "Tampilkan seluruh adegan",
+    "preflightDisclosure": "Video AI · Mikrofon diperlukan · Kamera mati secara default"
+  },
+  "pwa": {
+    "title": "Selangkah lebih dekat ke Kutub Utara",
+    "description": "Tambahkan Telepon Sinterklas ke Layar Utama. Buka dengan satu ketukan dan gunakan dalam jendela aplikasi tersendiri.",
+    "install": "Tambahkan ke Layar Utama",
+    "installedTitle": "Aplikasi Kutub Utara Anda siap",
+    "installedDescription": "Buka Telepon Sinterklas dari Layar Utama. Panggilan memerlukan koneksi internet.",
+    "close": "Tutup panduan pemasangan",
+    "done": "Mengerti",
+    "offline": "Anda sedang offline. Panggilan memerlukan koneksi internet.",
+    "updateTitle": "Versi baru Telepon Sinterklas tersedia.",
+    "updateAfterCall": "Aplikasi akan diperbarui setelah panggilan selesai.",
+    "updateAfterSave": "Aplikasi akan diperbarui setelah perubahan disimpan.",
+    "browserNote": "Jika opsi pemasangan tidak terlihat, buka situs ini di Safari pada iPhone atau Chrome pada Android. Pemasangan bersifat opsional. Anda tetap bisa menggunakan situs ini.",
+    "balanceNote": "Panggilan tetap memerlukan internet. Pemasangan tidak menambah menit. Beberapa browser menyimpan saldo dan pengaturan aplikasi terpasang secara terpisah dari situs.",
+    "steps": {
+      "ios": [
+        "Buka menu Bagikan di browser.",
+        "Pilih Tambahkan ke Layar Utama. Aktifkan Buka sebagai App Web jika muncul.",
+        "Ketuk Tambah, lalu buka Telepon Sinterklas dari Layar Utama."
+      ],
+      "android": [
+        "Buka menu browser.",
+        "Pilih Instal aplikasi atau Tambahkan ke layar utama, lalu ikuti petunjuknya.",
+        "Buka Telepon Sinterklas dari Layar Utama."
+      ],
+      "desktop": [
+        "Cari opsi Instal di bilah alamat atau menu browser.",
+        "Pilih Instal dan ikuti petunjuk browser.",
+        "Buka Telepon Sinterklas dari daftar aplikasi. Jika opsi instalasi tidak ada, lanjutkan menggunakan situs ini."
+      ]
+    },
+    "later": "Nanti",
+    "installUnavailable": "Browser tidak bisa menampilkan opsi pemasangan. Ikuti langkah di bawah ini."
+  },
+  "gift": {
+    "review": {
+      "choice": "Tempel tautan ke unggahan publik Anda di Facebook, Instagram, YouTube, TikTok, atau platform sosial lainnya.",
+      "morePlatforms": "Contoh platform lainnya",
+      "url": "Tautan unggahan",
+      "submit": "Ajukan untuk ditinjau",
+      "submitting": "Mengirim…",
+      "pending": "Unggahan Anda sedang ditinjau",
+      "sent": "Setelah peninjauan selesai, kami akan mengirimkan hasilnya ke alamat email akun Anda.",
+      "invalid": "Masukkan tautan HTTPS unggahan yang valid.",
+      "title": "Tautan hadiah pertama Anda gratis.",
+      "reward": "Kirim tautan unggahan Anda. Untuk setiap unggahan baru yang kami setujui, Anda bisa membuat 3 tautan hadiah lagi.",
+      "instructions": "Bantu kami menjangkau lebih banyak anak dengan membagikan ucapan yang Anda terima dari Santa di media sosial. Jika anak Anda bersedia direkam, kami ingin melihat reaksinya saat menonton ucapan itu. Cantumkan tagar #agora di dalam videonya."
+    },
+    "home": {
+      "title": "Kirimkan untuk anak Anda<lineBreak/><emphasis>panggilan video gratis dari Sinterklas.</emphasis>",
+      "mobileIntro": "Sinterklas menyapa si kecil dengan namanya.",
+      "body": "Bagikan dengan orang dewasa anak tersebut melalui pesan atau WhatsApp. Anak menjawab, mendengar Santa menyebut namanya, lalu bisa ngobrol langsung.",
+      "callNow": "Telepon Sinterklas gratis sekarang",
+      "sendCta": "Hadiahkan panggilan dari Sinterklas",
+      "disclosure": "AI Santa · 10 menit selamat datang gratis · Batasan berlaku",
+      "stepsLabel": "Cara kerja panggilan dari Santa",
+      "steps": [
+        {
+          "title": "Beritahu Santa sedikit",
+          "body": "Nama depan anak, dari siapa, dan satu hal lagi."
+        },
+        {
+          "title": "Kirim tautannya",
+          "body": "Bagikan dengan orang dewasa anak tersebut melalui pesan atau WhatsApp."
+        },
+        {
+          "title": "panggilan Sinterklas",
+          "body": "Anak menjawab, mendengar Santa menyebut namanya, lalu bisa ngobrol langsung."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "HADIAH DARI KUTUB UTARA",
+      "title": "Hadiahkan panggilan dari Sinterklas",
+      "intro": "Sinterklas menyebutkan nama anak itu, menyebut Anda, dan menambahkan sedikit pesan. Anda mendapatkan tautan untuk dikirim ke orang dewasa anak tersebut.",
+      "name": "Nama depan anak",
+      "namePlaceholder": "bunga bakung",
+      "from": "Nama atau nama panggilan pengirim",
+      "fromPlaceholder": "Nenek Mei",
+      "topic": "Apa yang ingin Anda sampaikan lewat Sinterklas?",
+      "topics": {
+        "wish": "Keinginan Natal mereka",
+        "proud": "Sesuatu yang mereka lakukan dengan baik",
+        "cheer": "Beberapa dorongan"
+      },
+      "detail": {
+        "wish": "Apa yang mereka inginkan",
+        "proud": "Apa yang mereka lakukan",
+        "cheer": "Kata-katamu untuk mereka"
+      },
+      "detailPlaceholder": {
+        "wish": "sepeda merah",
+        "proud": "membantu di rumah",
+        "cheer": "Kami percaya padamu!"
+      },
+      "occasion": "Kesempatan",
+      "occasions": {
+        "christmas": "Natal",
+        "birthday": "Ulang tahun",
+        "hello": "Hanya untuk menyapa"
+      },
+      "language": "Bahasa",
+      "languageHint": "Pilih bahasa untuk salam dan panggilan langsung hadiah.",
+      "rules": "Sinterklas membacakan kata-kata ini dengan lantang kepada seorang anak, jadi jagalah agar tetap baik. Tidak ada tautan, nomor telepon atau alamat.",
+      "preview": "Pratinjau kata-kata Santa",
+      "previewNote": "Jika audio tidak tersedia, anak dapat membaca pesan ini.",
+      "create": "Buat tautannya",
+      "creating": "Membungkusnya…",
+      "signInTitle": "Masuk untuk mengirim hadiah Anda",
+      "signInBody": "Sinterklas hanya perlu tahu siapa pengirim hadiah ini. Gratis, dan formulir Anda tetap terisi.",
+      "signInGoogle": "Lanjutkan dengan Google",
+      "signInUnavailable": "Proses masuk tidak tersedia saat ini. Silakan coba lagi nanti.",
+      "signingIn": "Membuka Google…",
+      "signedInAs": "Masuk sebagai {{email}}",
+      "signOut": "Keluar",
+      "freeAllowance": "Tautan hadiah pertama Anda gratis.",
+      "allowance": "Tautan hadiah tersedia · {{remaining}}",
+      "cancel": "Tidak sekarang",
+      "email": "Email Anda",
+      "emailSent": "Kami mengirim tautan masuk ke {{email}}. Berlaku sekali, selama 15 menit.",
+      "relation": "Hubungan dengan anak",
+      "relationPlaceholder": "Nenek",
+      "bengaliHint": "Salam Bengali tertulis. Panggilan langsung opsional dilakukan dalam bahasa Inggris.",
+      "storageNeeded": "Izinkan penyimpanan browser agar formulir tersimpan selama Anda masuk.",
+      "stepFor": "Untuk siapa?",
+      "stepFrom": "Dari siapa?",
+      "stepMessage": "Apa yang harus dikatakan Sinterklas?",
+      "relations": {
+        "grandma": "Nenek",
+        "grandpa": "Kakek",
+        "mom": "Ibu",
+        "dad": "Ayah",
+        "aunt": "Tante",
+        "uncle": "Om",
+        "other": "Lainnya"
+      },
+      "relationCustom": "Hubungan, dengan kata-kata Anda",
+      "more": "Opsi lainnya",
+      "previewTitle": "Sinterklas akan berkata",
+      "previewSample": "Nama contoh sampai Anda mengisi nama sendiri.",
+      "submitNote": "Gratis. Anda masuk sebelum tautan dibuat, dan formulir tetap terisi.",
+      "emailPlaceholder": "anda@contoh.com",
+      "emailSentTitle": "Periksa kotak masuk",
+      "resendIn": "Kirim ulang dalam {{seconds}} dtk",
+      "resend": "Kirim ulang tautan",
+      "changeEmail": "Pakai email lain",
+      "orEmail": "Atau lanjutkan dengan email",
+      "emailSend": "Kirim tautan",
+      "sending": "Mengirim…",
+      "emailRequired": "Masukkan email Anda dulu.",
+      "signInFinePrint": "Setelah masuk, Anda akan menerima satu email sambutan.",
+      "googleCancelled": "Masuk dengan Google belum selesai. Coba lagi atau gunakan email Anda."
+    },
+    "ready": {
+      "title": "Tautan hadiah Anda sudah siap",
+      "copy": "Salin tautan",
+      "copied": "Tautan disalin",
+      "linkLabel": "Tautan hadiah",
+      "open": "Lihat pratinjau video Santa",
+      "another": "Kirim yang lain",
+      "voiceLater": "Suara Sinterklas saat ini tidak tersedia, jadi anak tersebut akan melihat pesan tertulis Sinterklas.",
+      "liveUnavailable": "Obrolan langsung untuk hadiah penuh untuk hari ini. Anak itu masih menerima pesan Santa.",
+      "sendTo": "Kirim ke orang tua {{name}}",
+      "previewCaption": "Yang akan mereka lihat",
+      "shareNative": "Bagikan…",
+      "sendWith": "Kirim lewat",
+      "orChooseApp": "Atau pilih aplikasi",
+      "moreApps": "Aplikasi lain",
+      "fewerApps": "Lebih sedikit",
+      "qrLabel": "Kode QR tautan hadiah untuk {{app}}",
+      "qrTitle": "Pindai dengan {{app}}",
+      "qrBody": "Buka {{app}}, pindai kode ini, lalu teruskan halamannya ke obrolan.",
+      "copyMessage": "Salin pesan dan tautan",
+      "copiedFor": "Pesan dan tautan disalin. Tempel di {{app}}.",
+      "openApp": "Buka {{app}}",
+      "message": "Pesan",
+      "editMessage": "Ubah",
+      "resetMessage": "Kembalikan",
+      "messageHint": "Tautan ditambahkan di akhir.",
+      "worksUntil": "Berlaku sampai {{date}}",
+      "liveIncluded": "Termasuk {{minutes}} menit ngobrol langsung",
+      "stored": "Kami menyimpan nama sampai saat itu. Kamu bisa menghapusnya kapan saja."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, Sinterklas punya salam khusus untukmu! Buka panggilan video untuk mendengarnya. Salam sayang, {{sender}}",
+      "emailSubject": "Salam dari Sinterklas untuk {{name}}",
+      "emailTips": "Buka tautan, nyalakan suara, lalu masuk untuk menjawab panggilan.",
+      "emailSignoff": "Dengan sayang,\n{{sender}}",
+      "ogTitle": "Salam dari Sinterklas untuk {{name}}",
+      "ogDescription": "Buka panggilan video dan dengarkan salamnya.",
+      "imageEyebrow": "Panggilan masuk",
+      "imageTitle": "{{recipient}}, Sinterklas meneleponmu!",
+      "imageCta": "Ketuk untuk menjawab",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "SMS",
+        "email": "Email"
+      }
+    },
+    "mine": {
+      "details": "Lihat detail",
+      "title": "Sinterklasmu menelepon",
+      "empty": "Hadiah yang Anda kirim akan muncul di sini.",
+      "unnamed": "panggilan Sinterklas",
+      "forName": "Untuk {{name}}",
+      "sent": "Dikirim {{date}}",
+      "opened": "Dibuka",
+      "played": "Pesan terdengar",
+      "called": "Mengobrol langsung",
+      "waiting": "Belum dibuka",
+      "expired": "Kedaluwarsa",
+      "minutesLeft": "{{time}} obrolan langsung tersisa",
+      "storedNames": "Nama dan pesan dihapus saat tautan kedaluwarsa. Hapus hadiah untuk menghapusnya lebih cepat.",
+      "deleted": "Hadiah dihapus. Tautannya tidak berlaku lagi.",
+      "deleteFailed": "Gagal menghapus. Coba lagi.",
+      "delete": "Hapus",
+      "deleteFor": "Hapus hadiah untuk {{name}}",
+      "deleteConfirm": "Hapus hadiah ini? Tautannya tidak akan berfungsi lagi."
+    },
+    "blessing": {
+      "listenRecording": "Dengarkan rekaman",
+      "audioPlay": "Putar rekaman",
+      "audioPause": "Jeda rekaman",
+      "audioProgress": "Posisi pemutaran",
+      "shareLink": "Bagikan tautan ini",
+      "prompt": "Bagikan ucapan Natal dari Santa kepada orang tersayang dan tambahkan pesanmu sendiri.",
+      "saveVideo": "Unduh video",
+      "uploadVideo": "Unggah video yang sudah diunduh ke {{app}}.",
+      "callAgain": "Mengobrol lagi dengan Sinterklas",
+      "shareTitle": "Aku dapat ucapan Natal dari Sinterklas!",
+      "shareDescription": "Kejutkan orang tersayang dengan panggilan video pribadi dari Sinterklas.",
+      "shareCta": "Kirim panggilan Sinterklas",
+      "message": "Semoga Natalmu penuh tawa, pelukan hangat, dan sedikit keajaiban dari Kutub Utara.",
+      "signature": "Salam sayang, Sinterklas",
+      "exchange": "Kamu sudah mengobrol dengan Sinterklas!",
+      "greeting": "Kenang-kenangan dari sapaan khusus Sinterklas untukmu.",
+      "gift": "Sinterklas meninggalkan ucapan Natal khusus untukmu.",
+      "save": "Simpan gambar",
+      "share": "Bagikan ucapan",
+      "copied": "Disalin. Kamu bisa menempelkannya ke pesan.",
+      "saveFailed": "Gambar tidak dapat disimpan. Coba lagi.",
+      "shareFailed": "Ucapan tidak dapat dibagikan. Kamu bisa menyimpan gambarnya.",
+      "videoPending": "Video Santa sedang disiapkan…",
+      "videoUnavailable": "Video Santa sedang tidak tersedia.",
+      "videoShareFailed": "Video gagal dibagikan. Anda dapat mengunduhnya.",
+      "videoReady": "Video Santa sudah siap."
+    },
+    "receive": {
+      "loading": "Membuka panggilan Anda dari Santa…",
+      "waitingTitle": "{{from}} menyiapkan panggilan dari Santa untuk {{name}}",
+      "waitingBody": "Siapkan {{name}} dan keraskan suaranya. Saat Anda mengetuk tombolnya, panggilan Sinterklas mulai berdering.",
+      "ring": "Biarkan Santa menelepon",
+      "incoming": "Sinterklas",
+      "incomingStatus": "memanggil {{name}}…",
+      "incomingFrom": "Hadiah dari {{from}}",
+      "answer": "Angkat",
+      "decline": "Tidak sekarang",
+      "preparing": "Santa sedang menjemput…",
+      "playing": "Sinterklas sedang berbicara",
+      "replay": "Dengarkan lagi",
+      "showText": "Baca kata-kata Santa",
+      "textOnly": "Suara Sinterklas tidak dapat diputar saat ini. Inilah pesannya:",
+      "talkLive": "Bicaralah dengan Santa secara langsung",
+      "talkLiveIncluded": "{{time}} obrolan langsung disertakan dengan hadiah ini.",
+      "talkLiveOwn": "Menit langsung hadiah ini telah habis. Obrolan menggunakan menit gratis browser ini.",
+      "liveCapacity": "Obrolan langsung untuk hadiah penuh hari ini. Silakan coba lagi besok, atau hubungi Sinterklas dengan waktu luang di browser ini.",
+      "endTitle": "Selamat Natal, {{name}}!",
+      "endBody": "Apa yang ingin Anda lakukan selanjutnya?",
+      "thank": "Beritahu {{from}} {{name}} mengerti",
+      "thankText": "{{name}} mendapat telepon dari Santa! Terima kasih {{from}} 🎅",
+      "thankCopied": "Pesan disalin. Rekatkan ke {{from}}.",
+      "sendAnother": "Kirim panggilan Santa ke anak lain",
+      "callSanta": "Hubungi Santa dengan menit gratis Anda",
+      "invalidTitle": "Tautan panggilan Sinterklas ini tidak berfungsi",
+      "invalidBody": "Sebagian tautan mungkin hilang. Minta pengirim untuk membagikannya lagi, atau hubungi Sinterklas sendiri.",
+      "expiredTitle": "Panggilan Santa ini telah berakhir",
+      "expiredBody": "Minta tautan baru kepada pengirimnya, atau hubungi Sinterklas sendiri.",
+      "removedTitle": "Telepon Sinterklas ini sudah dihapus",
+      "removedBody": "Pengirim menghapus tautan ini. Minta tautan baru, atau telepon Sinterklas sendiri.",
+      "limitedBody": "Terlalu banyak tautan dibuka dari jaringan ini. Tunggu satu menit lalu buka lagi."
+    },
+    "script": {
+      "hello": "Ho ho ho! Halo, {{name}}! Itu Sinterklas, yang menelepon dari Kutub Utara.",
+      "from": "{{from}} meminta saya untuk menelepon Anda secara istimewa.",
+      "senderWithRelation": "{{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "Natal hampir tiba, dan para elf sedang sibuk di bengkel.",
+        "birthday": "Dan kudengar ini hari ulang tahunmu! Selamat ulang tahun dari semua orang di Kutub Utara.",
+        "hello": "Saya hanya ingin menyampaikan salam hangat dari Kutub Utara yang bersalju."
+      },
+      "topic": {
+        "wish": "{{from}} memberi tahu saya bahwa Anda mempunyai ucapan selamat Natal yang istimewa. Saya senang mendengar keinginan anak-anak!",
+        "wishDetail": "{{from}} memberi tahu saya bahwa Anda menginginkan {{detail}}. Sungguh sebuah harapan indah untuk diimpikan!",
+        "proud": "{{from}} sangat bangga padamu tahun ini, dan aku juga.",
+        "proudDetail": "{{from}} sangat bangga padamu untuk {{detail}}. Itu membuat para elf bersorak!",
+        "cheer": "{{from}} ingin Anda mengetahui betapa Anda dicintai.",
+        "cheerDetail": "{{from}} meminta saya untuk memberi tahu Anda ini: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Tetaplah menjadi luar biasa, {{name}}. Selamat natal!",
+        "birthday": "Selamat ulang tahun yang ajaib, {{name}}. Ho ho ho!",
+        "hello": "Tetap bersinar, {{name}}. Ho ho ho!"
+      }
+    },
+    "account": {
+      "title": "Akun pengirim hadiah",
+      "body": "Masuk untuk menelepon Sinterklas atau menjawab panggilannya. Kami menyimpan emailmu dan, untuk setiap hadiah, isian kamu (nama depan anak, nama dan hubunganmu, topik, pesan singkat, acara, dan bahasa) serta statusnya (dibuka, pesan didengar, ngobrol langsung). Data hadiah dihapus saat tautan kedaluwarsa, 30 hari setelah dibuat, atau begitu kamu menghapus hadiah. Menghapus akun menghapus semuanya. Email masuk dikirim lewat Resend.",
+      "notSignedIn": "Masuk untuk menelepon Sinterklas atau menjawab panggilannya.",
+      "signedInAs": "Masuk sebagai {{email}}",
+      "signOut": "Keluar",
+      "delete": "Hapus akun",
+      "deleteConfirm": "Hapus akun Anda, hadiah dan tautannya?",
+      "deleted": "Akun Anda telah dihapus.",
+      "deleteFailed": "Kami tidak dapat menghapus akun Anda. Silakan coba lagi."
+    },
+    "errors": {
+      "invalid": "Ada yang tidak beres pada hadiah ini. Silakan periksa dan coba lagi.",
+      "required": "Silakan isi ini.",
+      "length": "Harap simpan ini ke karakter {{max}}.",
+      "characters": "Harap gunakan huruf saja, seperti nama depan.",
+      "link": "Tautan tidak diperbolehkan di sini.",
+      "contact": "Harap tinggalkan nomor telepon, email, dan nama pengguna.",
+      "blocked": "Sinterklas tidak bisa mengatakan itu. Tolong tulis sesuatu yang baik.",
+      "tooMany": "Terlalu banyak permintaan saat ini. Silakan coba lagi nanti.",
+      "accountLimit": "Kirim unggahan saya",
+      "accountSeason": "Anda telah mengirimkan semua panggilan Sinterklas untuk musim ini.",
+      "accountDay": "Anda telah mengirimkan panggilan Sinterklas hari ini. Anda dapat mengirim lebih banyak besok.",
+      "signIn": "Silakan masuk untuk mengirim panggilan Santa.",
+      "voiceUnavailable": "Suara Sinterklas tidak tersedia saat ini.",
+      "expired": "Tautan panggilan Sinterklas ini telah kedaluwarsa.",
+      "removed": "Panggilan Santa ini tidak lagi tersedia.",
+      "liveCapacity": "Obrolan langsung untuk hadiah penuh hari ini.",
+      "liveBusy": "Seseorang sudah berbicara dengan Santa mengenai hadiah ini. Silakan coba lagi dalam beberapa menit.",
+      "email": "Silakan masukkan alamat email yang valid."
+    },
+    "welcomeEmail": {
+      "subject": "Selamat datang di Call Santa Claus",
+      "title": "Salam dari Sinterklas untuk keluarga Anda",
+      "body": "Tautan hadiah pertama Anda gratis. Isi nama depan anak dan satu hal yang ingin Anda dengar dari Sinterklas. Kirim tautannya ke orang tua atau wali agar mereka bisa membukanya bersama pada waktu yang tepat."
+    },
+    "email": {
+      "subject": "Tautan masuk Panggilan Sinterklas Anda",
+      "heading": "Tautan masuk Panggilan Sinterklas Anda",
+      "body": "Ketuk tombol untuk masuk. Tautan berfungsi satu kali dan habis masa berlakunya dalam {{minutes}} menit.",
+      "button": "Masuk",
+      "ignore": "Jika Anda tidak memintanya, Anda dapat mengabaikan email ini."
+    }
+  }
+}

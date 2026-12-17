@@ -1,0 +1,956 @@
+{
+  "callCredits": {
+    "voice": "Spraakagent",
+    "avatar": "Digitale avatar"
+  },
+  "launch": {
+    "starting": "Call Santa Claus wordt gestart",
+    "poweredBy": "Mogelijk gemaakt door"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Er ging iets mis. Probeer het opnieuw.",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "Hoofdnavigatie",
+    "aDirectLineToTheNorthPole": "Een directe lijn met de Noordpool",
+    "available": "beschikbaar",
+    "closeDialog": "Venster sluiten",
+    "navCalls": "Gesprekken",
+    "navMinutes": "Minuten",
+    "navSettings": "Instellingen",
+    "skipToContent": "Naar inhoud",
+    "settingsNotStored": "Je wijzigingen werken tijdens dit bezoek, maar deze browser kon de instellingen niet opslaan of verwijderen. Sta opslag voor de site toe en probeer het opnieuw.",
+    "tryAgain": "Opnieuw proberen",
+    "requestTimedOut": "Dit duurt te lang. Controleer je verbinding en probeer het opnieuw.",
+    "networkUnavailable": "Je lijkt offline te zijn. Maak opnieuw verbinding met internet en probeer het nog eens.",
+    "close": "Sluiten",
+    "websiteLanguage": "Taal"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "De Noordpool wordt gebeld…",
+    "connectedToTheNorthPole": "Verbonden met de Noordpool",
+    "audioCouldNotStartPleaseEndThe": "We konden het geluid van het gesprek niet afspelen. Controleer je geluid en bel opnieuw.",
+    "theConnectionWasLostPleaseTryAgain": "De lijn met de Noordpool is verbroken. Je kunt opnieuw bellen.",
+    "theNorthPoleConnectionHadAProblem": "Er was een probleem met de verbinding met de Noordpool. Probeer een nieuw gesprek.",
+    "waitingForAMerryHello": "Wachten tot de Noordpool opneemt…",
+    "yourCallHasEnded": "Je gesprek is beëindigd.",
+    "theCallHasEnded": "Het gesprek is beëindigd.",
+    "thankYouForALittleChristmasMagic": "Bedankt voor een beetje kerstmagie.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Geef toegang tot de microfoon en probeer het opnieuw.",
+    "weCouldntConnectThisCallCheckYour": "We konden dit gesprek niet verbinden. Controleer je microfoon en verbinding en probeer het opnieuw.",
+    "microphoneControlFailedPleaseEndTheCall": "De microfoonbediening is mislukt. Beëindig het gesprek.",
+    "liveVoice": "LIVE",
+    "sayHelloTheyreListening": "Zeg hallo! Er wordt naar je geluisterd.",
+    "yourMicrophoneConnectsSecurely": "Je microfoon maakt een veilige verbinding.",
+    "unmuteMicrophone": "Microfoon aanzetten",
+    "muteMicrophone": "Microfoon dempen",
+    "endCall": "Ophangen",
+    "yourMicrophoneIsMuted": "Je microfoon is gedempt.",
+    "aiVoiceConversation": "Spraakgesprek met AI",
+    "connecting": "VERBINDEN",
+    "playAudio": "Hoor je niets? Audio afspelen",
+    "preparingMicrophone": "Je microfoon wordt klaargezet…",
+    "microphoneDenied": "Toegang tot de microfoon is geblokkeerd. Sta de microfoon toe in de site-instellingen van je browser en probeer het opnieuw.",
+    "microphoneMissing": "Geen microfoon gevonden. Sluit een microfoon aan of gebruik een apparaat met een microfoon.",
+    "microphoneBusy": "Je microfoon is bezet of niet beschikbaar. Sluit andere apps die hem gebruiken en probeer het opnieuw.",
+    "browserUnsupported": "Spraakgesprekken hebben een ondersteunde browser met microfoontoegang nodig. Open deze site in Safari, Chrome of Edge.",
+    "connectionTimeout": "We konden de Noordpool niet bereiken. Bel opnieuw.",
+    "permissionHelp": "Als je browser erom vraagt, kies dan Toestaan om je microfoon te gebruiken. Je kunt altijd annuleren.",
+    "thinking": "{{name}} denkt na…",
+    "speaking": "{{name}} praat",
+    "listening": "{{name}} luistert",
+    "you": "Jij",
+    "timeLeft": "over in dit gesprek",
+    "lastThirtySeconds": "Nog ongeveer 30 seconden. Tijd voor een laatste kerstwens!",
+    "callStopped": "GESPREK GESTOPT",
+    "ending": "Je gesprek wordt beëindigd…",
+    "backToFriends": "Sluiten",
+    "cancelCall": "Gesprek annuleren",
+    "interruptHint": "Praat of tik op Onderbreken om het antwoord te stoppen. Een koptelefoon helpt tegen echo.",
+    "captions": "Live ondertiteling van het gesprek",
+    "transcribing": "Luistert…",
+    "interrupted": "Onderbroken",
+    "stopSpeaking": "Onderbreken",
+    "interrupting": "Stoppen…",
+    "interruptFailed": "Dat lukte niet. Probeer het opnieuw of praat om te onderbreken.",
+    "mute": "Microfoon uit",
+    "unmute": "Microfoon aan",
+    "muteRinging": "Beltoon dempen",
+    "unmuteRinging": "Beltoon aanzetten",
+    "audioBlocked": "Tik om het gesprek te horen",
+    "noFirstAudio": "We konden de Noordpool niet horen. Bel opnieuw.",
+    "noReply": "Het werd stil op de lijn met de Noordpool. Bel opnieuw.",
+    "playbackTimedOut": "Het geluid bleef geblokkeerd, dus we hebben het gesprek gestopt. Controleer de geluidsinstellingen van je browser voordat je het opnieuw probeert.",
+    "replyDelayed": "Wachten op antwoord van de Noordpool…",
+    "failureUsage": "Gebruikte tijd: {{time}}.",
+    "failurePending": "Het gesprek is op dit apparaat gestopt. Het gebruik wordt nog bevestigd.",
+    "northPole": "De Noordpool",
+    "more": "Meer",
+    "captionsButton": "Ondertiteling",
+    "reconnecting": "Opnieuw verbinden met de Noordpool…",
+    "microphoneDisconnected": "Je microfoon is losgekoppeld. Sluit hem opnieuw aan en probeer het nog eens.",
+    "callAgain": "Opnieuw bellen",
+    "speaking_santa": "De {{name}} praat",
+    "thinking_santa": "De {{name}} denkt na…",
+    "listening_santa": "De {{name}} luistert",
+    "speaking_mrs-claus": "De {{name}} praat",
+    "thinking_mrs-claus": "De {{name}} denkt na…",
+    "listening_mrs-claus": "De {{name}} luistert"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "Zie een door AI geanimeerde Kerstman terwijl je praat, tot 2 minuten. Je camera staat standaard uit. Tijdens het gesprek kun je een privébeeld van jezelf aanzetten; alleen jij ziet het.",
+    "findYourChristmasFriend": "Vind je kerstvriendje",
+    "meetYourChristmasFriends": "Praat met de Kerstman en zijn vrienden van de Noordpool",
+    "readyToChat": "Klaar om te kletsen",
+    "aChristmasClassic": "EEN KERSTKLASSIEKER",
+    "cozyConversations": "GEZELLIGE GESPREKKEN",
+    "aLittleAdventure": "EEN KLEIN AVONTUUR",
+    "youreInOnTheMagic": "Samen snel klaargezet",
+    "yourFavoriteCharactersReadyToChat": "Voeg een voornaam of kerstwens toe als je wilt. Dat is optioneel.",
+    "realConversationLittleWonders": "Echte gesprekken, kleine wondertjes",
+    "aiVoiceCharactersWhoListenAndRespond": "AI-stemfiguren die luisteren en antwoorden.",
+    "personalizeYourCalls": "Maak je gesprekken persoonlijk",
+    "yourMicrophoneIsNeededNoCameraIs": "Zorg dat je kind zich op zijn gemak voelt en houd het apparaat dichtbij genoeg om het te horen. Gesprekken gebruiken je microfoon. Een optioneel camerabeeld van jezelf is alleen beschikbaar bij videogesprekken en blijft op je apparaat.",
+    "characterArtworkIsAnIllustrationThisIs": "Een live gesprek met een AI-figuur en een getekend portret. Dit is geen videogesprek.",
+    "startOurCall": "Gesprek starten",
+    "aCallIsAlreadyActiveItWill": "Er loopt al een gesprek. Het wordt kort na het verbreken vrijgegeven.",
+    "viewYourMinutes": "Bekijk je minuten",
+    "callCharacter": "{{name}} bellen",
+    "callingCharacter": "{{name}} wordt gebeld",
+    "helloCharacter": "{{name}} bellen",
+    "personalizedFor": "Voor {{names}}.",
+    "heroTitle": "Bel de Kerstman<lineBreak/><emphasis>en beleef kerstmagie.</emphasis>",
+    "northPoleSeal": "VAN DE<lineBreak/><bold>NOORDPOOL</bold>",
+    "portraitButton": "{{label}} — {{name}} bellen",
+    "callAllowance": "Tot {{time}}",
+    "responseHint": "Laat je kind in zijn eigen tempo antwoorden. Een kort antwoord is prima, en het mag onderbreken.",
+    "headphoneHint": "Controleer het geluid en blijf in de buurt. Hoor je echo? Zet de luidspreker zachter of gebruik een koptelefoon.",
+    "checkingMinutes": "Je minuten worden gecontroleerd…",
+    "notEnoughMinutes": "Je hebt minstens 15 seconden nodig om een gesprek te starten. Extra minuten zijn nog niet beschikbaar.",
+    "afterCallTitle": "Een klein momentje met {{name}}",
+    "afterCallThanks": "Een kleine herinnering van de Noordpool om te delen. Neem even de tijd om te horen wat je kind ervan vond.",
+    "limitReached": "De tijd voor dit gesprek is op. Bedankt voor het delen van een beetje kerstmagie.",
+    "timeUsed": "gebruikte gesprekstijd",
+    "estimatedTime": "geschatte gesprekstijd",
+    "settlementPending": "Je gesprek is op dit apparaat gestopt. We konden het eindsaldo nog niet bevestigen; kijk bij Minuten nadat je opnieuw verbonden bent.",
+    "browserBalance": "Je resterende minuten en recente gesprekken staan op het tabblad Minuten van deze browser.",
+    "tryVoiceCall": "Probeer een spraakgesprek",
+    "callAgain": "Opnieuw bellen",
+    "heroCallSanta": "Bel de Kerstman voor je kind",
+    "familyStepsLabel": "Het gesprek van je kind voorbereiden",
+    "familySteps": [
+      {
+        "title": "Maak het persoonlijk",
+        "body": "Voeg een voornaam of kerstwens toe als je wilt. Dat is optioneel."
+      },
+      {
+        "title": "Maak het gezellig",
+        "body": "Zoek een rustige plek, controleer het geluid en sta de microfoon toe."
+      },
+      {
+        "title": "Laat ze hallo zeggen",
+        "body": "Blijf in de buurt terwijl je kind kletst, fantaseert en onderbreekt."
+      }
+    ],
+    "santaFeature": "Een rustig gesprek, in het tempo van je kind.",
+    "optionalPersonalization": "Naam of wens toevoegen (optioneel)",
+    "editPersonalization": "Optionele gespreksgegevens bewerken",
+    "soundCheck": "Testgeluid afspelen",
+    "soundPlaying": "Testgeluid speelt…",
+    "soundCheckBefore": "Een snelle luidsprekertest. Geen microfoon of minuten nodig.",
+    "soundCheckAfter": "Testgeluid gehoord? Dan ben je klaar. Zo niet, controleer het volume of de audio-uitvoer.",
+    "soundCheckError": "Het testgeluid kon niet worden afgespeeld. Controleer het volume van je apparaat en probeer het opnieuw.",
+    "connectedTimeOnly": "Minuten tellen pas vanaf de verbinding.",
+    "preflightDisclosure": "AI-stem · Microfoon vereist",
+    "noMinutesTitle": "Niet genoeg gesprekstijd",
+    "afterCallTitle_santa": "Een klein momentje met de {{name}}",
+    "callingCharacter_santa": "De {{name}} wordt gebeld",
+    "afterCallTitle_mrs-claus": "Een klein momentje met de {{name}}",
+    "callingCharacter_mrs-claus": "De {{name}} wordt gebeld",
+    "callsInEnglishNotice": "Gesprekken zijn voorlopig in het Engels.",
+    "signInRequired": "Log in om de Kerstman te bellen"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "Je minuten staan klaar. Geniet van nog wat meer magie!",
+    "timeForALittleWonder": "GESPREKSMINUTEN",
+    "moreMomentsMoreMagic": "Je gespreksminuten",
+    "yourFamilysTimeWithTheNorthPole": "Bekijk je resterende tijd en eerdere gesprekken.",
+    "yourCallTime": "JE GESPREKSTIJD",
+    "minutesAvailable": "minuten beschikbaar",
+    "onlyConnectedCallTimeIsCounted": "Alleen verbonden gesprekstijd telt.",
+    "aLittleMoreTimeTogether": "Iets meer tijd samen",
+    "noSubscriptionsJustMoments": "Geen abonnementen. Alleen momenten.",
+    "aFamilyFavorite": "FAVORIET BIJ GEZINNEN",
+    "minutes": "minuten",
+    "addMinutes": "Minuten toevoegen",
+    "comingSoon": "Binnenkort",
+    "oneTimePurchase": "Eenmalige aankoop",
+    "minutePacksAreNotOnSaleYet": "Minutenpakketten zijn nog niet te koop. Geniet van je gratis welkomstminuten.",
+    "yourLittleMoments": "Gespreksgeschiedenis",
+    "yourFirstMemoryIsJustACall": "Je eerste herinnering is maar één gesprek verwijderd.",
+    "freePreviewTitle": "10 welkomstminuten per browser",
+    "freePreviewBody": "Welkomstminuten worden niet elke dag aangevuld. Extra minuten zijn nog niet te koop.",
+    "startAnotherCall": "Ontmoet je kerstvrienden"
+  },
+  "parents": {
+    "makeYourselfAtHome": "VOEL JE THUIS",
+    "yourCallSettings": "Maak hun gesprek net wat persoonlijker",
+    "chooseALanguageOrAddOptionalDetails": "Bereid een kleine kerstverrassing voor. Voeg alleen toe wat je de figuur wilt laten weten.",
+    "loadingSettings": "Instellingen laden…",
+    "yourFamilyDetailsAndCallHistoryHave": "Je gezinsgegevens en gespreksgeschiedenis zijn gewist.",
+    "pleaseCheckEachNameAndAge3": "Controleer elke naam en leeftijd (3–17).",
+    "savedTheNorthPoleIsReadyFor": "Opgeslagen. De Noordpool is klaar voor je gezin.",
+    "personalizeYourCalls": "Maak je gesprekken persoonlijk",
+    "optionalAddUpToFourProfilesOr": "Optioneel. Een voornaam en een klein detail helpen om het gesprek op gang te brengen. Je kunt ook bellen zonder iets toe te voegen.",
+    "youCanCallWithoutAddingAProfile": "Je kunt bellen zonder een profiel toe te voegen.",
+    "firstName": "Voornaam",
+    "whatDoTheyGoBy": "Hoe wordt je kind genoemd?",
+    "age": "Leeftijd",
+    "aChristmasWish": "Een kerstwens",
+    "optional": "Optioneel",
+    "aToyTrainASnowyAdventure": "Een speelgoedtrein, een sneeuwavontuur…",
+    "somethingToCelebrate": "Iets om te vieren",
+    "theyHelpedTheirLittleSisterThisWeek": "Heeft deze week het kleine zusje geholpen.",
+    "addAChild": "Kind toevoegen",
+    "makeYourselvesAtHome": "Voel je thuis",
+    "conversationLanguage": "Gesprekstaal",
+    "callProcessingServices": "Gesprekken gebruiken Agora, Deepgram, OpenAI en ElevenLabs. Deel alleen informatie die je in een gesprek wilt noemen.",
+    "saveSettings": "Instellingen opslaan",
+    "youreInControl": "Jij bepaalt.",
+    "theseAreAiStoryCharactersTheyCan": "Dit zijn AI-verhaalfiguren. Ze kunnen fouten maken. Beëindig een gesprek wanneer je wilt.",
+    "noCameraRequired": "Geen camera nodig.",
+    "noRecordingsSavedByThisApp": "Deze app slaat geen opnames op.",
+    "namesAndWishesStayInThisBrowser": "Namen en wensen blijven in deze browser tot je een gesprek start.",
+    "callDurationAndMinuteBalanceAreSaved": "Gespreksduur en minutensaldo worden op de server opgeslagen.",
+    "aNoteAboutYourMinutes": "Een opmerking over je minuten",
+    "yourBalanceBelongsToThisBrowserClearing": "Je saldo hoort bij deze browser. Als je cookies wist of van apparaat wisselt, gaat het niet mee. Aankopen zijn momenteel niet mogelijk.",
+    "clearFamilyData": "Gezinsgegevens wissen",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "Hiermee worden gezinsprofielen, gespreksgeschiedenis en resterende minuten uit het account van deze browser verwijderd.",
+    "keepMyData": "Mijn gegevens bewaren",
+    "yesClearIt": "Ja, wissen",
+    "childNumber": "Kind {{number}}",
+    "removeChild": "Kind {{number}} verwijderen",
+    "settingsTitle": "Gespreksinstellingen",
+    "settingsIntro": "Een paar details voor een persoonlijker hallo.",
+    "childrenTitle": "Kinderen",
+    "childrenHint": "Optioneel. Voeg tot vier kinderen toe.",
+    "installApp": "Zet op beginscherm",
+    "nameExample": "Voornaam",
+    "wishExample": "Een speelgoedtrein",
+    "deedExample": "Heeft een vriendje geholpen",
+    "optionalAge": "Leeftijd (optioneel, 3–17)",
+    "unsaved": "Niet-opgeslagen wijzigingen",
+    "saved": "Alle wijzigingen opgeslagen",
+    "privacyAndData": "Privacy & gegevens",
+    "localDetails": "Gegevens worden in deze browser opgeslagen en alleen tijdens een gesprek gedeeld met onze AI-diensten.",
+    "browserBalance": "Minuten blijven in deze browser. Deze app slaat geen gespreksopnames op.",
+    "leaveTitle": "Weggaan zonder opslaan?",
+    "leaveHint": "Je wijzigingen zijn niet opgeslagen.",
+    "keepEditing": "Verder bewerken",
+    "discardChanges": "Wijzigingen negeren"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — Een beetje kerstmagie",
+    "makeALittleChristmasMagicPersonalizedConversations": "Geef je kind een beetje kerstmagie met een live spraakgesprek met een AI-Kerstman. Optionele personalisatie, natuurlijke antwoorden en geen camera nodig.",
+    "thisPathIsALittleSnowy": "Dit pad is een beetje besneeuwd.",
+    "backToTheNorthPole": "Terug naar de Noordpool",
+    "shareAlt": "De Kerstman glimlacht in een gouden ring boven een besneeuwd dorp.",
+    "operatingSystem": "Webbrowser",
+    "browserRequirements": "Vereist JavaScript, internettoegang en microfoontoestemming voor gesprekken"
+  },
+  "characters": {
+    "santa": {
+      "name": "Kerstman",
+      "short": "Kerstman",
+      "tag": "Een moment speciaal voor je kind",
+      "description": "Een vertrouwd ‘ho ho ho’, kerstwensen en ruimte voor de fantasie van je kind.",
+      "greeting": "Een warme groet van de Kerstman, klaar wanneer je kind dat is."
+    },
+    "mrsClaus": {
+      "name": "Kerstvrouw",
+      "short": "Kerstvrouw",
+      "tag": "Een warm welkom op de Noordpool",
+      "description": "Gezellige verhalen, koekjesgeheimen en een beetje vriendelijkheid.",
+      "greeting": "Kom binnen, lieverd. Er is altijd plek voor nog een verhaal."
+    },
+    "comet": {
+      "name": "Komeet",
+      "short": "Komeet",
+      "tag": "Je nieuwe rendiervriendje",
+      "description": "Sleeavonturen en giechelen met de Noordpoolploeg.",
+      "greeting": "Klaar voor een klein rendieravontuur?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "Een kort hallo",
+      "caption": "Eén mooi kerstmoment."
+    },
+    "moments": {
+      "title": "Meer om over te praten",
+      "caption": "Een paar wensen. Een paar extra glimlachen."
+    },
+    "magic": {
+      "title": "Houd de magie vast",
+      "caption": "Meer Noordpooltijd voor het gezin."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Gebruik deze website om verzoeken te doen.",
+    "minutePurchasesAreNotAvailableYetYour": "Minuten kopen is nog niet mogelijk. Je welkomstminuten staan klaar.",
+    "chooseAValidMinutePack": "Kies een geldig minutenpakket.",
+    "checkoutIsTemporarilyUnavailable": "Afrekenen is tijdelijk niet beschikbaar.",
+    "purchasesAreUnavailable": "Aankopen zijn niet beschikbaar.",
+    "invalidReceipt": "Ongeldig betaalbewijs.",
+    "paymentHasNotBeenVerifiedPleaseTry": "De betaling is nog niet geverifieerd. Probeer het zo opnieuw.",
+    "notFound": "Niet gevonden",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "De dienst is tijdelijk niet beschikbaar. Probeer het opnieuw.",
+    "todaysCallLimitHasBeenReachedPlease": "Je hebt de 12 gesprekken van vandaag in deze browser gebruikt. Je resterende minuten zijn er nog als de limiet wordt gereset.",
+    "aCallIsAlreadyOpenEndIt": "Er staat al een gesprek open. Beëindig het voordat je een nieuw gesprek start.",
+    "youNeedMoreCallMinutes": "Je hebt meer gespreksminuten nodig.",
+    "callDoesNotMatchThisBrowser": "Het gesprek hoort niet bij deze browser.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Controleer de gezinsgegevens en probeer het opnieuw.",
+    "theNorthPoleCouldNotConnectPlease": "De Noordpool kon geen verbinding maken. Probeer het opnieuw. Er worden geen minuten gebruikt voordat het gesprek verbonden is.",
+    "networkCallLimit": "Dit gedeelde netwerk heeft de daglimiet voor gesprekken bereikt. Je resterende minuten blijven veilig; probeer het na het resettijdstip opnieuw.",
+    "videoUnavailable": "Het beeld van de Kerstman komt niet door. Opnieuw proberen",
+    "videoCapacityUnavailable": "De videolijn van de Kerstman is op dit moment vol."
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "terms": "Voorwaarden",
+    "contact": "Contact",
+    "navigation": "Handige links",
+    "how": "Zo werkt het"
+  },
+  "legal": {
+    "updated": "Laatst bijgewerkt: {{date}}",
+    "contactTitle": "Contact",
+    "contactText": "Vragen of verzoeken over gegevens:",
+    "privacy": {
+      "title": "Privacybeleid",
+      "description": "Hoe Call Santa Claus omgaat met gespreksaudio, optionele gegevens over kinderen, browseropslag, statistieken en het verwijderen van gegevens.",
+      "intro": "Hoe we met je gegevens omgaan als je de Kerstman belt.",
+      "sections": [
+        {
+          "title": "Gegevens die je deelt",
+          "body": "Profielen zijn optioneel. Namen, leeftijden, wensen en gespreksvoorkeuren blijven in deze browser tot je een gesprek start; dan worden de gekozen gegevens gedeeld met onze AI-diensten. Deel geen adressen, schoolnamen of andere gevoelige informatie."
+        },
+        {
+          "title": "Spraak en video",
+          "body": "Gesprekken sturen microfoonaudio en gesprekstekst naar communicatie- en AI-diensten. Videogesprekken gebruiken ook een avatardienst. Je camera staat standaard uit; het optionele beeld van jezelf blijft op je apparaat. Deze app slaat geen gespreksopnames of volledige transcripties op. Aanbieders hanteren hun eigen bewaarregels. Als je een gesprek beëindigt, stopt de toegang tot microfoon en camera."
+        },
+        {
+          "title": "Cadeauoproepen en afzenderaccounts",
+          "body": "Om een telefoontje van de Kerstman te versturen, log je in met Google of een eenmalige e-mail via Resend. We bewaren het account en e-mailadres van de afzender. Per cadeau bewaren we wat de afzender invulde: de voornaam van het kind, de naam en relatie van de afzender, het onderwerp, het korte bericht, de gelegenheid en de taal, plus limieten en status. Wie de link heeft, ziet de voornaam van het kind en de afzender in de linkvoorbeeld en het hele bericht op de cadeaupagina. De gegevens worden verwijderd als de link verloopt (30 dagen na het maken) of zodra de afzender het cadeau verwijdert; met het account worden al zijn cadeaus verwijderd. Onze spraak- en AI-leveranciers verwerken de gegevens zodat de Kerstman de begroeting in het gesprek uitspreekt. Log in om de Kerstman te bellen of zijn oproep te beantwoorden. De afzender ziet of het cadeau is geopend, de begroeting is beluisterd of er is gebeld, nooit het gesprek van het kind. Na het inloggen ontvang je eenmalig een welkomstmail."
+        },
+        {
+          "title": "Opslag en beveiliging",
+          "body": "Een sessiecookie, geldig tot een jaar, koppelt deze browser aan je minuten en geschiedenis. Als je een taal voor de website kiest, onthoudt een voorkeurscookie die tot een jaar. We bewaren je saldo, tot 50 recente gesprekken en informatie over de actieve sessie. Hosting- en verwerkingsdiensten ontvangen de technische gegevens die nodig zijn om de dienst te laten werken; een van het IP-adres afgeleide waarde helpt misbruik te voorkomen."
+        },
+        {
+          "title": "Jouw keuzes",
+          "body": "Bij Privacy & gegevens kun je familieprofielen, gespreksgeschiedenis en resterende minuten wissen, of je account en cadeaus verwijderen. Noodzakelijke beveiligingsgegevens en eventuele betalingsidentificatiegegevens worden afzonderlijk bewaard. Browseropslag kan ook worden gewist, maar minuten worden niet tussen browsers overgedragen. Analytics-rapporten zijn afzonderlijk en worden niet gewist door gezinsgegevens te wissen. We werken dit beleid bij naarmate de service verandert."
+        },
+        {
+          "title": "Oproepdiagnostiek",
+          "body": "Voor het bewaken van de dienst en het oplossen van problemen sturen we oproepfasen, herkomstcategorieën en het geschatte land of de regio naar een afgeschermd Feishu-kanaal. Voor ingelogde bellers kunnen meldingen de accountnaam, account-ID op deze site en het geverifieerde e-mailadres bevatten. Voor gasten kunnen ze een tijdelijke bezoekreferentie tonen. Bij Do Not Track of Global Privacy Control laten we identiteit, herkomst en locatie weg. Meldingen bevatten geen oproepaudio, transcripties of gegevens uit het kinderprofiel. Dezelfde accountgegevens kunnen verschijnen in meldingen over klikken op links naar Agora Recipes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Gebruiksvoorwaarden",
+      "description": "Voorwaarden van Call Santa Claus: AI-gesprekken, redelijk gebruik, gespreksminuten, beschikbaarheid van de dienst en privacy.",
+      "intro": "Door Call Santa Claus te gebruiken, ga je akkoord met deze voorwaarden.",
+      "sections": [
+        {
+          "title": "De ervaring",
+          "body": "De Kerstman en de andere figuren zijn AI, geen echte mensen. Antwoorden kunnen onjuist of ongepast zijn en zijn geen professioneel advies, noodhulp of cadeaubelofte. Je kunt een gesprek altijd beëindigen."
+        },
+        {
+          "title": "Redelijk gebruik",
+          "body": "Gebruik de dienst rechtmatig. Omzeil geen limieten, misbruik geen inloggegevens, onderbreek geen oproepen en deel geen inhoud zonder toestemming. Stuur alleen cadeauoproepen naar kinderen van wie de volwassenen ze welkom heten, en houd de berichten vriendelijk: geen grappen, beledigingen of persoonlijke informatie. Vermijd privé- of gevoelige informatie over uzelf of anderen."
+        },
+        {
+          "title": "Minuten en beschikbaarheid",
+          "body": "Alleen verbonden tijd gebruikt je minuten. Er gelden gespreks- en gebruikslimieten. Minuten blijven in deze browser en gaan niet mee als je cookies wist of van apparaat wisselt. Minutenpakketten zijn momenteel niet te koop. Gesprekken hebben microfoontoestemming en internettoegang nodig; netwerken, capaciteit van de dienst of onderhoud kunnen ze onderbreken."
+        },
+        {
+          "title": "Privacy en wijzigingen",
+          "body": "Ons privacybeleid legt uit hoe we met gegevens omgaan. Gelinkte websites hebben hun eigen beleid. We kunnen functies of deze voorwaarden wijzigen; de datum hierboven toont de laatste update. Stop met het gebruik van de dienst als je het er niet mee eens bent."
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "EEN BEETJE NOORDPOOLKENNIS",
+    "title": "Zo bel je de Kerstman online",
+    "intro": "Zie een door AI geanimeerde Kerstman terwijl je praat, tot 2 minuten. Je camera staat standaard uit. Tijdens het gesprek kun je een privébeeld van jezelf aanzetten; alleen jij ziet het.",
+    "howTitle": "Start een gesprek met de Kerstman in drie stappen",
+    "steps": [
+      {
+        "title": "Bereid een kleine verrassing voor",
+        "body": "Log in om de Kerstman te bellen of zijn oproep te beantwoorden. Voeg een voornaam of kerstwens toe als je wilt. Dat is optioneel."
+      },
+      {
+        "title": "Controleer samen het geluid",
+        "body": "Zoek een rustige plek en speel het testgeluid af voordat je belt. Sta de microfoon toe als daarom wordt gevraagd. De camera staat standaard uit; het optionele beeld van jezelf blijft op je apparaat."
+      },
+      {
+        "title": "Laat je kind hallo zeggen",
+        "body": "Blijf in de buurt terwijl je kind praat. Korte antwoorden zijn welkom, en het mag onderbreken. Je kunt het gesprek altijd dempen of beëindigen."
+      }
+    ],
+    "faqTitle": "Veelgestelde vragen over de Kerstman bellen",
+    "faq": [
+      {
+        "question": "Kan mijn kind in realtime met de Kerstman praten?",
+        "answer": "Het is een live gesprek met een AI-rollenspelfiguur, niet met een mens of de echte Kerstman. De figuren luisteren, antwoorden met een gegenereerde stem en kunnen fouten maken."
+      },
+      {
+        "question": "Kan ik de Kerstman gratis bellen?",
+        "answer": "Je browser krijgt bij het eerste gebruik 10 gratis welkomstminuten, met gebruikslimieten. Terugkeren naar de pagina vult je saldo niet aan. Extra minutenpakketten zijn momenteel niet te koop."
+      },
+      {
+        "question": "Heb ik het telefoonnummer van de Kerstman nodig?",
+        "answer": "Nee. Start hier een gesprek met de Kerstman in je browser, met je microfoon en internetverbinding. Deze website biedt geen telefoonnummer en voert geen gewone telefoongesprekken. De gebruikelijke kosten van je internetprovider kunnen gelden."
+      },
+      {
+        "question": "Is dit een video- of FaceTime-gesprek met de Kerstman?",
+        "answer": "Zie een door AI geanimeerde Kerstman terwijl je praat, tot 2 minuten. Je camera staat standaard uit. Tijdens het gesprek kun je een privébeeld van jezelf aanzetten; alleen jij ziet het."
+      },
+      {
+        "question": "Kan ik de Kerstman online bellen zonder een app te downloaden?",
+        "answer": "Ja. Open een cadeaulink van de Kerstman in een ondersteunde browser, log in en geef toegang tot de microfoon wanneer je opneemt. Je hebt internet nodig. De app installeren is niet verplicht."
+      },
+      {
+        "question": "Kan de Kerstman mijn kind bellen?",
+        "answer": "Ja, met een cadeaulink. Vul het formulier op de startpagina in, log in en verzend de link. Wanneer de volwassene van het kind het opent, ziet het kind een inkomend telefoontje van de Kerstman, neemt op en hoort een kort persoonlijk bericht. Deze website plaatst geen telefoongesprekken of plant geen gesprekken."
+      },
+      {
+        "question": "Hoe stuur ik een telefoontje van de Kerstman naar een kind?",
+        "answer": "Voer de voornaam van het kind in, de naam van de afzender en de relatie, één ding dat de Kerstman moet vermelden, en de gelegenheid. Log in met Google of via een per e-mail verzonden link en deel de link vervolgens met de volwassene van het kind. Elk cadeau bevat een kort persoonlijk bericht van de Kerstman en 3 minuten livechat die iedereen die de link opent, deelt. Je eerste cadeaulink is gratis. Help ons meer kinderen te bereiken door de groet die je van de Kerstman hebt gekregen op sociale media te delen. Vindt je kind het leuk om gefilmd te worden? Dan zien we graag de reactie bij het bekijken van de groet. Zet de hashtag #agora in beeld in de video zelf. Stuur ons de link naar je bericht. Voor elk nieuw bericht dat we goedkeuren, kun je 3 extra cadeaulinks maken."
+      },
+      {
+        "question": "Wat ziet het kind als het een cadeaulink opent?",
+        "answer": "Log in om de Kerstman te bellen of zijn oproep te beantwoorden. Een inkomend telefoontje van de Kerstman. Na het beantwoorden zegt de Kerstman hun naam, vermeldt wie de oproep heeft verzonden en deelt een kort bericht. Het kind kan dan met een AI-kerstman praten in de cadeautaal als er stem beschikbaar is. De afzender ziet of het cadeau is geopend, de begroeting is beluisterd of er is gebeld, nooit het gesprek van het kind."
+      },
+      {
+        "question": "Hoe lang duurt een gesprek met de Kerstman?",
+        "answer": "Zie een door AI geanimeerde Kerstman terwijl je praat, tot 2 minuten. Je camera staat standaard uit. Tijdens het gesprek kun je een privébeeld van jezelf aanzetten; alleen jij ziet het. Minuten tellen pas vanaf de verbinding."
+      },
+      {
+        "question": "Kan ik een gesprek met de Kerstman persoonlijk maken?",
+        "answer": "Ja. Optionele voornamen, leeftijden, wensen en goede daden kunnen het gesprek persoonlijk maken. Je kunt ook bellen zonder iets toe te voegen. Deel geen gevoelige informatie."
+      },
+      {
+        "question": "In welke talen kan ik met de Kerstman praten?",
+        "answer": "Gesprekken zijn voorlopig in het Engels."
+      },
+      {
+        "question": "Worden gesprekken met de Kerstman opgenomen?",
+        "answer": "Deze applicatie slaat geen audio-opnames of volledige transcripties op in je account. Live audio en gesprekstekst worden verwerkt door communicatie- en AI-diensten. Het privacybeleid beschrijft browseropslag, gespreksgegevens en verwerking."
+      },
+      {
+        "question": "Waarom werkt mijn gesprek met de Kerstman niet?",
+        "answer": "Controleer de microfoontoestemming, je geluidsuitvoer en je internetverbinding. Het voorbereidingspaneel toont je beschikbare minuten en je dagelijkse gesprekslimiet. Loopt er al een gesprek, beëindig het dan voordat je het opnieuw probeert. Gebruik de actie in de foutmelding; bij een daglimiet moet je mogelijk wachten tot het aangegeven resettijdstip."
+      },
+      {
+        "question": "Kan ik mijn minuten op een ander apparaat of offline gebruiken?",
+        "answer": "Spraakgesprekken hebben een internetverbinding nodig. De geïnstalleerde app kan een offline hulppagina tonen, maar kan offline niet bellen. Het minutensaldo hoort bij de sessie van deze browser en gaat niet automatisch over naar andere apparaten."
+      }
+    ],
+    "helpTitle": "Hulp bij je gesprek met de Kerstman",
+    "helpBody": "Is je microfoon geblokkeerd? Sta toegang toe in de site-instellingen van je browser en probeer het opnieuw. Controleer je internetverbinding, sluit dubbele actieve gesprekken en gebruik een koptelefoon als je echo hoort.",
+    "contact": "Neem contact op",
+    "learnMore": "Zo werkt het & veelgestelde vragen",
+    "shortFaq": "Vragen over de Kerstman bellen",
+    "allQuestions": "Lees de belgids en alle veelgestelde vragen",
+    "backToCalls": "Bel de Kerstman online"
+  },
+  "offline": {
+    "title": "De Noordpool is even buiten bereik.",
+    "description": "Je lijkt offline te zijn. Maak verbinding met internet om een spraakgesprek te starten of de site opnieuw te laden.",
+    "privacy": "Je gesprekken, profielgegevens en minutensaldo worden niet in de offline cache opgeslagen.",
+    "retry": "Opnieuw proberen",
+    "pageTitle": "Offline — Call Santa Claus",
+    "home": "Terug naar de Noordpool",
+    "online": "Je apparaat is weer online. Probeer het opnieuw wanneer je klaar bent."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "OPEN SOURCE",
+    "title": "Open source op Agora Recipes",
+    "body": "Zelf zoiets maken? Ontdek open-sourcevoorbeelden en stapsgewijze handleidingen op Agora Recipes om een kerstspraakspeeltje voor vrienden en kinderen te bouwen en te publiceren.",
+    "cta": "Bouw je eigen",
+    "newTab": "Opent in een nieuw tabblad.",
+    "headerLabel": "Open source op <brand/> Recipes",
+    "capacityBody": "Dit project is open source. Bouw je eigen app om de Kerstman te bellen met Agora Recipes.",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "Met liefde vanaf de Noordpool."
+  },
+  "feedback": {
+    "notifications": "Meldingen",
+    "dismiss": "Melding sluiten",
+    "offlineTitle": "Je bent offline",
+    "offlineBody": "Gesprekken hebben een internetverbinding nodig. Maak opnieuw verbinding en probeer het nog eens.",
+    "onlineTitle": "Je bent weer online",
+    "onlineBody": "Je verbinding is hersteld. Je kunt je gesprek opnieuw proberen.",
+    "actionFailed": "Dat lukte niet",
+    "checkDetails": "Controleer je gegevens",
+    "settingsSaved": "Instellingen opgeslagen",
+    "dataCleared": "Je gegevens zijn gewist",
+    "accountFailed": "We konden je gesprekssaldo niet laden",
+    "progressNotSaved": "De voortgang is niet opgeslagen",
+    "dailyLimitTitle": "De gesprekken van vandaag zijn op",
+    "resetsAt": "Weer beschikbaar: {{time}}.",
+    "callsRemaining_one": "Daglimiet: nog {{count}} gesprek. Je hebt ook beschikbare minuten nodig.",
+    "callsRemaining_other": "Daglimiet: nog {{count}} gesprekken. Je hebt ook beschikbare minuten nodig.",
+    "networkRemaining_one": "Limiet voor gedeeld netwerk: vandaag nog {{count}} gesprek. Je hebt ook beschikbare minuten nodig.",
+    "networkRemaining_other": "Limiet voor gedeeld netwerk: vandaag nog {{count}} gesprekken. Je hebt ook beschikbare minuten nodig.",
+    "callFailed": "Je gesprek kon niet doorgaan",
+    "tryAgainHint": "Je kunt het opnieuw proberen nadat je je verbinding hebt gecontroleerd.",
+    "noRetryHint": "Bekijk Minuten voor je resterende gesprekstijd.",
+    "audioNeedsTap": "Tik om je figuur te horen",
+    "audioNeedsTapBody": "Je browser heeft het afspelen van audio gepauzeerd. Gebruik de knop om audio af te spelen in je gesprek.",
+    "interruptFailed": "We konden het antwoord niet stoppen",
+    "micFailed": "Je microfoon kon niet worden gewijzigd",
+    "settlementPending": "Je minuten worden nog bijgewerkt",
+    "checkingAvailability": "Beschikbaarheid van gesprekken controleren…",
+    "preparingCall": "Je gesprek wordt voorbereid…",
+    "callDownloadFailed": "We konden je gesprek niet voorbereiden. Controleer je verbinding en laad de pagina opnieuw.",
+    "reloadPage": "Pagina opnieuw laden",
+    "dailyPolicy": "Tot 12 verbonden gesprekken per browser per dag. Er geldt ook een limiet per gedeeld netwerk. Mislukte verbindingen tellen niet als gesprek.",
+    "videoCapacityTitle": "De videolijn van de Kerstman is vol"
+  },
+  "preparation": {
+    "personalize": "Naam of wens toevoegen (optioneel)",
+    "scope": "Kies wie meedoet, of voeg een naam en een wens toe. Deze wijzigingen gelden alleen voor dit gesprek; je opgeslagen instellingen blijven hetzelfde.",
+    "who": "Wie doet mee aan dit gesprek?",
+    "nameHint": "Voeg een voornaam toe, of verwijder deze persoon om zonder diens gegevens te bellen.",
+    "selected_zero": "Geen namen gekozen — je kunt gewoon zo bellen.",
+    "selected_one": "1 persoon gekozen voor dit gesprek.",
+    "selected_other": "{{count}} personen gekozen voor dit gesprek.",
+    "tips": "Tips voor het gesprek"
+  },
+  "video": {
+    "choose": "Soort gesprek",
+    "voiceShort": "Spraak",
+    "videoShort": "Video",
+    "voice": "Spraakgesprek",
+    "video": "Videogesprek",
+    "start": "Videogesprek starten",
+    "disclosure": "AI-Kerstman · live geanimeerde video",
+    "explanation": "Zie een door AI geanimeerde Kerstman terwijl je praat, tot 2 minuten. Je camera staat standaard uit. Tijdens het gesprek kun je een privébeeld van jezelf aanzetten; alleen jij ziet het.",
+    "pictureUnavailable": "Het beeld van de Kerstman komt niet door.",
+    "unavailable": "Het beeld van de Kerstman komt niet door. Opnieuw proberen",
+    "localPreview": "Je privé-camerabeeld",
+    "cameraOn": "Camera aan",
+    "cameraOff": "Camera uit",
+    "cameraWaiting": "Openen…",
+    "onlyYou": "Alleen op je apparaat",
+    "cameraError": "Camera niet beschikbaar. Sta cameratoegang toe in je browser om het opnieuw te proberen. Je kunt gewoon doorpraten.",
+    "focusSanta": "Inzoomen op de Kerstman",
+    "fullScene": "Hele scène tonen",
+    "preflightDisclosure": "AI-video · Microfoon vereist · Camera standaard uit"
+  },
+  "pwa": {
+    "title": "Een beetje dichter bij de Noordpool",
+    "description": "Zet Call Santa op je beginscherm. Open het met één tik en geniet van een volledig app-venster.",
+    "install": "Zet op beginscherm",
+    "installedTitle": "Je Noordpool-app is klaar",
+    "installedDescription": "Open Call Santa vanaf je beginscherm. Gesprekken hebben een internetverbinding nodig.",
+    "close": "Installatiegids sluiten",
+    "done": "Begrepen",
+    "offline": "Je bent offline. Gesprekken hebben een internetverbinding nodig.",
+    "updateTitle": "Er staat een nieuwe versie van Call Santa klaar.",
+    "updateAfterCall": "De app wordt na je gesprek bijgewerkt.",
+    "updateAfterSave": "De app wordt bijgewerkt zodra je je wijzigingen hebt opgeslagen.",
+    "browserNote": "Zie je geen installatieoptie? Open deze website dan in Safari op iPhone of in Chrome op Android. Installeren is optioneel; je kunt de website gewoon blijven gebruiken.",
+    "balanceNote": "Gesprekken hebben nog steeds internet nodig. Installeren voegt geen minuten toe. Sommige browsers houden het saldo en de instellingen van de geïnstalleerde app gescheiden van de website.",
+    "steps": {
+      "ios": [
+        "Open het deelmenu van de browser.",
+        "Kies Zet op beginscherm. Zet Open als webapp aan als dat wordt getoond.",
+        "Tik op Voeg toe en open Call Santa vanaf je beginscherm."
+      ],
+      "android": [
+        "Open het menu van je browser.",
+        "Kies App installeren of Toevoegen aan startscherm en volg de instructies.",
+        "Open Call Santa vanaf je startscherm."
+      ],
+      "desktop": [
+        "Zoek naar Installeren in de adresbalk of het menu van de browser.",
+        "Kies Installeren en volg de instructies van de browser.",
+        "Open Call Santa vanuit je apps. Heeft je browser geen installatieoptie, blijf deze website dan gewoon gebruiken."
+      ]
+    },
+    "later": "Later",
+    "installUnavailable": "Je browser kon de installatie niet openen. Je kunt de stappen hieronder volgen."
+  },
+  "seo": {
+    "home": {
+      "title": "Videobel gratis met de kerstman · Een telefoontje van de kerstman cadeau doen",
+      "description": "Deel het met de volwassene van het kind via een bericht of WhatsApp. Het kind antwoordt, hoort de Kerstman zijn naam zeggen en kan vervolgens live chatten.",
+      "shareTitle": "Geef een videogesprek met de Kerstman cadeau",
+      "shareImageTitle": "Videobellen met de Kerstman",
+      "shareImageCta": "Geef een gesprek cadeau",
+      "shareDescription": "Deel een cadeaulink. De Kerstman begroet je kind bij naam, vertelt wie de verrassing stuurde en praat live met je kind."
+    },
+    "how": {
+      "title": "Zo bel je de Kerstman online — Gratis minuten en FAQ",
+      "description": "Zie een door AI geanimeerde Kerstman terwijl je praat, tot 2 minuten. Je camera staat standaard uit. Tijdens het gesprek kun je een privébeeld van jezelf aanzetten; alleen jij ziet het."
+    },
+    "minutes": {
+      "title": "Je belminuten — Call Santa Claus",
+      "description": "Bekijk de resterende beltijd van deze browser en je recente kerstgesprekken. Minuten kopen kan nog niet."
+    },
+    "privacy": {
+      "title": "Privacybeleid — Call Santa Claus",
+      "description": "Hoe Call Santa Claus omgaat met gespreksaudio, optionele gegevens over kinderen, browseropslag, statistieken en het verwijderen van gegevens."
+    },
+    "terms": {
+      "title": "Gebruiksvoorwaarden — Call Santa Claus",
+      "description": "Voorwaarden van Call Santa Claus: AI-gesprekken, redelijk gebruik, belminuten, beschikbaarheid van de dienst en privacy."
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "Er wacht een telefoontje van de Kerstman - Bel de Kerstman",
+      "description": "Iemand heeft een telefoontje van de Kerstman voorbereid. Open het wanneer het kind klaar is om de Kerstman hallo te horen zeggen.",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "Plak de link naar je openbare bericht op Facebook, Instagram, YouTube, TikTok of een ander sociaal platform.",
+      "morePlatforms": "Meer voorbeelden van platforms",
+      "url": "Link naar bericht",
+      "submit": "Ter beoordeling versturen",
+      "submitting": "Bezig met versturen…",
+      "pending": "Je bericht wordt beoordeeld",
+      "sent": "Zodra we je bericht hebben bekeken, sturen we de uitslag naar het e-mailadres van je account.",
+      "invalid": "Voer een geldige HTTPS-link naar je bericht in.",
+      "title": "Je eerste cadeaulink is gratis.",
+      "reward": "Stuur ons de link naar je bericht. Voor elk nieuw bericht dat we goedkeuren, kun je 3 extra cadeaulinks maken.",
+      "instructions": "Help ons meer kinderen te bereiken door de groet die je van de Kerstman hebt gekregen op sociale media te delen. Vindt je kind het leuk om gefilmd te worden? Dan zien we graag de reactie bij het bekijken van de groet. Zet de hashtag #agora in beeld in de video zelf."
+    },
+    "home": {
+      "title": "Verras je kind met een<lineBreak/><emphasis>gratis videogesprek met de Kerstman.</emphasis>",
+      "mobileIntro": "De Kerstman begroet je kind bij naam.",
+      "body": "Deel het met de volwassene van het kind via een bericht of WhatsApp. Het kind antwoordt, hoort de Kerstman zijn naam zeggen en kan vervolgens live chatten.",
+      "callNow": "Bel nu gratis met de Kerstman",
+      "sendCta": "Een telefoontje van de kerstman cadeau doen",
+      "disclosure": "AI Santa · 10 gratis welkomstminuten · Er zijn limieten van toepassing",
+      "stepsLabel": "Hoe een telefoontje van de Kerstman werkt",
+      "steps": [
+        {
+          "title": "Vertel de Kerstman een beetje",
+          "body": "De voornaam van het kind, van wie deze afkomstig is, en één ding om te vermelden."
+        },
+        {
+          "title": "Stuur de link",
+          "body": "Deel het met de volwassene van het kind via een bericht of WhatsApp."
+        },
+        {
+          "title": "De kerstman roept",
+          "body": "Het kind antwoordt, hoort de Kerstman zijn naam zeggen en kan vervolgens live chatten."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "EEN CADEAU VAN DE NOORDPOOL",
+      "title": "Een telefoontje van de kerstman cadeau doen",
+      "intro": "De Kerstman zegt de naam van het kind, vermeldt jou en voegt een klein berichtje toe. U krijgt een link die u naar de volwassene van het kind kunt sturen.",
+      "name": "Voornaam van het kind",
+      "namePlaceholder": "Lelie",
+      "from": "Naam of bijnaam van de afzender",
+      "fromPlaceholder": "Oma mei",
+      "topic": "Waarover mag de kerstman vertellen?",
+      "topics": {
+        "wish": "Hun kerstwens",
+        "proud": "Iets wat ze goed deden",
+        "cheer": "Enige bemoediging"
+      },
+      "detail": {
+        "wish": "Wat ze wensen",
+        "proud": "Wat ze deden",
+        "cheer": "Jouw woorden voor hen"
+      },
+      "detailPlaceholder": {
+        "wish": "een rode fiets",
+        "proud": "thuis helpen",
+        "cheer": "Wij geloven in jou!"
+      },
+      "occasion": "Gelegenheid",
+      "occasions": {
+        "christmas": "Kerstmis",
+        "birthday": "Verjaardag",
+        "hello": "Gewoon om hallo te zeggen"
+      },
+      "language": "Taal",
+      "languageHint": "Kies de taal voor de begroeting en de live oproep van het cadeau.",
+      "rules": "De Kerstman leest deze woorden hardop voor aan een kind, dus houd ze vriendelijk. Geen links, telefoonnummers of adressen.",
+      "preview": "Bekijk een voorbeeld van de woorden van de Kerstman",
+      "previewNote": "Als er geen audio beschikbaar is, kan het kind dit bericht lezen.",
+      "create": "Maak de koppeling",
+      "creating": "Het inpakken…",
+      "signInTitle": "Meld u aan om uw cadeau te verzenden",
+      "signInBody": "De Kerstman wil alleen weten wie dit cadeau stuurt. Het is gratis en je formulier blijft ingevuld.",
+      "signInGoogle": "Doorgaan met Google",
+      "signInUnavailable": "Inloggen is momenteel niet beschikbaar. Probeer het later opnieuw.",
+      "signingIn": "Google openen...",
+      "signedInAs": "Aangemeld als {{email}}",
+      "signOut": "Meld u af",
+      "freeAllowance": "Je eerste cadeaulink is gratis.",
+      "allowance": "Beschikbare cadeaulinks · {{remaining}}",
+      "cancel": "Niet nu",
+      "email": "Je e-mailadres",
+      "emailSent": "We hebben een inloglink gestuurd naar {{email}}. Hij werkt één keer, 15 minuten lang.",
+      "relation": "Relatie met het kind",
+      "relationPlaceholder": "Grootmoeder",
+      "bengaliHint": "De Bengaalse groet is geschreven. Het optionele livegesprek is in het Engels.",
+      "storageNeeded": "Sta browseropslag toe om het formulier tijdens het aanmelden te bewaren.",
+      "stepFor": "Voor wie?",
+      "stepFrom": "Van wie?",
+      "stepMessage": "Wat moet de Kerstman zeggen?",
+      "relations": {
+        "grandma": "Oma",
+        "grandpa": "Opa",
+        "mom": "Mama",
+        "dad": "Papa",
+        "aunt": "Tante",
+        "uncle": "Oom",
+        "other": "Anders"
+      },
+      "relationCustom": "Relatie, in je eigen woorden",
+      "more": "Meer opties",
+      "previewTitle": "De Kerstman zegt",
+      "previewSample": "Voorbeeldnamen tot je die van jou invult.",
+      "submitNote": "Gratis. Je logt in voordat de link wordt gemaakt; het formulier blijft ingevuld.",
+      "emailPlaceholder": "jij@voorbeeld.nl",
+      "emailSentTitle": "Kijk in je inbox",
+      "resendIn": "Opnieuw sturen over {{seconds}} s",
+      "resend": "Link opnieuw sturen",
+      "changeEmail": "Ander e-mailadres gebruiken",
+      "orEmail": "Of ga verder met e-mail",
+      "emailSend": "Link sturen",
+      "sending": "Versturen…",
+      "emailRequired": "Vul eerst je e-mailadres in.",
+      "signInFinePrint": "Na het inloggen ontvang je eenmalig een welkomstmail.",
+      "googleCancelled": "Inloggen met Google is niet afgerond. Probeer het opnieuw of gebruik je e-mail."
+    },
+    "ready": {
+      "title": "Je cadeaulink is klaar",
+      "copy": "Kopieer link",
+      "copied": "Link gekopieerd",
+      "linkLabel": "Cadeaulink",
+      "open": "Bekijk de video van de Kerstman",
+      "another": "Stuur er nog een",
+      "voiceLater": "De stem van de Kerstman is momenteel niet beschikbaar, dus het kind zal de geschreven boodschap van de Kerstman zien.",
+      "liveUnavailable": "De livechat voor cadeaus is voor vandaag vol. Het kind krijgt nog steeds de boodschap van de Kerstman.",
+      "sendTo": "Stuur hem naar de ouder van {{name}}",
+      "previewCaption": "Wat zij zien",
+      "shareNative": "Delen…",
+      "sendWith": "Versturen met",
+      "orChooseApp": "Of kies een app",
+      "moreApps": "Meer apps",
+      "fewerApps": "Minder apps",
+      "qrLabel": "QR-code van de cadeaulink voor {{app}}",
+      "qrTitle": "Scan met {{app}}",
+      "qrBody": "Open {{app}}, scan deze code en stuur de pagina door in een chat.",
+      "copyMessage": "Bericht en link kopiëren",
+      "copiedFor": "Bericht en link gekopieerd. Plak ze in {{app}}.",
+      "openApp": "{{app}} openen",
+      "message": "Bericht",
+      "editMessage": "Bewerken",
+      "resetMessage": "Herstellen",
+      "messageHint": "De link komt aan het eind.",
+      "worksUntil": "Geldig tot {{date}}",
+      "liveIncluded": "{{minutes}} min live praten inbegrepen",
+      "stored": "We bewaren de namen tot dan. Je kunt ze altijd verwijderen."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, de Kerstman heeft een groet speciaal voor jou! Open het videogesprek en luister maar. Liefs, {{sender}}",
+      "emailSubject": "Een groet van de Kerstman voor {{name}}",
+      "emailTips": "Open de link met het geluid aan en log in om op te nemen.",
+      "emailSignoff": "Liefs,\n{{sender}}",
+      "ogTitle": "Een groet van de Kerstman voor {{name}}",
+      "ogDescription": "Open het videogesprek en luister naar zijn groet.",
+      "imageEyebrow": "Inkomende oproep",
+      "imageTitle": "{{recipient}}, de Kerstman belt!",
+      "imageCta": "Tik om op te nemen",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "Berichten",
+        "email": "E-mail"
+      }
+    },
+    "mine": {
+      "details": "Details bekijken",
+      "title": "Je Kerstman belt",
+      "empty": "Geschenken die u verzendt, worden hier weergegeven.",
+      "unnamed": "Kerstman oproep",
+      "forName": "Voor {{name}}",
+      "sent": "{{date}} verzonden",
+      "opened": "Geopend",
+      "played": "Bericht gehoord",
+      "called": "Live gechat",
+      "waiting": "Nog niet geopend",
+      "expired": "Verlopen",
+      "minutesLeft": "{{time}} livechat links",
+      "storedNames": "Namen en berichten worden verwijderd als de link verloopt. Verwijder een cadeau om ze eerder te wissen.",
+      "deleted": "Cadeau verwijderd. De link werkt niet meer.",
+      "deleteFailed": "Verwijderen is niet gelukt. Probeer het opnieuw.",
+      "delete": "Verwijderen",
+      "deleteFor": "Cadeau voor {{name}} verwijderen",
+      "deleteConfirm": "Dit cadeau verwijderen? De link werkt dan niet meer."
+    },
+    "blessing": {
+      "listenRecording": "Luister naar de opname",
+      "audioPlay": "Opname afspelen",
+      "audioPause": "Opname pauzeren",
+      "audioProgress": "Afspeelpositie",
+      "shareLink": "Deel deze link",
+      "prompt": "Deel de kerstwens met iemand van wie je houdt en schrijf er zelf iets bij.",
+      "saveVideo": "Video downloaden",
+      "uploadVideo": "Upload de gedownloade video naar {{app}}.",
+      "callAgain": "Opnieuw met de Kerstman praten",
+      "shareTitle": "De Kerstman wenste mij fijne kerstdagen!",
+      "shareDescription": "Verras iemand die je liefhebt met een persoonlijk videogesprek met de Kerstman.",
+      "shareCta": "Stuur een kerstgesprek",
+      "message": "Ik wens je een kerst vol gelach, warme knuffels en een beetje magie van de Noordpool.",
+      "signature": "Liefs, de Kerstman",
+      "exchange": "Je hebt al met de Kerstman gepraat!",
+      "greeting": "Een herinnering aan de speciale groet van de Kerstman.",
+      "gift": "De Kerstman heeft een speciale kerstwens voor je achtergelaten.",
+      "save": "Afbeelding opslaan",
+      "share": "Kerstwens delen",
+      "copied": "Gekopieerd. Je kunt de wens in een bericht plakken.",
+      "saveFailed": "De afbeelding kon niet worden opgeslagen. Probeer het opnieuw.",
+      "shareFailed": "Delen is mislukt. Je kunt de afbeelding opslaan.",
+      "videoPending": "De video van de Kerstman wordt voorbereid…",
+      "videoUnavailable": "De video van de Kerstman is nu niet beschikbaar.",
+      "videoShareFailed": "Delen is mislukt. Je kunt de video downloaden.",
+      "videoReady": "De video van de Kerstman is klaar."
+    },
+    "receive": {
+      "loading": "Je oproep van de Kerstman openen...",
+      "waitingTitle": "{{from}} heeft een telefoontje van de Kerstman voorbereid voor {{name}}",
+      "waitingBody": "Houd de {{name}} gereed en zet het geluid harder. Wanneer je op de knop tikt, begint de oproep van de Kerstman te rinkelen.",
+      "ring": "Laat de Kerstman bellen",
+      "incoming": "Kerstman",
+      "incomingStatus": "belt {{name}}…",
+      "incomingFrom": "Een geschenk van {{from}}",
+      "answer": "Opnemen",
+      "decline": "Niet nu",
+      "preparing": "De Kerstman haalt…",
+      "playing": "De kerstman is aan het praten",
+      "replay": "Hoor het nog eens",
+      "showText": "Lees de woorden van de Kerstman",
+      "textOnly": "De stem van de Kerstman kan momenteel niet spelen. Hier is zijn bericht:",
+      "talkLive": "Praat live met de Kerstman",
+      "talkLiveIncluded": "Bij dit cadeau zijn {{time}} livechat inbegrepen.",
+      "talkLiveOwn": "De live minuten van dit cadeau zijn opgebruikt. De chat maakt gebruik van de gratis minuten van deze browser.",
+      "liveCapacity": "De livechat voor cadeaus is vandaag vol. Probeer het morgen opnieuw of bel de Kerstman met de gratis minuten van deze browser.",
+      "endTitle": "Vrolijk kerstfeest, {{name}}!",
+      "endBody": "Wat zou je hierna willen doen?",
+      "thank": "Vertel {{from}} dat {{name}} het heeft",
+      "thankText": "{{name}} kreeg telefoontje van de Kerstman! Bedankt, {{from}} 🎅",
+      "thankCopied": "Bericht gekopieerd. Plak het in {{from}}.",
+      "sendAnother": "Stuur een kerstmanoproep naar een ander kind",
+      "callSanta": "Bel de Kerstman met uw gratis minuten",
+      "invalidTitle": "Deze kerstman-oproeplink werkt niet",
+      "invalidBody": "Mogelijk ontbreekt een deel van de link. Vraag de afzender om het nogmaals te delen, of bel zelf de Kerstman.",
+      "expiredTitle": "Deze kerstoproep is verlopen",
+      "expiredBody": "Vraag de afzender om een nieuwe link, of bel zelf de Kerstman.",
+      "removedTitle": "Dit telefoontje van de Kerstman is verwijderd",
+      "removedBody": "De afzender heeft deze link verwijderd. Vraag om een nieuwe of bel zelf de Kerstman.",
+      "limitedBody": "Vanaf dit netwerk zijn te veel links geopend. Wacht een minuut en open hem opnieuw."
+    },
+    "script": {
+      "hello": "Ho ho ho! Hallo, {{name}}! Het is de Kerstman, die helemaal vanaf de Noordpool belt.",
+      "from": "{{from}} heeft mij gevraagd u een heel bijzonder telefoontje te geven.",
+      "senderWithRelation": "{{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "Het is bijna Kerstmis en de elfen zijn druk bezig in de werkplaats.",
+        "birthday": "En ik hoor dat het je verjaardag is! Gelukkige verjaardag namens iedereen op de Noordpool.",
+        "hello": "Ik wilde je alleen maar hartelijk begroeten vanaf de besneeuwde Noordpool."
+      },
+      "topic": {
+        "wish": "{{from}} vertelt me ​​dat je een speciale kerstwens hebt. Ik vind het leuk om kinderwensen te horen!",
+        "wishDetail": "{{from}} vertelt me ​​dat je een {{detail}} wenst. Wat een prachtige wens om over te dromen!",
+        "proud": "{{from}} is dit jaar zo trots op je, en ik ook.",
+        "proudDetail": "{{from}} is zo trots op je voor {{detail}}. Dat deed de elfen juichen!",
+        "cheer": "{{from}} wil dat je weet hoeveel er van je gehouden wordt.",
+        "cheerDetail": "{{from}} vroeg mij u dit te vertellen: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Blijf geweldig, {{name}}. Vrolijk Kerstfeest!",
+        "birthday": "Heb een magische verjaardag, {{name}}. Ho ho ho!",
+        "hello": "Blijf stralen, {{name}}. Ho ho ho!"
+      }
+    },
+    "account": {
+      "title": "Afzenderaccount voor cadeaus",
+      "body": "Log in om de Kerstman te bellen of zijn oproep te beantwoorden. We bewaren je e-mailadres en per cadeau wat je hebt ingevuld (de voornaam van het kind, je naam en relatie, het onderwerp, het korte bericht, de gelegenheid en de taal) en de status (geopend, bericht gehoord, live gepraat). De cadeaugegevens worden verwijderd als de link verloopt, 30 dagen na het maken, of zodra je het cadeau verwijdert. Als je je account verwijdert, wordt alles verwijderd. Inlogmails worden via Resend verstuurd.",
+      "notSignedIn": "Log in om de Kerstman te bellen of zijn oproep te beantwoorden.",
+      "signedInAs": "Aangemeld als {{email}}",
+      "signOut": "Meld u af",
+      "delete": "Account verwijderen",
+      "deleteConfirm": "Uw account, cadeaus en hun links verwijderen?",
+      "deleted": "Uw account is verwijderd.",
+      "deleteFailed": "We konden je account niet verwijderen. Probeer het opnieuw."
+    },
+    "errors": {
+      "invalid": "Er klopt iets niet in dit geschenk. Controleer het en probeer het opnieuw.",
+      "required": "Vul dit alstublieft in.",
+      "length": "Houd dit aan {{max}}-tekens.",
+      "characters": "Gebruik alleen letters, zoals een voornaam.",
+      "link": "Links zijn hier niet toegestaan.",
+      "contact": "Laat telefoonnummers, e-mailadressen en gebruikersnamen achterwege.",
+      "blocked": "Dat kan Sinterklaas niet zeggen. Schrijf alstublieft iets vriendelijks.",
+      "tooMany": "Momenteel te veel aanvragen. Probeer het later opnieuw.",
+      "accountLimit": "Mijn bericht insturen",
+      "accountSeason": "Je hebt al je kerstoproepen voor dit seizoen verzonden.",
+      "accountDay": "Je hebt de Kerstman-oproepen van vandaag verzonden. Morgen kun je meer sturen.",
+      "signIn": "Log in om een ​​Sinterklaasoproep te sturen.",
+      "voiceUnavailable": "De stem van de Kerstman is momenteel niet beschikbaar.",
+      "expired": "Deze kerstman-oproeplink is verlopen.",
+      "removed": "Deze kerstoproep is niet langer beschikbaar.",
+      "liveCapacity": "De livechat voor cadeaus is vandaag vol.",
+      "liveBusy": "Iemand praat al met de Kerstman over dit cadeau. Probeer het over een paar minuten opnieuw.",
+      "email": "Voer een geldig e-mailadres in."
+    },
+    "welcomeEmail": {
+      "subject": "Welkom bij Call Santa Claus",
+      "title": "Een kerstgroet voor jouw gezin",
+      "body": "Je eerste cadeaulink is gratis. Vul de voornaam van het kind in en iets wat de kerstman mag noemen. Stuur de link naar de ouder of verzorger, zodat ze de groet samen kunnen openen wanneer het uitkomt."
+    },
+    "email": {
+      "subject": "Uw inloglink voor Bel de Kerstman",
+      "heading": "Uw inloglink voor Bel de Kerstman",
+      "body": "Tik op de knop om in te loggen. De link werkt eenmalig en verloopt over {{minutes}} minuten.",
+      "button": "Log in",
+      "ignore": "Als u hier niet om heeft gevraagd, kunt u deze e-mail negeren."
+    }
+  }
+}

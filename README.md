@@ -4,21 +4,22 @@
 
 [![Agora Conversational AI](https://img.shields.io/badge/Agora-Conversational%20AI-00B4E5)](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 
-Make a video call with a Spatius Santa avatar and hear him respond in real time with Agora Conversational AI.
+Send a personalized Santa video call. The sender signs in and creates a gift link. The recipient can answer without an account and revisit the blessing afterward. Agora Conversational AI handles the conversation, ElevenLabs provides the voice, and Spatius renders Santa.
 
-[Try the app](https://callsantaclaus.app) · [Explore Agora Recipes](https://recipes.agora.io/recipes/call-santa-claus?utm_source=santa-readme) · [Call lifecycle guide](docs/ai/RECIPE.md)
+[Try the hosted app](https://callsanta.agora.io/) · [Explore Agora Recipes](https://recipes.agora.io/recipes/call-santa-claus?utm_source=santa-readme) · [Call lifecycle guide](docs/ai/RECIPE.md)
 
-<p align="center"><img src="docs/images/call-santa-claus.png" alt="Spatius Santa in a live video call with mute and hang-up controls" width="300" /></p>
+<p align="center"><img src="docs/images/call-santa-claus.png" alt="Spatius Santa in a live video call" width="300" /></p>
 
 ## 1. Set up your accounts
 
-1. Start at the [Agora website](https://www.agora.io/en/?utm_source=santa-readme), then open [Agora Console](https://console.agora.io/?utm_source=santa-readme). Create or select a project with Conversational AI enabled and go to **Home → Manage credentials**. Copy the **App ID** and **Primary certificate**. The example uses Agora-managed Deepgram and OpenAI, so you can use those models without separate Deepgram or OpenAI API keys. Model availability depends on your Agora project. [Project credentials](https://docs.agora.io/en/introduction/console-setup?utm_source=santa-readme) · [Managed mode](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
-2. Create an [ElevenLabs API key](https://elevenlabs.io/app/developers/api-keys) with text-to-speech access and copy the ID of a voice your account can use from the [voice library](https://elevenlabs.io/app/voice-library). Start with Santa's voice. Each additional character needs its own voice setting.
-3. In Spatius Studio, copy the avatar’s ID from **Avatar Library**. Get your App ID and API key from **Apps → Developer → API Key**. [Spatius setup](https://docs.spatius.ai/agora-convoai/convo-ai-agent)
+- In [Agora Console](https://console.agora.io/), create a Conversational AI project and copy its App ID and primary App Certificate. This sample uses Agora-managed speech recognition and language models.
+- Get an [ElevenLabs text-to-speech key](https://elevenlabs.io/app/developers/api-keys) and the ID of a voice available to your account.
+- In [Spatius Studio](https://docs.spatius.ai/agora-convoai/convo-ai-agent), copy the avatar ID from Avatar Library and the App ID and API key from your application.
+- For sender sign-in, configure Google OAuth, Resend email magic links, or both. Add `http://127.0.0.1:5178/api/auth/callback/google` to the Google OAuth client's authorized redirect URIs. For Resend, set `EMAIL_FROM` to an address on a domain verified in your account.
 
 ## 2. Run a video call locally
 
-Use Node.js 22.12 or later in the Node.js 22 series and npm.
+Use Node.js 22.12 or later in the Node.js 22 series.
 
 ```sh
 git clone https://github.com/zicojiao/call-santa-claus.git
@@ -26,37 +27,18 @@ cd call-santa-claus
 npm ci
 cp .env.example .dev.vars
 openssl rand -hex 32
-```
-
-Fill in `.dev.vars` with your provider values. Use the generated random value for `SESSION_SECRET` and keep this file out of Git.
-
-```dotenv
-AGORA_APP_ID="your-agora-app-id"
-AGORA_APP_CERTIFICATE="your-agora-app-certificate"
-SESSION_SECRET="your-generated-random-value"
-ELEVENLABS_API_KEY="your-elevenlabs-api-key"
-SANTA_VOICE_ID="your-santa-voice-id"
-SPATIUS_APP_ID="your-spatius-app-id"
-SPATIUS_AVATAR_ID="your-spatius-avatar-id"
-SPATIUS_API_KEY="your-spatius-api-key"
-SANTA_VIDEO_ENABLED="true"
-```
-
-```sh
+openssl rand -hex 32
+npm run db:local
 npm run dev
 ```
 
-Open [http://127.0.0.1:5178](http://127.0.0.1:5178), open **Santa**, choose **Video** and click **Start video call**. Allow microphone access, then say “I’d like a train for Christmas.” Check that Santa replies and the avatar moves as he speaks.
+Fill the values in `.dev.vars` before starting the server. Use distinct random values for `SESSION_SECRET` and `BETTER_AUTH_SECRET`. Local Wrangler creates the D1, R2 and Durable Object state.
 
-Agora RTC carries 24 kHz ElevenLabs audio and Spatius motion data. AvatarKit renders the avatar in your browser. The screenshot shows the hosted Santa. Your instance uses the avatar you select with `SPATIUS_AVATAR_ID`. [Spatius integration guide](https://docs.spatius.ai/agora-convoai/client)
+Open [the local app](http://127.0.0.1:5178/), complete the gift form and sign in. Create a gift and open its link in a second browser context to try the recipient flow. Allow microphone access to answer. Hang up to see the blessing card.
 
-## Where to change things
+## Deploy
 
-- [Agent setup](src/server/agora.ts) wires speech recognition, the language model and voice synthesis together. Change Santa's role in [character-conversation.ts](src/server/character-conversation.ts) or set `SANTA_SYSTEM_PROMPT` and `SANTA_GREETING` on the server.
-- [VoiceCall.tsx](src/components/VoiceCall.tsx) handles microphone capture, Agora media playback and transcripts. Transcripts help track conversation turns. The call screen has no subtitles. The optional camera preview in video calls stays on the device.
-- [family.ts](src/server/family.ts) uses a Cloudflare Durable Object to track time and end sessions on hang-up or heartbeat expiry. [avatar.ts](src/server/avatar.ts) configures the separate Spatius publisher. [spatius-video.ts](src/lib/spatius-video.ts) attaches AvatarKit to the browser’s Agora client.
-
-For your own deployment, set your origin in [site.json](src/lib/site.json), configure your Cloudflare account and Worker in [wrangler.jsonc](wrangler.jsonc), and use Wrangler secrets for server credentials. See the [configuration guide](docs/configuration.md) for environment variables and migration details.
+Set your public origin and contact address in `src/lib/site.json`. In `wrangler.jsonc`, set your Worker name and replace the D1 placeholder with your database ID. Create the R2 bucket named in the configuration. Apply the database migrations, set the provider and auth credentials as Worker secrets, and run `npm run deploy`. Add the deployed callback URL to your OAuth client if you use Google sign-in. See the [deployment and upgrade guide](docs/configuration.md).
 
 ## Related links
 
@@ -64,4 +46,4 @@ For your own deployment, set your origin in [site.json](src/lib/site.json), conf
 
 ## License
 
-The code is available under the [MIT License](LICENSE).
+The code is available under the [MIT License](LICENSE). See [asset provenance](docs/assets.md) for artwork, fonts and trademarks.

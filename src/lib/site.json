@@ -1,25 +1,27 @@
 {
   "origin": "https://example.com",
   "contactEmail": "contact@example.com",
-  "recipesUrl": "https://recipes.agora.io/",
+  "recipesUrl": "https://recipes.agora.io/recipes/call-santa-claus",
   "recipeStatus": "catalog",
   "sourceRepoUrl": "https://github.com/zicojiao/call-santa-claus",
-  "contentUpdated": "2026-11-30",
+  "contentUpdated": "2026-12-03",
   "pageUpdated": {
-    "/": "2026-11-30",
-    "/privacy": "2026-11-30",
-    "/how-it-works": "2026-11-30",
-    "/terms": "2026-11-30"
+    "/": "2026-12-03",
+    "/privacy": "2026-12-15",
+    "/how-it-works": "2026-12-03",
+    "/terms": "2026-12-03"
   },
   "referral": {
     "source": "call_santa_claus_template",
     "medium": "referral",
+    "qaSource": "call_santa_claus_template_qa",
+    "qaCampaign": "agora_recipes_qa",
     "campaign": "agora_recipes",
     "pages": {
       "/": "home",
+      "/gift": "home",
       "/how-it-works": "how",
       "/minutes": "minutes",
-      "/parents": "settings",
       "/privacy": "privacy",
       "/terms": "terms"
     }

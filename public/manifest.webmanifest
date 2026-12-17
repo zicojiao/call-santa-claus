@@ -34,34 +34,10 @@
       "purpose": "maskable"
     }
   ],
-  "description": "Call Santa online and let your child talk to an AI Santa in real time. Start with 10 free welcome minutes. No download or phone number needed. Limits apply.",
+  "description": "Santa greets your child by name and knows who sent the surprise. Share the link by text or WhatsApp, then let them meet Santa on video.",
   "dir": "ltr",
   "categories": [
     "entertainment",
     "lifestyle"
-  ],
-  "shortcuts": [
-    {
-      "name": "Call Santa Claus",
-      "url": "/",
-      "icons": [
-        {
-          "src": "/brand/icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Make their call a little more personal",
-      "url": "/parents",
-      "icons": [
-        {
-          "src": "/brand/icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    }
   ]
 }

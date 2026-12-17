@@ -1,0 +1,952 @@
+{
+  "callCredits": {
+    "voice": "Agent głosowy",
+    "avatar": "Cyfrowy awatar"
+  },
+  "launch": {
+    "starting": "Uruchamianie Call Santa Claus",
+    "poweredBy": "Wspierane przez"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Coś poszło nie tak. Spróbuj ponownie.",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "Główna nawigacja",
+    "aDirectLineToTheNorthPole": "Bezpośrednia linia na biegun północny",
+    "available": "dostępne",
+    "closeDialog": "Zamknij okno",
+    "navCalls": "Rozmowy",
+    "navMinutes": "Minuty",
+    "navSettings": "Ustawienia",
+    "skipToContent": "Przejdź do treści",
+    "settingsNotStored": "Zmiany działają podczas tej wizyty, ale ta przeglądarka nie mogła zapisać ani usunąć ustawień. Zezwól na przechowywanie danych witryny i spróbuj ponownie.",
+    "tryAgain": "Spróbuj ponownie",
+    "requestTimedOut": "To trwa zbyt długo. Sprawdź połączenie i spróbuj ponownie.",
+    "networkUnavailable": "Wygląda na to, że jesteś offline. Połącz się z internetem i spróbuj ponownie.",
+    "close": "Zamknij",
+    "websiteLanguage": "Język"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "Dzwonimy na biegun północny…",
+    "connectedToTheNorthPole": "Połączono z biegunem północnym",
+    "audioCouldNotStartPleaseEndThe": "Nie udało się odtworzyć dźwięku rozmowy. Sprawdź dźwięk i zadzwoń ponownie.",
+    "theConnectionWasLostPleaseTryAgain": "Linia z biegunem północnym została przerwana. Możesz zadzwonić ponownie.",
+    "theNorthPoleConnectionHadAProblem": "Wystąpił problem z połączeniem z biegunem północnym. Spróbuj zadzwonić jeszcze raz.",
+    "waitingForAMerryHello": "Czekamy, aż biegun północny odbierze…",
+    "yourCallHasEnded": "Twoja rozmowa się zakończyła.",
+    "theCallHasEnded": "Rozmowa się zakończyła.",
+    "thankYouForALittleChristmasMagic": "Dziękujemy za odrobinę świątecznej magii.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Zezwól na dostęp do mikrofonu i spróbuj ponownie.",
+    "weCouldntConnectThisCallCheckYour": "Nie udało się połączyć tej rozmowy. Sprawdź mikrofon i połączenie, a potem spróbuj ponownie.",
+    "microphoneControlFailedPleaseEndTheCall": "Sterowanie mikrofonem nie powiodło się. Zakończ rozmowę.",
+    "liveVoice": "GŁOS NA ŻYWO",
+    "sayHelloTheyreListening": "Przywitaj się! Już cię słuchamy.",
+    "yourMicrophoneConnectsSecurely": "Twój mikrofon łączy się bezpiecznie.",
+    "unmuteMicrophone": "Włącz mikrofon",
+    "muteMicrophone": "Wycisz mikrofon",
+    "endCall": "Zakończ rozmowę",
+    "yourMicrophoneIsMuted": "Twój mikrofon jest wyciszony.",
+    "aiVoiceConversation": "Rozmowa głosowa z AI",
+    "connecting": "ŁĄCZENIE",
+    "playAudio": "Nic nie słychać? Odtwórz dźwięk",
+    "preparingMicrophone": "Przygotowujemy mikrofon…",
+    "microphoneDenied": "Dostęp do mikrofonu jest zablokowany. Zezwól na mikrofon w ustawieniach witryny w przeglądarce i spróbuj ponownie.",
+    "microphoneMissing": "Nie znaleziono mikrofonu. Podłącz mikrofon lub użyj urządzenia, które go ma.",
+    "microphoneBusy": "Mikrofon jest zajęty lub niedostępny. Zamknij inne aplikacje, które go używają, i spróbuj ponownie.",
+    "browserUnsupported": "Rozmowy głosowe wymagają obsługiwanej przeglądarki z dostępem do mikrofonu. Otwórz tę stronę w Safari, Chrome lub Edge.",
+    "connectionTimeout": "Nie udało się dodzwonić na biegun północny. Zadzwoń ponownie.",
+    "permissionHelp": "Jeśli przeglądarka zapyta, wybierz Zezwól, aby użyć mikrofonu. Możesz anulować w każdej chwili.",
+    "thinking": "{{name}} się zastanawia…",
+    "speaking": "{{name}} mówi",
+    "listening": "{{name}} słucha",
+    "you": "Ty",
+    "timeLeft": "pozostało w tej rozmowie",
+    "lastThirtySeconds": "Zostało około 30 sekund. Czas na ostatnie świąteczne życzenie!",
+    "callStopped": "ROZMOWA PRZERWANA",
+    "ending": "Kończymy rozmowę…",
+    "backToFriends": "Zamknij",
+    "cancelCall": "Anuluj rozmowę",
+    "interruptHint": "Zacznij mówić lub dotknij „Przerwij”, aby zatrzymać odpowiedź. Słuchawki pomagają ograniczyć echo.",
+    "captions": "Napisy do rozmowy na żywo",
+    "transcribing": "Słucha…",
+    "interrupted": "Przerwano",
+    "stopSpeaking": "Przerwij",
+    "interrupting": "Zatrzymywanie…",
+    "interruptFailed": "Nie udało się. Spróbuj ponownie lub zacznij mówić, aby przerwać.",
+    "mute": "Wycisz",
+    "unmute": "Włącz dźwięk",
+    "muteRinging": "Wycisz dzwonek",
+    "unmuteRinging": "Włącz dzwonek",
+    "audioBlocked": "Dotknij, aby usłyszeć rozmowę",
+    "noFirstAudio": "Nie słyszeliśmy bieguna północnego. Zadzwoń ponownie.",
+    "noReply": "Na linii z biegunem północnym zapadła cisza. Zadzwoń ponownie.",
+    "playbackTimedOut": "Dźwięk wciąż był zablokowany, więc zakończyliśmy rozmowę. Sprawdź ustawienia dźwięku w przeglądarce, zanim spróbujesz ponownie.",
+    "replyDelayed": "Czekamy na odpowiedź z bieguna północnego…",
+    "failureUsage": "Wykorzystany czas: {{time}}.",
+    "failurePending": "Rozmowa została zatrzymana na tym urządzeniu. Wykorzystanie jest jeszcze potwierdzane.",
+    "northPole": "Biegun północny",
+    "more": "Więcej",
+    "captionsButton": "Napisy",
+    "reconnecting": "Ponowne łączenie z biegunem północnym…",
+    "microphoneDisconnected": "Mikrofon został odłączony. Podłącz go ponownie i spróbuj jeszcze raz.",
+    "callAgain": "Zadzwoń ponownie"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "Zobacz animowanego przez AI Świętego Mikołaja podczas rozmowy, przez maksymalnie 2 minuty. Kamera jest domyślnie wyłączona. Podczas rozmowy możesz włączyć prywatny podgląd siebie; widzisz go tylko ty.",
+    "findYourChristmasFriend": "Znajdź swojego świątecznego przyjaciela",
+    "meetYourChristmasFriends": "Porozmawiaj ze Świętym Mikołajem i jego przyjaciółmi z bieguna",
+    "readyToChat": "Można dzwonić",
+    "aChristmasClassic": "ŚWIĄTECZNY KLASYK",
+    "cozyConversations": "PRZYTULNE ROZMOWY",
+    "aLittleAdventure": "MAŁA PRZYGODA",
+    "youreInOnTheMagic": "Łatwo przygotować razem",
+    "yourFavoriteCharactersReadyToChat": "Jeśli chcesz, dodaj imię lub świąteczne życzenie. To opcjonalne.",
+    "realConversationLittleWonders": "Prawdziwa rozmowa, małe cuda",
+    "aiVoiceCharactersWhoListenAndRespond": "Postacie głosowe AI, które słuchają i odpowiadają.",
+    "personalizeYourCalls": "Spersonalizuj rozmowy",
+    "yourMicrophoneIsNeededNoCameraIs": "Pomóż dziecku poczuć się swobodnie i trzymaj urządzenie na tyle blisko, by było je słychać. Rozmowy używają mikrofonu. Opcjonalny podgląd z twojej kamery jest dostępny tylko podczas rozmów wideo i zostaje na twoim urządzeniu.",
+    "characterArtworkIsAnIllustrationThisIs": "Rozmowa na żywo z postacią AI i ilustrowanym portretem. To nie jest rozmowa wideo.",
+    "startOurCall": "Rozpocznij rozmowę",
+    "aCallIsAlreadyActiveItWill": "Trwa już inna rozmowa. Blokada zniknie chwilę po rozłączeniu.",
+    "viewYourMinutes": "Zobacz swoje minuty",
+    "callCharacter": "Zadzwoń – {{name}}",
+    "callingCharacter": "Łączymy… {{name}}",
+    "helloCharacter": "Zadzwoń – {{name}}",
+    "personalizedFor": "Imiona w rozmowie: {{names}}.",
+    "heroTitle": "Zadzwoń do Świętego Mikołaja<lineBreak/><emphasis>i poczuj magię świąt.</emphasis>",
+    "northPoleSeal": "Z<lineBreak/><bold>BIEGUNA PÓŁNOCNEGO</bold>",
+    "portraitButton": "{{label}}. Zadzwoń – {{name}}",
+    "callAllowance": "Do {{time}}",
+    "responseHint": "Pozwól dziecku odpowiadać we własnym tempie. Krótka odpowiedź jest w porządku i można przerywać.",
+    "headphoneHint": "Sprawdź dźwięk i bądź w pobliżu. Jeśli słyszysz echo, ścisz głośnik lub użyj słuchawek.",
+    "checkingMinutes": "Sprawdzamy twoje minuty…",
+    "notEnoughMinutes": "Aby rozpocząć rozmowę, potrzebujesz co najmniej 15 sekund. Dodatkowe minuty nie są jeszcze dostępne.",
+    "afterCallTitle": "Chwila z postacią {{name}}",
+    "afterCallThanks": "Małe wspomnienie z bieguna północnego. Poświęć chwilę, by posłuchać, co dziecko o tym myśli.",
+    "limitReached": "Czas tej rozmowy minął. Dziękujemy za odrobinę świątecznej magii.",
+    "timeUsed": "wykorzystany czas rozmowy",
+    "estimatedTime": "szacowany czas rozmowy",
+    "settlementPending": "Rozmowa została zatrzymana na tym urządzeniu. Nie udało się jeszcze potwierdzić końcowego salda; sprawdź Minuty po ponownym połączeniu.",
+    "browserBalance": "Pozostałe minuty i ostatnie rozmowy znajdziesz w zakładce Minuty w tej przeglądarce.",
+    "tryVoiceCall": "Spróbuj rozmowy głosowej",
+    "callAgain": "Zadzwoń ponownie",
+    "heroCallSanta": "Rozmowa ze Świętym Mikołajem dla Twojego dziecka",
+    "familyStepsLabel": "Przygotowanie rozmowy dziecka",
+    "familySteps": [
+      {
+        "title": "Dodaj coś od siebie",
+        "body": "Jeśli chcesz, dodaj imię lub świąteczne życzenie. To opcjonalne."
+      },
+      {
+        "title": "Usiądźcie wygodnie",
+        "body": "Znajdź ciche miejsce, sprawdź dźwięk i zezwól na mikrofon."
+      },
+      {
+        "title": "Niech dziecko się przywita",
+        "body": "Bądź w pobliżu, gdy dziecko rozmawia, marzy i przerywa."
+      }
+    ],
+    "santaFeature": "Spokojna rozmowa w tempie dziecka.",
+    "optionalPersonalization": "Dodaj imię lub życzenie (opcjonalnie)",
+    "editPersonalization": "Edytuj opcjonalne szczegóły rozmowy",
+    "soundCheck": "Odtwórz dźwięk testowy",
+    "soundPlaying": "Odtwarzanie…",
+    "soundCheckBefore": "Szybki test głośnika. Nie potrzeba mikrofonu ani minut.",
+    "soundCheckAfter": "Słychać dźwięk? Wszystko gotowe. Jeśli nie, sprawdź głośność lub wyjście audio.",
+    "soundCheckError": "Nie udało się odtworzyć dźwięku. Sprawdź głośność urządzenia i spróbuj ponownie.",
+    "connectedTimeOnly": "Minuty liczą się od połączenia.",
+    "preflightDisclosure": "Głos AI · Wymagany mikrofon",
+    "noMinutesTitle": "Za mało czasu rozmowy",
+    "callsInEnglishNotice": "Na razie rozmowy są prowadzone po angielsku.",
+    "signInRequired": "Zaloguj się, aby zadzwonić do Mikołaja"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "Twoje minuty są gotowe. Ciesz się odrobiną więcej magii!",
+    "timeForALittleWonder": "MINUTY ROZMÓW",
+    "moreMomentsMoreMagic": "Twoje minuty rozmów",
+    "yourFamilysTimeWithTheNorthPole": "Sprawdź pozostały czas i poprzednie rozmowy.",
+    "yourCallTime": "TWÓJ CZAS ROZMÓW",
+    "minutesAvailable": "dostępne minuty",
+    "onlyConnectedCallTimeIsCounted": "Liczy się tylko czas połączonej rozmowy.",
+    "aLittleMoreTimeTogether": "Trochę więcej czasu razem",
+    "noSubscriptionsJustMoments": "Bez subskrypcji. Same chwile.",
+    "aFamilyFavorite": "ULUBIONY PRZEZ RODZINY",
+    "minutes": "minut",
+    "addMinutes": "Dodaj minuty",
+    "comingSoon": "Wkrótce",
+    "oneTimePurchase": "Jednorazowy zakup",
+    "minutePacksAreNotOnSaleYet": "Pakiety minut nie są jeszcze w sprzedaży. Ciesz się darmowymi minutami powitalnymi.",
+    "yourLittleMoments": "Historia rozmów",
+    "yourFirstMemoryIsJustACall": "Pierwsze wspomnienie jest o jedną rozmowę stąd.",
+    "freePreviewTitle": "10 minut powitalnych na przeglądarkę",
+    "freePreviewBody": "Minuty powitalne nie odnawiają się codziennie. Dodatkowe minuty nie są jeszcze w sprzedaży.",
+    "startAnotherCall": "Poznaj świątecznych przyjaciół"
+  },
+  "parents": {
+    "makeYourselfAtHome": "ROZGOŚĆ SIĘ",
+    "yourCallSettings": "Uczyń rozmowę bardziej osobistą",
+    "chooseALanguageOrAddOptionalDetails": "Przygotuj małą świąteczną niespodziankę. Dodaj tylko to, co postać ma wiedzieć.",
+    "loadingSettings": "Wczytywanie ustawień…",
+    "yourFamilyDetailsAndCallHistoryHave": "Dane rodziny i historia rozmów zostały usunięte.",
+    "pleaseCheckEachNameAndAge3": "Sprawdź każde imię i wiek (3–17).",
+    "savedTheNorthPoleIsReadyFor": "Zapisano. Biegun północny jest gotowy na twoją rodzinę.",
+    "personalizeYourCalls": "Spersonalizuj rozmowy",
+    "optionalAddUpToFourProfilesOr": "Opcjonalnie. Imię i drobny szczegół pomogą zacząć rozmowę. Możesz też zadzwonić bez dodawania czegokolwiek.",
+    "youCanCallWithoutAddingAProfile": "Możesz zadzwonić bez dodawania profilu.",
+    "firstName": "Imię",
+    "whatDoTheyGoBy": "Jak mówicie do dziecka?",
+    "age": "Wiek",
+    "aChristmasWish": "Świąteczne życzenie",
+    "optional": "Opcjonalnie",
+    "aToyTrainASnowyAdventure": "Kolejka zabawkowa, śnieżna przygoda…",
+    "somethingToCelebrate": "Coś do świętowania",
+    "theyHelpedTheirLittleSisterThisWeek": "Pomoc młodszej siostrze w tym tygodniu.",
+    "addAChild": "Dodaj dziecko",
+    "makeYourselvesAtHome": "Rozgośćcie się",
+    "conversationLanguage": "Język rozmowy",
+    "callProcessingServices": "Rozmowy korzystają z Agora, Deepgram, OpenAI i ElevenLabs. Udostępniaj tylko informacje, którymi chcesz się podzielić w rozmowie.",
+    "saveSettings": "Zapisz ustawienia",
+    "youreInControl": "To ty decydujesz.",
+    "theseAreAiStoryCharactersTheyCan": "To bajkowe postacie AI. Mogą się mylić. Zakończ rozmowę, kiedy chcesz.",
+    "noCameraRequired": "Kamera nie jest potrzebna.",
+    "noRecordingsSavedByThisApp": "Ta aplikacja nie zapisuje nagrań.",
+    "namesAndWishesStayInThisBrowser": "Imiona i życzenia zostają w tej przeglądarce, dopóki nie rozpoczniesz rozmowy.",
+    "callDurationAndMinuteBalanceAreSaved": "Czas trwania rozmów i saldo minut są zapisywane na serwerze.",
+    "aNoteAboutYourMinutes": "Uwaga o twoich minutach",
+    "yourBalanceBelongsToThisBrowserClearing": "Twoje saldo należy do tej przeglądarki. Po wyczyszczeniu plików cookie lub zmianie urządzenia nie zostanie przeniesione. Zakupy są obecnie niedostępne.",
+    "clearFamilyData": "Usuń dane rodziny",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "Spowoduje to usunięcie profili rodziny, historii rozmów i pozostałych minut z konta tej przeglądarki.",
+    "keepMyData": "Zachowaj moje dane",
+    "yesClearIt": "Tak, usuń",
+    "childNumber": "Dziecko {{number}}",
+    "removeChild": "Usuń dziecko {{number}}",
+    "settingsTitle": "Ustawienia rozmowy",
+    "settingsIntro": "Kilka szczegółów na bardziej osobiste powitanie.",
+    "childrenTitle": "Dzieci",
+    "childrenHint": "Opcjonalnie. Dodaj maksymalnie czworo dzieci.",
+    "installApp": "Dodaj do ekranu głównego",
+    "nameExample": "Imię",
+    "wishExample": "Kolejka zabawkowa",
+    "deedExample": "Pomoc koledze",
+    "optionalAge": "Wiek (opcjonalnie, 3–17)",
+    "unsaved": "Niezapisane zmiany",
+    "saved": "Wszystkie zmiany zapisane",
+    "privacyAndData": "Prywatność i dane",
+    "localDetails": "Szczegóły są zapisywane w tej przeglądarce i udostępniane naszym usługom AI tylko podczas rozmowy.",
+    "browserBalance": "Minuty zostają w tej przeglądarce. Ta aplikacja nie zapisuje nagrań rozmów.",
+    "leaveTitle": "Wyjść bez zapisywania?",
+    "leaveHint": "Twoje zmiany nie zostały zapisane.",
+    "keepEditing": "Edytuj dalej",
+    "discardChanges": "Odrzuć zmiany"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — Odrobina świątecznej magii",
+    "makeALittleChristmasMagicPersonalizedConversations": "Podaruj dziecku odrobinę świątecznej magii dzięki rozmowie głosowej na żywo ze Świętym Mikołajem AI. Opcjonalna personalizacja, naturalne odpowiedzi i bez kamery.",
+    "thisPathIsALittleSnowy": "Ta ścieżka jest trochę zaśnieżona.",
+    "backToTheNorthPole": "Wróć na biegun północny",
+    "shareAlt": "Święty Mikołaj uśmiecha się w złotym kręgu nad zaśnieżoną wioską.",
+    "operatingSystem": "Przeglądarka internetowa",
+    "browserRequirements": "Wymaga JavaScriptu, dostępu do internetu i zgody na mikrofon podczas rozmów"
+  },
+  "characters": {
+    "santa": {
+      "name": "Święty Mikołaj",
+      "short": "Mikołaj",
+      "tag": "Chwila tylko dla twojego dziecka",
+      "description": "Znajome „ho, ho, ho”, świąteczne życzenia i miejsce na wyobraźnię dziecka.",
+      "greeting": "Ciepłe pozdrowienia od Świętego Mikołaja – gotowy, gdy dziecko będzie gotowe."
+    },
+    "mrsClaus": {
+      "name": "Pani Mikołajowa",
+      "short": "Pani Mikołajowa",
+      "tag": "Ciepłe powitanie na biegunie północnym",
+      "description": "Przytulne opowieści, sekrety ciasteczek i odrobina życzliwości.",
+      "greeting": "Wejdź, kochanie. Zawsze znajdzie się miejsce na jeszcze jedną historię."
+    },
+    "comet": {
+      "name": "Kometka",
+      "short": "Kometka",
+      "tag": "Twoja nowa przyjaciółka – renifer",
+      "description": "Przygody w saniach i śmiech z ekipą z bieguna północnego.",
+      "greeting": "Ruszamy na małą reniferową przygodę?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "Krótkie powitanie",
+      "caption": "Jedna piękna świąteczna chwila."
+    },
+    "moments": {
+      "title": "Więcej do pogadania",
+      "caption": "Kilka życzeń. Kilka uśmiechów więcej."
+    },
+    "magic": {
+      "title": "Niech magia trwa",
+      "caption": "Więcej czasu z biegunem dla całej rodziny."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Korzystaj z tej strony, aby wysyłać żądania.",
+    "minutePurchasesAreNotAvailableYetYour": "Zakup minut nie jest jeszcze dostępny. Twoje minuty powitalne są gotowe do użycia.",
+    "chooseAValidMinutePack": "Wybierz prawidłowy pakiet minut.",
+    "checkoutIsTemporarilyUnavailable": "Płatność jest chwilowo niedostępna.",
+    "purchasesAreUnavailable": "Zakupy są niedostępne.",
+    "invalidReceipt": "Nieprawidłowe potwierdzenie.",
+    "paymentHasNotBeenVerifiedPleaseTry": "Płatność nie została jeszcze zweryfikowana. Spróbuj ponownie za chwilę.",
+    "notFound": "Nie znaleziono",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "Usługa jest chwilowo niedostępna. Spróbuj ponownie.",
+    "todaysCallLimitHasBeenReachedPlease": "Wykorzystano dzisiejsze 12 rozmów w tej przeglądarce. Pozostałe minuty będą czekać po zresetowaniu limitu.",
+    "aCallIsAlreadyOpenEndIt": "Inna rozmowa jest już otwarta. Zakończ ją przed rozpoczęciem kolejnej.",
+    "youNeedMoreCallMinutes": "Potrzebujesz więcej minut rozmów.",
+    "callDoesNotMatchThisBrowser": "Ta rozmowa nie należy do tej przeglądarki.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Sprawdź dane rodziny i spróbuj ponownie.",
+    "theNorthPoleCouldNotConnectPlease": "Nie udało się połączyć z biegunem północnym. Spróbuj ponownie. Minuty nie są zużywane przed połączeniem rozmowy.",
+    "networkCallLimit": "Ta współdzielona sieć osiągnęła dzienny limit rozmów. Pozostałe minuty są bezpieczne; spróbuj ponownie po czasie resetu.",
+    "videoUnavailable": "Obraz Świętego Mikołaja nie dociera. Spróbuj ponownie",
+    "videoCapacityUnavailable": "Linia wideo Świętego Mikołaja jest teraz przepełniona."
+  },
+  "footer": {
+    "privacy": "Prywatność",
+    "terms": "Warunki",
+    "contact": "Kontakt",
+    "navigation": "Przydatne linki",
+    "how": "Jak to działa"
+  },
+  "legal": {
+    "updated": "Ostatnia aktualizacja: {{date}}",
+    "contactTitle": "Kontakt",
+    "contactText": "Pytania lub wnioski dotyczące danych:",
+    "privacy": {
+      "title": "Polityka prywatności",
+      "description": "Jak Call Santa Claus postępuje z dźwiękiem rozmów, opcjonalnymi danymi dzieci, pamięcią przeglądarki, statystykami i usuwaniem danych.",
+      "intro": "Jak postępujemy z twoimi informacjami, gdy dzwonisz do Świętego Mikołaja.",
+      "sections": [
+        {
+          "title": "Dane, które udostępniasz",
+          "body": "Profile są opcjonalne. Imiona, wiek, życzenia i preferencje rozmów zostają w tej przeglądarce do rozpoczęcia rozmowy; wtedy wybrane dane są przekazywane naszym usługom AI. Nie podawaj adresów, nazw szkół ani innych wrażliwych informacji."
+        },
+        {
+          "title": "Głos i wideo",
+          "body": "Rozmowy przesyłają dźwięk z mikrofonu i tekst rozmowy do usług komunikacyjnych i AI. Rozmowy wideo korzystają też z usługi awatara. Kamera jest domyślnie wyłączona; opcjonalny podgląd z kamery zostaje na twoim urządzeniu. Ta aplikacja nie zapisuje nagrań ani pełnych transkrypcji rozmów. Dostawcy stosują własne zasady przechowywania danych. Zakończenie rozmowy wyłącza dostęp do mikrofonu i kamery."
+        },
+        {
+          "title": "Połączenia prezentowe i konta nadawców",
+          "body": "Aby wysłać telefon od Mikołaja, zaloguj się przez Google albo jednorazowy e-mail wysłany przez Resend. Przechowujemy konto i e-mail nadawcy. Przy każdym prezencie zapisujemy to, co wpisał nadawca: imię dziecka, imię i pokrewieństwo nadawcy, temat, krótką wiadomość, okazję i język, a także limity i status. Każdy, kto ma link, widzi imię dziecka i nadawcę w podglądzie linku, a całą wiadomość na stronie prezentu. Dane są usuwane, gdy link wygaśnie (30 dni po utworzeniu) albo gdy nadawca usunie prezent; usunięcie konta usuwa wszystkie jego prezenty. Nasi dostawcy głosu i AI przetwarzają te dane, aby Mikołaj wypowiedział powitanie podczas rozmowy. Zaloguj się, aby zadzwonić do Mikołaja lub odebrać jego połączenie. Nadawca widzi, czy prezent otwarto, czy wysłuchano powitania i czy była rozmowa, ale nigdy nie widzi rozmowy dziecka. Po zalogowaniu otrzymasz jedną wiadomość powitalną."
+        },
+        {
+          "title": "Przechowywanie i bezpieczeństwo",
+          "body": "Plik cookie sesji, ważny do jednego roku, łączy tę przeglądarkę z twoimi minutami i historią. Jeśli wybierzesz język strony, plik cookie preferencji zapamięta go do jednego roku. Przechowujemy saldo, do 50 ostatnich rozmów i informacje o aktywnej sesji. Usługi hostingowe i przetwarzające otrzymują dane techniczne potrzebne do działania; wartość wyliczona z adresu IP pomaga zapobiegać nadużyciom."
+        },
+        {
+          "title": "Twoje wybory",
+          "body": "W sekcji Prywatność i dane możesz wyczyścić profile rodzinne, historię połączeń i pozostałe minuty albo usunąć konto i prezenty. Niezbędne zapisy bezpieczeństwa i wszelkie identyfikatory płatności są przechowywane oddzielnie. Można również wyczyścić pamięć przeglądarki, ale minuty nie są przesyłane między przeglądarkami. Raporty analityczne są oddzielne i nie są usuwane w wyniku czyszczenia danych rodzinnych. Aktualizujemy tę politykę w miarę zmian w usłudze."
+        },
+        {
+          "title": "Diagnostyka połączeń",
+          "body": "Aby monitorować usługę i rozwiązywać problemy, wysyłamy etapy połączenia, kategorie źródeł i przybliżony kraj lub region do kanału operacyjnego Feishu z ograniczonym dostępem. Powiadomienia dotyczące zalogowanych osób mogą zawierać nazwę i identyfikator konta w serwisie oraz zweryfikowany adres e-mail. W przypadku gości mogą wyświetlać tymczasowy identyfikator wizyty. Pomijamy tożsamość, źródło i lokalizację, gdy włączono Do Not Track lub Global Privacy Control. Powiadomienia nie zawierają dźwięku rozmów, transkrypcji ani danych z profilu dziecka. Te same dane konta mogą pojawiać się w powiadomieniach o kliknięciach linków Agora Recipes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Warunki korzystania",
+      "description": "Warunki Call Santa Claus: rozmowy z AI, uczciwe korzystanie, minuty rozmów, dostępność usługi i prywatność.",
+      "intro": "Korzystając z Call Santa Claus, akceptujesz te warunki.",
+      "sections": [
+        {
+          "title": "Na czym polega usługa",
+          "body": "Święty Mikołaj i inne postacie to AI, a nie prawdziwi ludzie. Odpowiedzi mogą być niedokładne lub nieodpowiednie i nie stanowią porady specjalisty, pomocy w nagłych wypadkach ani obietnicy prezentów. Możesz zakończyć rozmowę w każdej chwili."
+        },
+        {
+          "title": "Uczciwe korzystanie",
+          "body": "Korzystaj z usługi zgodnie z prawem. Nie omijaj limitów, niewłaściwie używaj danych uwierzytelniających, zakłócaj połączenia ani nie udostępniaj treści bez pozwolenia. Wysyłaj zaproszenia z prezentami tylko do dzieci, których dorośli je powitają, i traktuj miłe wiadomości: bez żartów, obelg i podawania danych osobowych. Unikaj prywatnych lub wrażliwych informacji o sobie lub innych."
+        },
+        {
+          "title": "Minuty i dostępność",
+          "body": "Minuty zużywa tylko czas połączenia. Obowiązują limity rozmów i użycia. Minuty zostają w tej przeglądarce i nie są przenoszone po wyczyszczeniu plików cookie lub zmianie urządzenia. Pakiety minut nie są obecnie w sprzedaży. Rozmowy wymagają zgody na mikrofon i dostępu do internetu; sieć, obciążenie usługi lub prace serwisowe mogą je przerwać."
+        },
+        {
+          "title": "Prywatność i zmiany",
+          "body": "Nasza Polityka prywatności wyjaśnia, jak postępujemy z danymi. Strony, do których prowadzą linki, mają własne zasady. Możemy zmieniać funkcje lub te warunki; data powyżej pokazuje ostatnią aktualizację. Jeśli się nie zgadzasz, przestań korzystać z usługi."
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "ODROBINA WIEDZY Z BIEGUNA PÓŁNOCNEGO",
+    "title": "Jak zadzwonić do Świętego Mikołaja online",
+    "intro": "Zobacz animowanego przez AI Świętego Mikołaja podczas rozmowy, przez maksymalnie 2 minuty. Kamera jest domyślnie wyłączona. Podczas rozmowy możesz włączyć prywatny podgląd siebie; widzisz go tylko ty.",
+    "howTitle": "Rozmowa ze Świętym Mikołajem w trzech krokach",
+    "steps": [
+      {
+        "title": "Przygotuj małą niespodziankę",
+        "body": "Zaloguj się, aby zadzwonić do Mikołaja lub odebrać jego połączenie. Jeśli chcesz, dodaj imię lub świąteczne życzenie. To opcjonalne."
+      },
+      {
+        "title": "Sprawdźcie razem dźwięk",
+        "body": "Znajdź ciche miejsce i przed rozmową odtwórz dźwięk testowy. Zezwól na mikrofon, gdy pojawi się prośba. Kamera jest domyślnie wyłączona; opcjonalny podgląd z kamery zostaje na twoim urządzeniu."
+      },
+      {
+        "title": "Niech dziecko się przywita",
+        "body": "Bądź w pobliżu, gdy dziecko mówi. Krótkie odpowiedzi są mile widziane i można przerywać. W każdej chwili możesz wyciszyć lub zakończyć rozmowę."
+      }
+    ],
+    "faqTitle": "Najczęstsze pytania o rozmowę ze Świętym Mikołajem",
+    "faq": [
+      {
+        "question": "Czy moje dziecko może rozmawiać ze Świętym Mikołajem w czasie rzeczywistym?",
+        "answer": "To rozmowa na żywo z postacią odgrywaną przez AI, a nie z człowiekiem ani prawdziwym Świętym Mikołajem. Postacie słuchają, odpowiadają generowanym głosem i mogą się mylić."
+      },
+      {
+        "question": "Czy mogę zadzwonić do Świętego Mikołaja za darmo?",
+        "answer": "Przy pierwszym użyciu usługi twoja przeglądarka otrzymuje 10 darmowych minut powitalnych, z limitami użycia. Powrót na stronę nie odnawia salda. Dodatkowe pakiety minut nie są obecnie w sprzedaży."
+      },
+      {
+        "question": "Czy potrzebuję numeru telefonu do Świętego Mikołaja?",
+        "answer": "Nie. Rozpocznij rozmowę tutaj, w przeglądarce, korzystając z mikrofonu i internetu. Ta strona nie udostępnia numeru telefonu i nie wykonuje zwykłych połączeń telefonicznych. Mogą obowiązywać standardowe opłaty twojego dostawcy internetu."
+      },
+      {
+        "question": "Czy to rozmowa wideo lub FaceTime ze Świętym Mikołajem?",
+        "answer": "Zobacz animowanego przez AI Świętego Mikołaja podczas rozmowy, przez maksymalnie 2 minuty. Kamera jest domyślnie wyłączona. Podczas rozmowy możesz włączyć prywatny podgląd siebie; widzisz go tylko ty."
+      },
+      {
+        "question": "Czy mogę zadzwonić do Świętego Mikołaja online bez pobierania aplikacji?",
+        "answer": "Tak. Otwórz link do prezentu od Mikołaja w obsługiwanej przeglądarce, zaloguj się i zezwól na dostęp do mikrofonu przy odbieraniu. Potrzebujesz internetu. Instalacja aplikacji jest opcjonalna."
+      },
+      {
+        "question": "Czy Mikołaj może zadzwonić do mojego dziecka?",
+        "answer": "Tak, z linkiem prezentowym. Wypełnij formularz na stronie głównej, zaloguj się i wyślij link. Kiedy dorosły dziecko je otworzy, dziecko widzi połączenie przychodzące od Świętego Mikołaja, odbiera i słyszy krótką osobistą wiadomość. Na tej stronie nie można wykonywać połączeń telefonicznych ani planować połączeń."
+      },
+      {
+        "question": "Jak wysłać telefon od Świętego Mikołaja do dziecka?",
+        "answer": "Wpisz imię dziecka, imię i nazwisko nadawcy oraz pokrewieństwo, jedną rzecz, o której Mikołaj ma wspomnieć, oraz okazję. Zaloguj się za pomocą Google lub linku przesłanego e-mailem, a następnie udostępnij link osobie dorosłej dziecka. Każdy prezent zawiera krótką osobistą wiadomość od Świętego Mikołaja i 3 minuty czatu na żywo, który udostępnia każdy, kto otworzy link. Twój pierwszy link do prezentu jest bezpłatny. Pomóż nam dotrzeć z życzeniami Mikołaja do większej liczby dzieci. Udostępnij w mediach społecznościowych życzenia, które do Ciebie trafiły. Jeśli Twoje dziecko ma ochotę wystąpić w nagraniu, chętnie zobaczymy jego reakcję podczas oglądania. Umieść hashtag #agora w samym filmie. Prześlij nam link do swojego posta. Za każdy nowy post, który zatwierdzimy, możesz utworzyć 3 dodatkowe linki do prezentów."
+      },
+      {
+        "question": "Co widzi dziecko, gdy otwiera link do prezentu?",
+        "answer": "Zaloguj się, aby zadzwonić do Mikołaja lub odebrać jego połączenie. Połączenie przychodzące od Świętego Mikołaja. Po odebraniu Mikołaj wymienia ich imię, wspomina, kto dzwonił i udostępnia krótką wiadomość. Dziecko może następnie rozmawiać z AI Mikołajem w języku prezentu, jeśli głos jest dostępny. Nadawca widzi, czy prezent otwarto, czy wysłuchano powitania i czy była rozmowa, ale nigdy nie widzi rozmowy dziecka."
+      },
+      {
+        "question": "Jak długo trwa rozmowa ze Świętym Mikołajem?",
+        "answer": "Zobacz animowanego przez AI Świętego Mikołaja podczas rozmowy, przez maksymalnie 2 minuty. Kamera jest domyślnie wyłączona. Podczas rozmowy możesz włączyć prywatny podgląd siebie; widzisz go tylko ty. Minuty liczą się od połączenia."
+      },
+      {
+        "question": "Czy mogę spersonalizować rozmowę ze Świętym Mikołajem?",
+        "answer": "Tak. Opcjonalne imiona, wiek, życzenia i dobre uczynki mogą spersonalizować rozmowę. Możesz też zadzwonić bez podawania danych. Nie udostępniaj wrażliwych informacji."
+      },
+      {
+        "question": "W jakich językach mogę rozmawiać ze Świętym Mikołajem?",
+        "answer": "Na razie rozmowy są prowadzone po angielsku."
+      },
+      {
+        "question": "Czy rozmowy ze Świętym Mikołajem są nagrywane?",
+        "answer": "Ta aplikacja nie zapisuje nagrań audio ani pełnych transkrypcji na twoim koncie. Dźwięk na żywo i tekst rozmowy są przetwarzane przez usługi komunikacyjne i AI. Polityka prywatności opisuje pamięć przeglądarki, zapisy rozmów i przetwarzanie."
+      },
+      {
+        "question": "Dlaczego rozmowa ze Świętym Mikołajem nie działa?",
+        "answer": "Sprawdź zgodę na mikrofon, wyjście dźwięku i połączenie z internetem. Panel przygotowania pokazuje dostępne minuty i dzienny limit rozmów. Jeśli trwa już inna rozmowa, zakończ ją przed ponowną próbą. Skorzystaj z akcji w komunikacie o błędzie; przy dziennym limicie może być konieczne odczekanie do wskazanego czasu resetu."
+      },
+      {
+        "question": "Czy mogę używać minut na innym urządzeniu lub offline?",
+        "answer": "Rozmowy głosowe wymagają połączenia z internetem. Zainstalowana aplikacja może pokazać stronę pomocy offline, ale nie wykonuje rozmów offline. Saldo minut należy do sesji tej przeglądarki i nie jest automatycznie przenoszone między urządzeniami."
+      }
+    ],
+    "helpTitle": "Pomoc w rozmowie ze Świętym Mikołajem",
+    "helpBody": "Jeśli mikrofon jest zablokowany, zezwól na dostęp w ustawieniach witryny w przeglądarce i spróbuj ponownie. Sprawdź połączenie z internetem, zamknij zdublowane aktywne rozmowy i użyj słuchawek, jeśli słyszysz echo.",
+    "contact": "Napisz do nas",
+    "learnMore": "Jak to działa i FAQ",
+    "shortFaq": "Pytania o rozmowę ze Świętym Mikołajem",
+    "allQuestions": "Przeczytaj poradnik i wszystkie pytania o rozmowę ze Świętym Mikołajem",
+    "backToCalls": "Zadzwoń do Świętego Mikołaja online"
+  },
+  "offline": {
+    "title": "Biegun północny jest chwilowo poza zasięgiem.",
+    "description": "Wygląda na to, że jesteś offline. Połącz się z internetem, aby rozpocząć rozmowę głosową lub odświeżyć stronę.",
+    "privacy": "Twoje rozmowy, dane profilu i saldo minut nie są przechowywane w pamięci offline.",
+    "retry": "Spróbuj ponownie",
+    "pageTitle": "Offline — Call Santa Claus",
+    "home": "Wróć na biegun północny",
+    "online": "Urządzenie znów jest online. Spróbuj ponownie, gdy zechcesz."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "OPEN SOURCE",
+    "title": "Open source w Agora Recipes",
+    "body": "Chcesz zbudować własną wersję? Poznaj przykłady open source i poradniki krok po kroku w Agora Recipes, aby zbudować i opublikować świąteczną zabawkę głosową dla przyjaciół i dzieci.",
+    "cta": "Zbuduj własną",
+    "newTab": "Otwiera się w nowej karcie.",
+    "headerLabel": "Open source w <brand/> Recipes",
+    "capacityBody": "Ten projekt jest open source. Zbuduj własną aplikację do rozmów ze Świętym Mikołajem w Agora Recipes.",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "Z miłością z bieguna północnego."
+  },
+  "feedback": {
+    "notifications": "Powiadomienia",
+    "dismiss": "Zamknij powiadomienie",
+    "offlineTitle": "Jesteś offline",
+    "offlineBody": "Rozmowy wymagają połączenia z internetem. Połącz się ponownie i spróbuj jeszcze raz.",
+    "onlineTitle": "Znów jesteś online",
+    "onlineBody": "Połączenie zostało przywrócone. Możesz ponowić rozmowę.",
+    "actionFailed": "Nie udało się",
+    "checkDetails": "Sprawdź swoje dane",
+    "settingsSaved": "Ustawienia zapisane",
+    "dataCleared": "Twoje dane zostały usunięte",
+    "accountFailed": "Nie udało się wczytać salda rozmów",
+    "progressNotSaved": "Postęp nie został zapisany",
+    "dailyLimitTitle": "Dzisiejsze rozmowy zostały wykorzystane",
+    "resetsAt": "Ponownie dostępne: {{time}}.",
+    "callsRemaining_one": "Dzienny limit: pozostała {{count}} rozmowa. Potrzebne są też dostępne minuty.",
+    "callsRemaining_few": "Dzienny limit: pozostały {{count}} rozmowy. Potrzebne są też dostępne minuty.",
+    "callsRemaining_many": "Dzienny limit: pozostało {{count}} rozmów. Potrzebne są też dostępne minuty.",
+    "callsRemaining_other": "Dzienny limit: pozostało {{count}} rozmowy. Potrzebne są też dostępne minuty.",
+    "networkRemaining_one": "Limit współdzielonej sieci: dziś pozostała {{count}} rozmowa. Potrzebne są też dostępne minuty.",
+    "networkRemaining_few": "Limit współdzielonej sieci: dziś pozostały {{count}} rozmowy. Potrzebne są też dostępne minuty.",
+    "networkRemaining_many": "Limit współdzielonej sieci: dziś pozostało {{count}} rozmów. Potrzebne są też dostępne minuty.",
+    "networkRemaining_other": "Limit współdzielonej sieci: dziś pozostało {{count}} rozmowy. Potrzebne są też dostępne minuty.",
+    "callFailed": "Rozmowa nie mogła być kontynuowana",
+    "tryAgainHint": "Możesz spróbować ponownie po sprawdzeniu połączenia.",
+    "noRetryHint": "Sprawdź Minuty, aby zobaczyć pozostały czas rozmów.",
+    "audioNeedsTap": "Dotknij, aby usłyszeć postać",
+    "audioNeedsTapBody": "Przeglądarka wstrzymała odtwarzanie dźwięku. Użyj przycisku odtwarzania w rozmowie.",
+    "interruptFailed": "Nie udało się zatrzymać odpowiedzi",
+    "micFailed": "Nie udało się zmienić mikrofonu",
+    "settlementPending": "Twoje minuty są jeszcze aktualizowane",
+    "checkingAvailability": "Sprawdzamy dostępność rozmów…",
+    "preparingCall": "Przygotowujemy rozmowę…",
+    "callDownloadFailed": "Nie udało się przygotować rozmowy. Sprawdź połączenie i odśwież stronę.",
+    "reloadPage": "Odśwież stronę",
+    "dailyPolicy": "Do 12 połączonych rozmów dziennie na przeglądarkę. Obowiązuje też limit dla współdzielonej sieci. Nieudane połączenia nie liczą się jako rozmowa.",
+    "videoCapacityTitle": "Linia wideo Świętego Mikołaja jest pełna"
+  },
+  "preparation": {
+    "personalize": "Dodaj imię lub życzenie (opcjonalnie)",
+    "scope": "Wybierz, kto bierze udział, albo dodaj imię i życzenie. Te zmiany dotyczą tylko tej rozmowy; zapisane ustawienia pozostają bez zmian.",
+    "who": "Kto bierze udział w tej rozmowie?",
+    "nameHint": "Dodaj imię albo usuń tę osobę, aby zadzwonić bez jej danych.",
+    "selected_zero": "Nie wybrano imion — możesz po prostu zadzwonić.",
+    "selected_one": "Wybrano 1 osobę do tej rozmowy.",
+    "selected_few": "Wybrano {{count}} osoby do tej rozmowy.",
+    "selected_many": "Wybrano {{count}} osób do tej rozmowy.",
+    "selected_other": "Wybrano {{count}} osoby do tej rozmowy.",
+    "tips": "Wskazówki do rozmowy"
+  },
+  "video": {
+    "choose": "Rodzaj rozmowy",
+    "voiceShort": "Głos",
+    "videoShort": "Wideo",
+    "voice": "Rozmowa głosowa",
+    "video": "Rozmowa wideo",
+    "start": "Rozpocznij rozmowę wideo",
+    "disclosure": "Święty Mikołaj AI · animowane wideo na żywo",
+    "explanation": "Zobacz animowanego przez AI Świętego Mikołaja podczas rozmowy, przez maksymalnie 2 minuty. Kamera jest domyślnie wyłączona. Podczas rozmowy możesz włączyć prywatny podgląd siebie; widzisz go tylko ty.",
+    "pictureUnavailable": "Obraz Świętego Mikołaja nie dociera.",
+    "unavailable": "Obraz Świętego Mikołaja nie dociera. Spróbuj ponownie",
+    "localPreview": "Twój prywatny podgląd z kamery",
+    "cameraOn": "Kamera włączona",
+    "cameraOff": "Kamera wyłączona",
+    "cameraWaiting": "Otwieranie…",
+    "onlyYou": "Tylko na twoim urządzeniu",
+    "cameraError": "Kamera niedostępna. Zezwól na dostęp do kamery w przeglądarce, aby spróbować ponownie. Możesz dalej rozmawiać.",
+    "focusSanta": "Pokaż Świętego Mikołaja z bliska",
+    "fullScene": "Pokaż całą scenę",
+    "preflightDisclosure": "Wideo AI · Wymagany mikrofon · Kamera domyślnie wyłączona"
+  },
+  "pwa": {
+    "title": "Trochę bliżej bieguna północnego",
+    "description": "Dodaj Call Santa do ekranu głównego. Otwieraj jednym dotknięciem i korzystaj z pełnego okna aplikacji.",
+    "install": "Dodaj do ekranu głównego",
+    "installedTitle": "Twoja aplikacja z bieguna północnego jest gotowa",
+    "installedDescription": "Otwórz Call Santa z ekranu głównego. Rozmowy wymagają połączenia z internetem.",
+    "close": "Zamknij instrukcję instalacji",
+    "done": "Rozumiem",
+    "offline": "Jesteś offline. Rozmowy wymagają połączenia z internetem.",
+    "updateTitle": "Nowa wersja Call Santa jest gotowa.",
+    "updateAfterCall": "Aplikacja zaktualizuje się po zakończeniu rozmowy.",
+    "updateAfterSave": "Aplikacja zaktualizuje się po zapisaniu zmian.",
+    "browserNote": "Jeśli nie widzisz opcji instalacji, otwórz tę stronę w Safari na iPhonie lub w Chrome na Androidzie. Instalacja jest opcjonalna; możesz dalej korzystać ze strony.",
+    "balanceNote": "Rozmowy nadal wymagają internetu. Instalacja nie dodaje minut. Niektóre przeglądarki przechowują saldo i ustawienia zainstalowanej aplikacji oddzielnie od strony.",
+    "steps": {
+      "ios": [
+        "Otwórz menu Udostępnij w przeglądarce.",
+        "Wybierz Do ekranu początkowego. Włącz Otwórz jako aplikację webową, jeśli ta opcja się pojawi.",
+        "Dotknij Dodaj, a potem otwórz Call Santa z ekranu początkowego."
+      ],
+      "android": [
+        "Otwórz menu przeglądarki.",
+        "Wybierz Zainstaluj aplikację lub Dodaj do ekranu głównego i postępuj zgodnie z instrukcjami.",
+        "Otwórz Call Santa z ekranu głównego."
+      ],
+      "desktop": [
+        "Poszukaj opcji Zainstaluj na pasku adresu lub w menu przeglądarki.",
+        "Wybierz Zainstaluj i postępuj zgodnie z instrukcjami przeglądarki.",
+        "Otwórz Call Santa z listy aplikacji. Jeśli przeglądarka nie oferuje instalacji, korzystaj dalej z tej strony."
+      ]
+    },
+    "later": "Później",
+    "installUnavailable": "Przeglądarka nie mogła otworzyć instalatora. Możesz wykonać poniższe kroki."
+  },
+  "seo": {
+    "home": {
+      "title": "Porozmawiaj z Mikołajem przez wideo za darmo · Podaruj telefon od Mikołaja",
+      "description": "Udostępnij go dorosłym dziecka za pomocą wiadomości lub WhatsApp. Dziecko odbiera, słyszy, jak Mikołaj wypowiada jego imię, a następnie może rozmawiać na żywo.",
+      "shareTitle": "Podaruj wideorozmowę ze Świętym Mikołajem",
+      "shareImageTitle": "Wideorozmowa ze Świętym Mikołajem",
+      "shareImageCta": "Podaruj rozmowę",
+      "shareDescription": "Udostępnij link do prezentu. Mikołaj wita dziecko po imieniu, mówi, od kogo jest niespodzianka, i rozmawia z nim na żywo."
+    },
+    "how": {
+      "title": "Jak zadzwonić do Mikołaja online — Darmowe minuty i FAQ",
+      "description": "Zobacz animowanego przez AI Świętego Mikołaja podczas rozmowy, przez maksymalnie 2 minuty. Kamera jest domyślnie wyłączona. Podczas rozmowy możesz włączyć prywatny podgląd siebie; widzisz go tylko ty."
+    },
+    "minutes": {
+      "title": "Twoje minuty rozmów — Call Santa Claus",
+      "description": "Sprawdź czas rozmów pozostały w tej przeglądarce i ostatnie świąteczne rozmowy. Zakup minut jest na razie niedostępny."
+    },
+    "privacy": {
+      "title": "Polityka prywatności — Call Santa Claus",
+      "description": "Jak Call Santa Claus postępuje z dźwiękiem rozmów, opcjonalnymi danymi dziecka, pamięcią przeglądarki, statystykami i usuwaniem danych."
+    },
+    "terms": {
+      "title": "Warunki korzystania — Call Santa Claus",
+      "description": "Warunki Call Santa Claus: rozmowy z AI, uczciwe korzystanie, minuty rozmów, dostępność usługi i prywatność."
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "Telefon od Świętego Mikołaja czeka — Zadzwoń do Świętego Mikołaja",
+      "description": "Ktoś przygotował telefon od Świętego Mikołaja. Otwórz je, gdy dziecko będzie gotowe na przywitanie Świętego Mikołaja.",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "Wklej link do swojego publicznego posta na Facebooku, Instagramie, YouTubie, TikToku lub w innym serwisie społecznościowym.",
+      "morePlatforms": "Więcej przykładów platform",
+      "url": "Link do wpisu",
+      "submit": "Wyślij do oceny",
+      "submitting": "Wysyłanie…",
+      "pending": "Twój wpis jest sprawdzany",
+      "sent": "Po sprawdzeniu wpisu wyślemy wynik na adres e-mail przypisany do Twojego konta.",
+      "invalid": "Podaj prawidłowy link HTTPS do wpisu.",
+      "title": "Twój pierwszy link do prezentu jest bezpłatny.",
+      "reward": "Prześlij nam link do swojego posta. Za każdy nowy post, który zatwierdzimy, możesz utworzyć 3 dodatkowe linki do prezentów.",
+      "instructions": "Pomóż nam dotrzeć z życzeniami Mikołaja do większej liczby dzieci. Udostępnij w mediach społecznościowych życzenia, które do Ciebie trafiły. Jeśli Twoje dziecko ma ochotę wystąpić w nagraniu, chętnie zobaczymy jego reakcję podczas oglądania. Umieść hashtag #agora w samym filmie."
+    },
+    "home": {
+      "title": "Podaruj dziecku<lineBreak/><emphasis>bezpłatną wideorozmowę ze Świętym Mikołajem.</emphasis>",
+      "mobileIntro": "Mikołaj przywita Twoje dziecko po imieniu.",
+      "body": "Udostępnij go dorosłym dziecka za pomocą wiadomości lub WhatsApp. Dziecko odbiera, słyszy, jak Mikołaj wypowiada jego imię, a następnie może rozmawiać na żywo.",
+      "callNow": "Zadzwoń do Mikołaja za darmo",
+      "sendCta": "Podaruj telefon od Mikołaja",
+      "disclosure": "AI Santa · 10 darmowych minut powitalnych · Obowiązują limity",
+      "stepsLabel": "Jak działa telefon od Świętego Mikołaja",
+      "steps": [
+        {
+          "title": "Powiedz trochę Mikołajowi",
+          "body": "Imię dziecka, od kogo pochodzi i jedna rzecz, o której należy wspomnieć."
+        },
+        {
+          "title": "Wyślij link",
+          "body": "Udostępnij go dorosłym dziecka za pomocą wiadomości lub WhatsApp."
+        },
+        {
+          "title": "Mikołaj dzwoni",
+          "body": "Dziecko odbiera, słyszy, jak Mikołaj wypowiada jego imię, a następnie może rozmawiać na żywo."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "DAR Z BIEGUNA PÓŁNOCNEGO",
+      "title": "Podaruj telefon od Mikołaja",
+      "intro": "Mikołaj wypowiada imię dziecka, wspomina o Tobie i dodaje krótką wiadomość. Otrzymasz link, który możesz wysłać dorosłemu dziecku.",
+      "name": "Imię dziecka",
+      "namePlaceholder": "Lilia",
+      "from": "Imię lub pseudonim nadawcy",
+      "fromPlaceholder": "Babcia Maja",
+      "topic": "O czym ma wspomnieć Mikołaj?",
+      "topics": {
+        "wish": "Ich świąteczne życzenie",
+        "proud": "Coś, co zrobili dobrze",
+        "cheer": "Trochę zachęty"
+      },
+      "detail": {
+        "wish": "Czego sobie życzą",
+        "proud": "Co oni zrobili",
+        "cheer": "Twoje słowa dla nich"
+      },
+      "detailPlaceholder": {
+        "wish": "czerwony rower",
+        "proud": "pomaganie w domu",
+        "cheer": "Wierzymy w Ciebie!"
+      },
+      "occasion": "Okazja",
+      "occasions": {
+        "christmas": "Boże Narodzenie",
+        "birthday": "Urodziny",
+        "hello": "Tylko żeby się przywitać"
+      },
+      "language": "Język",
+      "languageHint": "Wybierz język powitania i połączenia na żywo prezentu.",
+      "rules": "Święty Mikołaj czyta te słowa dziecku na głos, więc okazuj mu życzliwość. Żadnych linków, numerów telefonów i adresów.",
+      "preview": "Obejrzyj słowa Świętego Mikołaja",
+      "previewNote": "Jeśli dźwięk jest niedostępny, dziecko może przeczytać tę wiadomość.",
+      "create": "Utwórz łącze",
+      "creating": "Podsumowanie…",
+      "signInTitle": "Zaloguj się, aby wysłać prezent",
+      "signInBody": "Mikołaj chce tylko wiedzieć, kto wysyła ten prezent. To nic nie kosztuje, a formularz zostaje wypełniony.",
+      "signInGoogle": "Kontynuuj z Google",
+      "signInUnavailable": "Logowanie jest teraz niedostępne. Spróbuj ponownie później.",
+      "signingIn": "Otwieram Google’a…",
+      "signedInAs": "Zalogowałem się jako {{email}}",
+      "signOut": "Wyloguj się",
+      "freeAllowance": "Twój pierwszy link do prezentu jest bezpłatny.",
+      "allowance": "Dostępne linki do prezentów · {{remaining}}",
+      "cancel": "Nie teraz",
+      "email": "Twój e-mail",
+      "emailSent": "Wysłaliśmy link do logowania na {{email}}. Działa raz, przez 15 minut.",
+      "relation": "Stosunek do dziecka",
+      "relationPlaceholder": "Babcia",
+      "bengaliHint": "Napisane jest pozdrowienie bengalskie. Opcjonalna rozmowa na żywo jest prowadzona w języku angielskim.",
+      "storageNeeded": "Zezwól na zapisywanie danych w przeglądarce, aby zachować formularz podczas logowania.",
+      "stepFor": "Dla kogo?",
+      "stepFrom": "Od kogo?",
+      "stepMessage": "Co ma powiedzieć Mikołaj?",
+      "relations": {
+        "grandma": "Babcia",
+        "grandpa": "Dziadek",
+        "mom": "Mama",
+        "dad": "Tata",
+        "aunt": "Ciocia",
+        "uncle": "Wujek",
+        "other": "Inne"
+      },
+      "relationCustom": "Pokrewieństwo własnymi słowami",
+      "more": "Więcej opcji",
+      "previewTitle": "Mikołaj powie",
+      "previewSample": "Przykładowe imiona, dopóki nie wpiszesz swoich.",
+      "submitNote": "Za darmo. Przed utworzeniem linku zalogujesz się, a formularz pozostanie wypełniony.",
+      "emailPlaceholder": "ty@przyklad.pl",
+      "emailSentTitle": "Sprawdź skrzynkę",
+      "resendIn": "Wyślij ponownie za {{seconds}} s",
+      "resend": "Wyślij link ponownie",
+      "changeEmail": "Użyj innego adresu",
+      "orEmail": "Lub kontynuuj z e-mailem",
+      "emailSend": "Wyślij link",
+      "sending": "Wysyłanie…",
+      "emailRequired": "Najpierw wpisz swój e-mail.",
+      "signInFinePrint": "Po zalogowaniu otrzymasz jedną wiadomość powitalną.",
+      "googleCancelled": "Logowanie przez Google nie zostało dokończone. Spróbuj ponownie lub użyj e-maila."
+    },
+    "ready": {
+      "title": "Link do prezentu jest gotowy",
+      "copy": "Skopiuj link",
+      "copied": "Link skopiowany",
+      "linkLabel": "Link do prezentu",
+      "open": "Obejrzyj film od Mikołaja",
+      "another": "Wyślij inny",
+      "voiceLater": "Głos Świętego Mikołaja nie jest obecnie dostępny, więc dziecko zobaczy pisemną wiadomość od Świętego Mikołaja.",
+      "liveUnavailable": "Czat na żywo z prezentami jest na dziś pełny. Dziecko nadal otrzymuje wiadomość od Świętego Mikołaja.",
+      "sendTo": "Wyślij go opiekunowi dziecka: {{name}}",
+      "previewCaption": "Co zobaczą",
+      "shareNative": "Udostępnij…",
+      "sendWith": "Wyślij przez",
+      "orChooseApp": "Albo wybierz aplikację",
+      "moreApps": "Więcej aplikacji",
+      "fewerApps": "Mniej aplikacji",
+      "qrLabel": "Kod QR linku do prezentu dla {{app}}",
+      "qrTitle": "Zeskanuj w {{app}}",
+      "qrBody": "Otwórz {{app}}, zeskanuj ten kod i prześlij stronę na czat.",
+      "copyMessage": "Kopiuj wiadomość i link",
+      "copiedFor": "Skopiowano wiadomość i link. Wklej je w {{app}}.",
+      "openApp": "Otwórz {{app}}",
+      "message": "Wiadomość",
+      "editMessage": "Edytuj",
+      "resetMessage": "Przywróć",
+      "messageHint": "Link zostanie dodany na końcu.",
+      "worksUntil": "Ważny do {{date}}",
+      "liveIncluded": "{{minutes}} min rozmowy na żywo w zestawie",
+      "stored": "Przechowujemy imiona do tego czasu. Możesz je usunąć w każdej chwili."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, Mikołaj ma życzenia specjalnie dla Ciebie! Otwórz rozmowę wideo i posłuchaj. Uściski, {{sender}}",
+      "emailSubject": "Życzenia od Mikołaja dla {{name}}",
+      "emailTips": "Otwórz link, włącz dźwięk i zaloguj się, aby odebrać.",
+      "emailSignoff": "Z miłością,\n{{sender}}",
+      "ogTitle": "Życzenia od Mikołaja dla {{name}}",
+      "ogDescription": "Otwórz rozmowę wideo i posłuchaj życzeń.",
+      "imageEyebrow": "Połączenie przychodzące",
+      "imageTitle": "{{recipient}}, dzwoni Mikołaj!",
+      "imageCta": "Odbierz połączenie",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "Wiadomości",
+        "email": "E-mail"
+      }
+    },
+    "mine": {
+      "details": "Zobacz szczegóły",
+      "title": "Twój Mikołaj dzwoni",
+      "empty": "Prezenty, które wyślesz, pojawią się tutaj.",
+      "unnamed": "Wezwanie Świętego Mikołaja",
+      "forName": "Dla {{name}}",
+      "sent": "Wysłano {{date}}",
+      "opened": "Otwarty",
+      "played": "Wiadomość została wysłuchana",
+      "called": "Rozmawiałem na żywo",
+      "waiting": "Jeszcze nie otwarte",
+      "expired": "Wygasło",
+      "minutesLeft": "Pozostał czat na żywo {{time}}",
+      "storedNames": "Imiona i wiadomości są usuwane, gdy link wygaśnie. Usuń prezent, aby skasować je wcześniej.",
+      "deleted": "Prezent usunięty. Jego link już nie działa.",
+      "deleteFailed": "Nie udało się usunąć. Spróbuj ponownie.",
+      "delete": "Usuń",
+      "deleteFor": "Usuń prezent dla: {{name}}",
+      "deleteConfirm": "Usunąć ten prezent? Jego link przestanie działać."
+    },
+    "blessing": {
+      "listenRecording": "Posłuchaj nagrania",
+      "audioPlay": "Odtwórz nagranie",
+      "audioPause": "Wstrzymaj nagranie",
+      "audioProgress": "Pozycja odtwarzania",
+      "shareLink": "Udostępnij ten link",
+      "prompt": "Podziel się życzeniami Mikołaja z bliskimi i dodaj kilka słów od siebie.",
+      "saveVideo": "Pobierz film",
+      "uploadVideo": "Prześlij pobrany film do {{app}}.",
+      "callAgain": "Porozmawiaj z Mikołajem jeszcze raz",
+      "shareTitle": "Święty Mikołaj życzył mi wesołych świąt!",
+      "shareDescription": "Zaskocz bliską osobę spersonalizowaną rozmową wideo ze Świętym Mikołajem.",
+      "shareCta": "Podaruj rozmowę z Mikołajem",
+      "message": "Niech Twoje święta będą pełne śmiechu, uścisków i odrobiny magii z bieguna północnego.",
+      "signature": "Ściskam, Święty Mikołaj",
+      "exchange": "Masz już za sobą rozmowę ze Świętym Mikołajem!",
+      "greeting": "Pamiątka po wyjątkowych pozdrowieniach od Świętego Mikołaja.",
+      "gift": "Święty Mikołaj zostawił dla Ciebie wyjątkowe życzenia.",
+      "save": "Zapisz obraz",
+      "share": "Udostępnij życzenia",
+      "copied": "Skopiowano. Możesz wkleić życzenia do wiadomości.",
+      "saveFailed": "Nie udało się zapisać obrazu. Spróbuj ponownie.",
+      "shareFailed": "Nie udało się udostępnić życzeń. Możesz zapisać obraz.",
+      "videoPending": "Przygotowujemy film od Mikołaja…",
+      "videoUnavailable": "Film od Mikołaja jest teraz niedostępny.",
+      "videoShareFailed": "Nie udało się udostępnić filmu. Możesz go pobrać.",
+      "videoReady": "Film od Mikołaja jest gotowy."
+    },
+    "receive": {
+      "loading": "Otwieram połączenie od Świętego Mikołaja…",
+      "waitingTitle": "{{from}} przygotował telefon od Świętego Mikołaja dla {{name}}",
+      "waitingBody": "Przygotuj {{name}} i włącz dźwięk. Po dotknięciu przycisku zacznie dzwonić wezwanie Świętego Mikołaja.",
+      "ring": "Niech Mikołaj zadzwoni",
+      "incoming": "Święty Mikołaj",
+      "incomingStatus": "dzwoni do {{name}}…",
+      "incomingFrom": "Prezent od {{from}}",
+      "answer": "Odbierz",
+      "decline": "Nie teraz",
+      "preparing": "Mikołaj zbiera…",
+      "playing": "Mikołaj mówi",
+      "replay": "Usłysz to jeszcze raz",
+      "showText": "Przeczytaj słowa Świętego Mikołaja",
+      "textOnly": "W tej chwili nie można odtworzyć głosu Świętego Mikołaja. Oto jego wiadomość:",
+      "talkLive": "Porozmawiaj z Mikołajem na żywo",
+      "talkLiveIncluded": "W zestawie z tym prezentem znajduje się {{time}} czatu na żywo.",
+      "talkLiveOwn": "Minuty na żywo tego prezentu zostały wykorzystane. Czat wykorzystuje darmowe minuty tej przeglądarki.",
+      "liveCapacity": "Czat na żywo z prezentami jest dziś pełny. Spróbuj ponownie jutro lub zadzwoń do Świętego Mikołaja, korzystając z bezpłatnych minut dostępnych w tej przeglądarce.",
+      "endTitle": "Wesołych Świąt, {{name}}!",
+      "endBody": "Co chciałbyś zrobić dalej?",
+      "thank": "Powiedz {{from}}, że {{name}} ma to",
+      "thankText": "{{name}} odebrał telefon od Świętego Mikołaja! Dziękuję, {{from}} 🎅",
+      "thankCopied": "Wiadomość skopiowana. Wklej go do {{from}}.",
+      "sendAnother": "Wyślij wezwanie Świętego Mikołaja do innego dziecka",
+      "callSanta": "Zadzwoń do Świętego Mikołaja, korzystając z darmowych minut",
+      "invalidTitle": "Ten link do rozmowy ze Świętym Mikołajem nie działa",
+      "invalidBody": "Może brakować części linku. Poproś nadawcę o ponowne udostępnienie lub sam zadzwoń do Świętego Mikołaja.",
+      "expiredTitle": "To wezwanie Świętego Mikołaja wygasło",
+      "expiredBody": "Poproś nadawcę o nowy link lub sam zadzwoń do Świętego Mikołaja.",
+      "removedTitle": "Ten telefon od Mikołaja został usunięty",
+      "removedBody": "Nadawca usunął ten link. Poproś o nowy albo zadzwoń do Mikołaja sam.",
+      "limitedBody": "Z tej sieci otwarto zbyt wiele linków. Odczekaj minutę i otwórz go ponownie."
+    },
+    "script": {
+      "hello": "Ho, ho, ho! Witaj, {{name}}! To Święty Mikołaj woła aż z Bieguna Północnego.",
+      "from": "{{from}} poprosił mnie o wykonanie bardzo specjalnego telefonu.",
+      "senderWithRelation": "{{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "Święta Bożego Narodzenia już blisko, a elfy są zajęte w warsztacie.",
+        "birthday": "I słyszałem, że są twoje urodziny! Wszystkiego najlepszego od wszystkich na Biegunie Północnym.",
+        "hello": "Chciałem tylko przesłać Ci ciepłe pozdrowienia z zaśnieżonego Bieguna Północnego."
+      },
+      "topic": {
+        "wish": "{{from}} mówi mi, że masz specjalne życzenia świąteczne. Uwielbiam słuchać życzeń dzieci!",
+        "wishDetail": "{{from}} mówi mi, że życzysz sobie {{detail}}. Cóż za wspaniałe pragnienie, o którym można marzyć!",
+        "proud": "{{from}} jest z Ciebie bardzo dumny w tym roku i ja też.",
+        "proudDetail": "{{from}} jest z Ciebie bardzo dumny za {{detail}}. To rozweseliło elfy!",
+        "cheer": "{{from}} chce, abyś wiedział, jak bardzo jesteś kochany.",
+        "cheerDetail": "{{from}} poprosił mnie, żebym ci to powiedział: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Bądź dalej wspaniały, {{name}}. Wesołych Świąt!",
+        "birthday": "Życzymy magicznych urodzin, {{name}}. Ho, ho, ho!",
+        "hello": "Świeć dalej, {{name}}. Ho, ho, ho!"
+      }
+    },
+    "account": {
+      "title": "Konto nadawcy prezentu",
+      "body": "Zaloguj się, aby zadzwonić do Mikołaja lub odebrać jego połączenie. Przechowujemy Twój e-mail oraz to, co wpisałeś/wpisałaś przy każdym prezencie (imię dziecka, Twoje imię i pokrewieństwo, temat, krótką wiadomość, okazję i język), a także jego status (otwarty, wiadomość wysłuchana, rozmowa na żywo). Dane prezentu są usuwane, gdy link wygaśnie – 30 dni po utworzeniu – albo gdy usuniesz prezent. Usunięcie konta usuwa wszystkie. E-maile do logowania wysyłamy przez Resend.",
+      "notSignedIn": "Zaloguj się, aby zadzwonić do Mikołaja lub odebrać jego połączenie.",
+      "signedInAs": "Zalogowałem się jako {{email}}",
+      "signOut": "Wyloguj się",
+      "delete": "Usuń konto",
+      "deleteConfirm": "Usunąć swoje konto, prezenty i powiązane z nimi linki?",
+      "deleted": "Twoje konto zostało usunięte.",
+      "deleteFailed": "Nie mogliśmy usunąć Twojego konta. Spróbuj ponownie."
+    },
+    "errors": {
+      "invalid": "Coś w tym prezencie jest nie tak. Sprawdź to i spróbuj ponownie.",
+      "required": "Proszę to wypełnić.",
+      "length": "Zachowaj to jako znaki {{max}}.",
+      "characters": "Proszę używać wyłącznie liter, np. imienia.",
+      "link": "Linki nie są tu dozwolone.",
+      "contact": "Proszę pominąć numery telefonów, adresy e-mail i nazwy użytkowników.",
+      "blocked": "Mikołaj nie może tego powiedzieć. Proszę napisać coś miłego.",
+      "tooMany": "Za dużo żądań w tej chwili. Spróbuj ponownie później.",
+      "accountLimit": "Prześlij mój wpis",
+      "accountSeason": "Wysłałeś wszystkie zaproszenia do Świętego Mikołaja w tym sezonie.",
+      "accountDay": "Wysłałeś dzisiejsze zaproszenia od Świętego Mikołaja. Więcej możesz wysłać jutro.",
+      "signIn": "Zaloguj się, aby wysłać telefon do Świętego Mikołaja.",
+      "voiceUnavailable": "Głos Świętego Mikołaja jest obecnie niedostępny.",
+      "expired": "Ten link do rozmowy ze Świętym Mikołajem wygasł.",
+      "removed": "To wezwanie Świętego Mikołaja nie jest już dostępne.",
+      "liveCapacity": "Czat na żywo z prezentami jest dziś pełny.",
+      "liveBusy": "Ktoś już rozmawiał z Mikołajem na temat tego prezentu. Spróbuj ponownie za kilka minut.",
+      "email": "Proszę podać prawidłowy adres e-mail."
+    },
+    "welcomeEmail": {
+      "subject": "Witamy w Call Santa Claus",
+      "title": "Pozdrowienia od Mikołaja dla Twojej rodziny",
+      "body": "Pierwszy link z prezentem jest bezpłatny. Podaj imię dziecka i napisz, o czym ma wspomnieć Mikołaj. Wyślij link opiekunowi, aby mogli otworzyć go razem w dogodnej chwili."
+    },
+    "email": {
+      "subject": "Twój link do logowania do Świętego Mikołaja",
+      "heading": "Twój link do logowania do Świętego Mikołaja",
+      "body": "Naciśnij przycisk, aby się zalogować. Link działa jednorazowo i wygasa za {{minutes}} minut.",
+      "button": "Zaloguj się",
+      "ignore": "Jeśli nie prosiłeś o to, możesz zignorować tego e-maila."
+    }
+  }
+}

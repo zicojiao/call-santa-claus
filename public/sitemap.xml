@@ -1,7 +1,1203 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://example.com/how-it-works</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://example.com/privacy</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://example.com/terms</loc><lastmod>2026-11-30</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://example.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/de</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/it</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/pt-br</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/nl</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/pl</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/ja</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/ko</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-cn</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-tw</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/hi</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/bn</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/id</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+  </url>
+  <url>
+    <loc>https://example.com/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/de/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/it/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/pt-br/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/nl/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/pl/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/ja/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/ko/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-cn/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-tw/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/hi/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/bn/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/id/how-it-works</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/how-it-works"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/how-it-works"/>
+  </url>
+  <url>
+    <loc>https://example.com/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/de/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/it/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/pt-br/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/nl/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/pl/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/ja/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/ko/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-cn/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-tw/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/hi/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/bn/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/id/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/privacy"/>
+  </url>
+  <url>
+    <loc>https://example.com/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/de/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/it/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/pt-br/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/nl/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/pl/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/ja/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/ko/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-cn/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/zh-tw/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/hi/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/bn/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
+  <url>
+    <loc>https://example.com/id/terms</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://example.com/pt-br/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://example.com/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://example.com/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://example.com/ja/terms"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://example.com/ko/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://example.com/zh-cn/terms"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://example.com/zh-tw/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://example.com/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://example.com/bn/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://example.com/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/terms"/>
+  </url>
 </urlset>

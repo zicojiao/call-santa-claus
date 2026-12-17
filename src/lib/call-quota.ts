@@ -1,6 +1,5 @@
-import policy from "./demo-policy.json";
-export const BROWSER_DAILY_CALLS = policy.browserDailyCalls;
-export const NETWORK_DAILY_CALLS = policy.networkDailyCalls;
+export const BROWSER_DAILY_CALLS = 12;
+export const NETWORK_DAILY_CALLS = 60;
 export type DailyQuota = { day: string; count: number; pending?: Record<string, true> };
 export type CallLimit = { remaining: number; resetsAt: string; kind: 'browser' | 'network' };
 export function dailyQuota(stored: DailyQuota | undefined, now = Date.now()): DailyQuota {

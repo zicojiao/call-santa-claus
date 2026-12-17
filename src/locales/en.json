@@ -1,4 +1,8 @@
 {
+  "callCredits": {
+    "voice": "Voice Agent by",
+    "avatar": "Digital Avatar by"
+  },
   "launch": {
     "starting": "Starting Call Santa Claus",
     "poweredBy": "Powered by"
@@ -18,7 +22,8 @@
     "tryAgain": "Try again",
     "requestTimedOut": "This is taking too long. Check your connection and try again.",
     "networkUnavailable": "You seem to be offline. Reconnect to the internet, then try again.",
-    "close": "Close"
+    "close": "Close",
+    "websiteLanguage": "Language"
   },
   "voice": {
     "openingALineToTheNorthPole": "Calling the North Pole…",
@@ -47,7 +52,7 @@
     "microphoneDenied": "Microphone access is blocked. Allow the microphone in your browser’s site settings, then try again.",
     "microphoneMissing": "No microphone was found. Connect a microphone or try a device with one.",
     "microphoneBusy": "Your microphone is busy or unavailable. Close other apps using it, then try again.",
-    "browserUnsupported": "Voice calls need a supported browser with microphone access. Open this site in Safari, Chrome, or Edge.",
+    "browserUnsupported": "Video calls need a supported browser with microphone access. Open this site in Safari, Chrome, or Edge.",
     "connectionTimeout": "We couldn’t reach the North Pole. Please call again.",
     "permissionHelp": "If your browser asks, choose Allow to use your microphone. You can cancel at any time.",
     "thinking": "{{name}} is thinking…",
@@ -77,7 +82,7 @@
     "playbackTimedOut": "Sound stayed blocked, so we stopped the call. Check your browser sound settings before trying again.",
     "replyDelayed": "Waiting to hear from the North Pole…",
     "failureUsage": "Time used: {{time}}.",
-    "failurePending": "The call has stopped on this device. Usage is still being confirmed; check Minutes before trying again.",
+    "failurePending": "The call has stopped on this device. Usage is still being confirmed.",
     "northPole": "The North Pole",
     "more": "More",
     "captionsButton": "Captions",
@@ -86,8 +91,7 @@
     "callAgain": "Call again"
   },
   "calls": {
-    "aHelloFromTheNorthPole": "A HELLO FROM THE NORTH POLE",
-    "santaAndHisFriendsAreOnlyA": "Let your child talk to Santa online in a live AI conversation, with video when available. Start with 10 free welcome minutes, with usage limits. No download or phone number needed.",
+    "santaAndHisFriendsAreOnlyA": "See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.",
     "findYourChristmasFriend": "Find your Christmas friend",
     "meetYourChristmasFriends": "Talk to Santa and his North Pole friends",
     "readyToChat": "Ready to chat",
@@ -95,7 +99,7 @@
     "cozyConversations": "COZY CONVERSATIONS",
     "aLittleAdventure": "A LITTLE ADVENTURE",
     "youreInOnTheMagic": "Easy to set up together",
-    "yourFavoriteCharactersReadyToChat": "Optional details. No account to create.",
+    "yourFavoriteCharactersReadyToChat": "Add a first name or Christmas wish if you like. It’s optional.",
     "realConversationLittleWonders": "Real conversation, little wonders",
     "aiVoiceCharactersWhoListenAndRespond": "AI voice characters who listen and respond.",
     "personalizeYourCalls": "Personalize your calls",
@@ -126,7 +130,6 @@
     "tryVoiceCall": "Try voice call",
     "callAgain": "Call again",
     "heroCallSanta": "Call Santa for your child",
-    "heroDisclosure": "AI conversation · Camera optional · No profile required",
     "familyStepsLabel": "Getting ready for your child’s call",
     "familySteps": [
       {
@@ -152,7 +155,9 @@
     "soundCheckError": "The chime could not play. Check your device volume and try again.",
     "connectedTimeOnly": "Minutes start when you connect.",
     "preflightDisclosure": "AI voice · Microphone required",
-    "noMinutesTitle": "Not enough call time"
+    "noMinutesTitle": "Not enough call time",
+    "callsInEnglishNotice": "Calls are in English for now.",
+    "signInRequired": "Sign in to call Santa"
   },
   "minutes": {
     "yourMinutesAreReadyEnjoyALittle": "Your minutes are ready. Enjoy a little more magic!",
@@ -218,7 +223,6 @@
     "settingsIntro": "A few details for a more personal hello.",
     "childrenTitle": "Children",
     "childrenHint": "Optional. Add up to four children.",
-    "callLanguage": "Call language",
     "installApp": "Add to Home Screen",
     "nameExample": "First name",
     "wishExample": "A toy train",
@@ -236,10 +240,10 @@
   },
   "meta": {
     "callSantaClausALittleChristmasMagic": "Call Santa Claus — A little Christmas magic",
-    "makeALittleChristmasMagicPersonalizedConversations": "Give your child a little Christmas magic with a live AI Santa voice call. Optional personalization, natural replies, and no camera needed.",
+    "makeALittleChristmasMagicPersonalizedConversations": "Give your child a little Christmas magic with a live AI Santa video call. Optional personalization, natural replies, and no camera needed.",
     "thisPathIsALittleSnowy": "This path is a little snowy.",
     "backToTheNorthPole": "Back to the North Pole",
-    "shareAlt": "Call Santa Claus — live AI voice conversations, with a snowy North Pole village and Santa-phone logo.",
+    "shareAlt": "Santa smiles inside a gold ring above a snowy village.",
     "operatingSystem": "Web browser",
     "browserRequirements": "Requires JavaScript, internet access, and microphone permission for calls"
   },
@@ -290,21 +294,20 @@
     "paymentHasNotBeenVerifiedPleaseTry": "Payment has not been verified. Please try again shortly.",
     "notFound": "Not found",
     "theServiceIsTemporarilyUnavailablePleaseTry": "The service is temporarily unavailable. Please try again.",
-    "todaysCallLimitHasBeenReachedPlease": "You’ve used today’s call allowance in this browser. Your remaining minutes will still be here when the limit resets.",
+    "todaysCallLimitHasBeenReachedPlease": "You’ve used today’s 12 calls in this browser. Your remaining minutes will still be here when the limit resets.",
     "aCallIsAlreadyOpenEndIt": "A call is already open. End it before starting another.",
     "youNeedMoreCallMinutes": "You need more call minutes.",
     "callDoesNotMatchThisBrowser": "Call does not match this browser.",
     "pleaseCheckTheFamilyDetailsAndTry": "Please check the family details and try again.",
     "theNorthPoleCouldNotConnectPlease": "The North Pole could not connect. Please try again. No minutes are used before your call connects.",
     "networkCallLimit": "This shared network has reached its daily call limit. Your remaining minutes are safe; try again after the reset time.",
-    "videoUnavailable": "Santa video is unavailable. Please try a voice call.",
-    "videoCapacityUnavailable": "Santa’s video line is unavailable right now. You can try a voice call instead."
+    "videoUnavailable": "Santa’s picture isn’t coming through. Try again",
+    "videoCapacityUnavailable": "Santa’s video line is at capacity right now."
   },
   "footer": {
     "privacy": "Privacy",
     "terms": "Terms",
     "contact": "Contact",
-    "independent": "An independent project. A little North Pole magic.",
     "navigation": "Useful links",
     "how": "How it works"
   },
@@ -314,7 +317,7 @@
     "contactText": "Questions or data requests:",
     "privacy": {
       "title": "Privacy Policy",
-      "description": "How Call Santa Claus handles call audio, optional child details, browser storage, and data deletion.",
+      "description": "How Call Santa Claus handles call audio, optional child details, browser storage, analytics, and data deletion.",
       "intro": "How we handle your information when you call Santa.",
       "sections": [
         {
@@ -326,12 +329,20 @@
           "body": "Calls send microphone audio and conversation text to communication and AI services. Video calls also use an avatar service. Your camera is off by default; optional self-preview stays on your device. This app does not save call recordings or full transcripts. Providers apply their own retention practices. Ending a call stops microphone and camera access."
         },
         {
+          "title": "Gift calls and sender accounts",
+          "body": "To send a Santa call, sign in with Google or a one-time email from Resend. We keep the sender’s account and email. For each gift we store what the sender entered: the child’s first name, the sender’s name and relation, the topic, the short message, the occasion and language, plus limits and status. Anyone with the link sees the child’s first name and the sender in the link preview, and the full message on the gift page. Gift details are deleted when the link expires (30 days after it is made) or as soon as the sender deletes the gift; deleting the account deletes all its gifts. Our voice and AI providers process the details to speak Santa’s greeting during the call. Sign in before making or answering a Santa call. The sender sees whether the gift was opened, the greeting finished or a call connected, never the child’s conversation. After you sign in, we’ll send you a one-time welcome email."
+        },
+        {
           "title": "Storage and security",
-          "body": "A session cookie, lasting up to one year, links this browser to your minutes and history. We keep your balance, up to 50 recent call records, and active-session information. Hosting and processing services receive technical data needed to run the service; an IP-derived value helps prevent abuse."
+          "body": "A session cookie, lasting up to one year, links this browser to your minutes and history. If you choose a website language, a preference cookie remembers it for up to one year. We keep your balance, up to 50 recent call records, and active-session information. Hosting and processing services receive technical data needed to run the service; an IP-derived value helps prevent abuse."
         },
         {
           "title": "Your choices",
-          "body": "Use Clear family data in Settings to remove profiles, call history, and remaining minutes. Necessary security records are kept separately. Browser storage can also be cleared, but minutes do not transfer between browsers. We update this policy as the service changes."
+          "body": "Under Privacy & data, you can clear family profiles, call history and remaining minutes, or delete your gift account and gift records. Necessary security records and any payment identifiers are kept separately. Browser storage can also be cleared, but minutes do not transfer between browsers. Analytics reports are separate and are not erased by clearing family data. We update this policy as the service changes."
+        },
+        {
+          "title": "Call diagnostics",
+          "body": "For service monitoring and troubleshooting, we send call milestones, referral categories and approximate country or region to a restricted Feishu operations channel. For signed-in callers, call notices can include the account name, site account ID and verified email. For guests, notices may show a temporary visit reference. We omit identity, referral and location when Do Not Track or Global Privacy Control is enabled. Notices contain no call audio, transcripts or child profile details. The same account details can appear in Agora Recipes click notices."
         }
       ]
     },
@@ -346,7 +357,7 @@
         },
         {
           "title": "Fair use",
-          "body": "Use the service lawfully. Do not bypass limits, misuse credentials, disrupt calls, or share content without permission. Avoid private or sensitive information about yourself or others."
+          "body": "Use the service lawfully. Do not bypass limits, misuse credentials, disrupt calls, or share content without permission. Send gift calls only to children whose grown-ups will welcome them, and keep messages kind: no pranks, insults or personal information. Avoid private or sensitive information about yourself or others."
         },
         {
           "title": "Minutes and availability",
@@ -360,25 +371,23 @@
     }
   },
   "languages": {
-    "en": "English",
-    "es": "Español",
-    "fr": "Français",
-    "de": "Deutsch",
-    "it": "Italiano",
-    "pt": "Português",
-    "zh": "中文"
+    "en": "English"
   },
   "seo": {
     "home": {
       "path": "/",
-      "title": "Call Santa Claus Online — Free AI Voice Calls for Kids",
-      "description": "Call Santa online and let your child talk to an AI Santa in real time. Start with 10 free welcome minutes. No download or phone number needed. Limits apply.",
+      "title": "Call Santa Claus Online Free — Video Call or Send a Santa Call",
+      "description": "Santa greets your child by name and knows who sent the surprise. Share the link by text or WhatsApp, then let them meet Santa on video.",
+      "shareTitle": "Send a Video Call from Santa Claus",
+      "shareImageTitle": "A video call from Santa",
+      "shareImageCta": "Send a Santa Call",
+      "shareDescription": "Share a gift link. Santa greets your child by name, tells them who sent the surprise, and chats with them live on video.",
       "index": true
     },
     "how": {
       "path": "/how-it-works",
       "title": "How to Call Santa Online — Free Calls, Setup & FAQs",
-      "description": "Learn how to call Santa online, personalize an AI conversation, use your free minutes, and fix microphone issues. Voice and optional video explained.",
+      "description": "See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.",
       "index": true
     },
     "minutes": {
@@ -387,16 +396,10 @@
       "description": "See your browser’s remaining call time and recent Christmas conversations. Minute purchases are currently unavailable.",
       "index": false
     },
-    "settings": {
-      "path": "/parents",
-      "title": "Your Call Settings — Call Santa Claus",
-      "description": "Choose a conversation language, personalize calls with optional details, or clear your browser’s family data.",
-      "index": false
-    },
     "privacy": {
       "path": "/privacy",
       "title": "Privacy Policy — Call Santa Claus",
-      "description": "How Call Santa Claus handles call audio, optional child details, browser storage, and data deletion.",
+      "description": "How Call Santa Claus handles call audio, optional child details, browser storage, analytics, and data deletion.",
       "index": true
     },
     "terms": {
@@ -404,17 +407,23 @@
       "title": "Terms of Use — Call Santa Claus",
       "description": "Terms for Call Santa Claus: AI conversations, fair use, call minutes, service availability, and privacy.",
       "index": true
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "A Call from Santa Is Waiting — Call Santa Claus",
+      "description": "Someone prepared a call from Santa. Open it when the child is ready to hear Santa say hello.",
+      "index": false
     }
   },
   "publicContent": {
     "eyebrow": "A LITTLE NORTH POLE KNOW-HOW",
     "title": "How to call Santa online",
-    "intro": "Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Mrs. Claus and Comet are here for more North Pole fun.",
+    "intro": "See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.",
     "howTitle": "Start a Santa call in three steps",
     "steps": [
       {
         "title": "Prepare a little surprise",
-        "body": "Start with Santa. Add optional details in Settings, or call without a profile. No account or phone number is needed."
+        "body": "Sign in before making or answering a Santa call. Add a first name or Christmas wish if you like. It’s optional."
       },
       {
         "title": "Check the sound together",
@@ -441,19 +450,27 @@
       },
       {
         "question": "Is this a Santa video call or FaceTime call?",
-        "answer": "Voice calls are available for all three characters. When offered in Santa’s call settings, video adds a live AI-animated Santa. It is not FaceTime or a real person. Your camera is off by default; the optional self-preview stays on your device. The preparation screen shows the available call time."
+        "answer": "See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it."
       },
       {
         "question": "Can I call Santa online without downloading an app?",
-        "answer": "Yes. Open this website in a supported browser, choose Santa, and allow microphone access when you start the call. Installing the website as an app is optional; an internet connection is required."
+        "answer": "Yes. Open a Santa gift link in a supported browser, sign in, and allow microphone access when you answer. You need an internet connection. Installing the app is optional."
       },
       {
-        "question": "Can Santa call me first or at a scheduled time?",
-        "answer": "No. You start the conversation by choosing Santa and pressing Start the call. This version does not offer incoming telephone calls, scheduled calls, or background dialing."
+        "question": "Can Santa call my child?",
+        "answer": "Yes, with a gift link. Fill in the form on the home page, sign in, and send the link. When the child’s grown-up opens it, the child sees an incoming call from Santa, answers, and hears a short personal message. This website does not place telephone calls or schedule calls."
+      },
+      {
+        "question": "How do I send a call from Santa to a child?",
+        "answer": "Enter the child’s first name, the sender’s name and relationship, one thing for Santa to mention, and the occasion. Sign in with Google or an emailed link, then share the link with the child’s grown-up. Each gift includes a short personal message from Santa and 3 minutes of live chat that everyone who opens the link shares. Your first gift link is free. To send Santa’s greetings to more children, please help us spread the word by sharing the greeting you received from Santa on social media. If your child is happy to be filmed, we’d love to see their reaction as they watch. Please include the hashtag #agora in the video itself. Send us the link to your post. For each new post we approve, you can create 3 more gift links."
+      },
+      {
+        "question": "What does the child see when they open a gift link?",
+        "answer": "Sign in before making or answering a Santa call. An incoming call from Santa. After answering, Santa says their name, mentions who sent the call, and shares a short message. The child can then talk with an AI Santa in the gift language when voice is available. The sender sees whether the gift was opened, the greeting finished or a call connected, never the child’s conversation."
       },
       {
         "question": "How long can a Santa call last?",
-        "answer": "The preparation screen shows the time available for the selected character and call mode. Each call is limited by the configured duration and your remaining balance. Only connected call time is counted."
+        "answer": "Each Santa video call lasts up to two minutes, subject to your remaining balance. Only connected time counts."
       },
       {
         "question": "Can I personalize a Santa call?",
@@ -461,7 +478,7 @@
       },
       {
         "question": "Which languages can I use to talk to Santa?",
-        "answer": "The website is currently in English. Conversation settings offer English, Spanish, French, German, Italian, Portuguese, and Chinese; voice quality and recognition can vary by language."
+        "answer": "Calls are in English for now."
       },
       {
         "question": "Are Santa calls recorded?",
@@ -473,7 +490,7 @@
       },
       {
         "question": "Can I use my minutes on another device or offline?",
-        "answer": "Voice calls require an internet connection. The installed app can show an offline help page, but cannot place offline calls. Minute balances belong to this browser session and are not automatically transferred between devices."
+        "answer": "Video calls require an internet connection. The installed app can show an offline help page, but cannot place offline calls. Minute balances belong to this browser session and are not automatically transferred between devices."
       }
     ],
     "helpTitle": "Help with your Santa call",
@@ -486,7 +503,7 @@
   },
   "offline": {
     "title": "The North Pole is a little out of reach.",
-    "description": "You appear to be offline. Connect to the internet to start a voice call or reload the site.",
+    "description": "You appear to be offline. Connect to the internet to start a video call or reload the site.",
     "privacy": "Your calls, profile details, and minute balance are not stored in the offline cache.",
     "retry": "Try again",
     "pageTitle": "Offline — Call Santa Claus",
@@ -500,7 +517,9 @@
     "body": "Want to make one of your own? Explore open-source examples and step-by-step guides on Agora Recipes to build and deploy a Christmas voice toy for friends and children.",
     "cta": "Build your own",
     "newTab": "Opens in a new tab.",
-    "headerLabel": "Open-source on Agora Recipes"
+    "headerLabel": "Open source on <brand/> Recipes",
+    "capacityBody": "This project is open source. Build your own Santa calling app at Agora Recipes.",
+    "capacityCta": "Agora Recipes"
   },
   "machineReadable": {
     "links": "Links",
@@ -509,8 +528,8 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "contact": "Contact",
-    "recipesCatalog": "Agora Recipes catalog",
-    "recipesStatus": "a separate developer learning resource; a product-specific recipe is not yet published.",
+    "recipesCatalog": "Call Santa Claus tutorial on Agora Recipes",
+    "recipesStatus": "The tutorial is now live and shows you how to build your own Santa calling app.",
     "updated": "Updated",
     "publicNotice": "This is public product information, not personalized account data.",
     "productInformation": "Product information",
@@ -523,7 +542,9 @@
     "privacyDescription": "actual data handling.",
     "termsDescription": "use of the experience.",
     "limitationsTitle": "Important limitations",
-    "limitations": "AI voice role-play with static portraits and an optional Santa video call when available. The avatar is AI-animated, not a real person. No telephone or FaceTime service; your camera is off by default and optional self-preview stays local. Internet and microphone access are required for calls. Duration and usage allowances are set by the operator. Minute purchases are disabled. Website UI is English. Personal balances and profiles are not public documentation."
+    "limitations": "See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it. Calls are in English for now.",
+    "otherLanguages": "Other languages",
+    "otherLanguagesDescription": "The website is translated into these languages, each at its own URL. Calls are currently in English only."
   },
   "season": {
     "signoff": "With love from the North Pole."
@@ -559,7 +580,8 @@
     "preparingCall": "Preparing your call…",
     "callDownloadFailed": "We couldn’t prepare your call. Check your connection and reload the page.",
     "reloadPage": "Reload page",
-    "dailyPolicy": "A daily connected-call limit applies to each browser. A shared-network limit also applies. Failed connections do not use a call."
+    "dailyPolicy": "Up to 12 connected calls per browser each day. A shared-network limit also applies. Failed connections do not use a call.",
+    "videoCapacityTitle": "Santa’s video line is full"
   },
   "preparation": {
     "personalize": "Add a name or wish (optional)",
@@ -575,14 +597,13 @@
     "choose": "Call type",
     "voiceShort": "Voice",
     "videoShort": "Video",
-    "preview": "Preview",
     "voice": "Voice call",
     "video": "Video call",
     "start": "Start video call",
     "disclosure": "AI Santa · live animated video",
-    "explanation": "See an AI-animated Santa while you talk, for the time shown before calling. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.",
+    "explanation": "See an AI-animated Santa while you talk, for up to 2 minutes. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.",
     "pictureUnavailable": "Santa’s picture isn’t coming through.",
-    "unavailable": "Santa video is unavailable. Please try a voice call.",
+    "unavailable": "Santa’s picture isn’t coming through. Try again",
     "localPreview": "Your private camera preview",
     "cameraOn": "Camera on",
     "cameraOff": "Camera off",
@@ -603,11 +624,8 @@
     "done": "Got it",
     "offline": "You’re offline. Calls need an internet connection.",
     "updateTitle": "A fresh version of Call Santa is ready.",
-    "update": "Update and reopen",
-    "updating": "Updating…",
-    "updateLater": "Finish your call or save your changes and leave this page before updating.",
-    "closeTabs": "Close your other Call Santa tabs or app windows, then try again.",
-    "updateRetry": "The update is not ready yet. Please try again later.",
+    "updateAfterCall": "The app will update after your call.",
+    "updateAfterSave": "The app will update when you finish saving your changes.",
     "browserNote": "If you do not see an install option, open this website in Safari on iPhone or Chrome on Android. Installation is optional; you can keep using the website.",
     "balanceNote": "Calls still need the internet. Installation does not add minutes. Some browsers keep the installed app’s balance and settings separate from the website.",
     "steps": {
@@ -629,5 +647,338 @@
     },
     "later": "Later",
     "installUnavailable": "Your browser could not open the installer. You can follow the steps below instead."
+  },
+  "gift": {
+    "review": {
+      "choice": "Paste the link to your public post on Facebook, Instagram, YouTube, TikTok or another social platform.",
+      "morePlatforms": "More platform examples",
+      "url": "Post link",
+      "submit": "Submit for review",
+      "submitting": "Submitting…",
+      "pending": "Your post is under review",
+      "sent": "We’ll email you at your registered address once we’ve reviewed your post.",
+      "invalid": "Enter a valid HTTPS post link.",
+      "title": "Your first gift link is free.",
+      "reward": "Send us the link to your post. For each new post we approve, you can create 3 more gift links.",
+      "instructions": "To send Santa’s greetings to more children, please help us spread the word by sharing the greeting you received from Santa on social media. If your child is happy to be filmed, we’d love to see their reaction as they watch. Please include the hashtag #agora in the video itself."
+    },
+    "home": {
+      "title": "Send your child a free<lineBreak/><emphasis>video call from Santa.</emphasis>",
+      "mobileIntro": "Santa greets your child by name.",
+      "body": "Santa greets your child by name and knows who sent the surprise. Share the link by text or WhatsApp, then let them meet Santa on video.",
+      "callNow": "Call Santa now for free",
+      "sendCta": "Send a call from Santa",
+      "disclosure": "AI Santa · 10 free welcome minutes · Limits apply",
+      "stepsLabel": "How a call from Santa works",
+      "steps": [
+        {
+          "title": "Tell Santa a little",
+          "body": "The child’s first name, who it’s from, and one thing to mention."
+        },
+        {
+          "title": "Send the link",
+          "body": "Share it with the child’s grown-up by message or WhatsApp."
+        },
+        {
+          "title": "Santa calls",
+          "body": "The child answers, hears Santa say their name, then can chat live."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "A GIFT FROM THE NORTH POLE",
+      "title": "Send a call from Santa",
+      "intro": "Santa says the child’s name, mentions you, and adds a little message. You get a link to send to the child’s grown-up.",
+      "name": "Child’s first name",
+      "namePlaceholder": "Lily",
+      "from": "Sender’s name or nickname",
+      "fromPlaceholder": "Grandma May",
+      "topic": "What should Santa mention?",
+      "topics": {
+        "wish": "Their Christmas wish",
+        "proud": "Something they did well",
+        "cheer": "Some encouragement"
+      },
+      "detail": {
+        "wish": "What they wish for",
+        "proud": "What they did",
+        "cheer": "Your words for them"
+      },
+      "detailPlaceholder": {
+        "wish": "a red bike",
+        "proud": "helping at home",
+        "cheer": "We believe in you!"
+      },
+      "occasion": "Occasion",
+      "occasions": {
+        "christmas": "Christmas",
+        "birthday": "Birthday",
+        "hello": "Just to say hello"
+      },
+      "language": "Language",
+      "languageHint": "Choose the language for the greeting and the gift’s live call.",
+      "rules": "Santa reads these words aloud to a child, so keep them kind. No links, phone numbers or addresses.",
+      "preview": "Preview Santa’s words",
+      "previewNote": "If audio is unavailable, the child can read this message.",
+      "create": "Create the link",
+      "creating": "Wrapping it up…",
+      "signInTitle": "Sign in to send your gift",
+      "signInBody": "Santa just needs to know who’s sending this gift. It’s free, and your form stays filled in.",
+      "signInGoogle": "Continue with Google",
+      "signInUnavailable": "Sign-in isn’t available right now. Please try again later.",
+      "signingIn": "Opening Google…",
+      "signedInAs": "Signed in as {{email}}",
+      "signOut": "Sign out",
+      "freeAllowance": "Your first gift link is free.",
+      "allowance": "Gift links available · {{remaining}}",
+      "cancel": "Not now",
+      "email": "Your email",
+      "emailSent": "We sent a sign-in link to {{email}}. It works once, for 15 minutes.",
+      "relation": "Relationship to the child",
+      "relationPlaceholder": "Grandmother",
+      "bengaliHint": "The Bengali greeting is written. The optional live call is in English.",
+      "storageNeeded": "Allow browser storage to keep your form during sign-in.",
+      "stepFor": "Who is it for?",
+      "stepFrom": "Who is it from?",
+      "stepMessage": "What should Santa say?",
+      "relations": {
+        "grandma": "Grandma",
+        "grandpa": "Grandpa",
+        "mom": "Mom",
+        "dad": "Dad",
+        "aunt": "Aunt",
+        "uncle": "Uncle",
+        "other": "Other"
+      },
+      "relationCustom": "Relationship, in your words",
+      "more": "More options",
+      "previewTitle": "Santa will say",
+      "previewSample": "Sample names until you add yours.",
+      "submitNote": "Free. You’ll sign in before the link is made, and the form stays filled in.",
+      "emailPlaceholder": "you@example.com",
+      "emailSentTitle": "Check your inbox",
+      "resendIn": "Resend in {{seconds}}s",
+      "resend": "Resend link",
+      "changeEmail": "Use another email",
+      "orEmail": "Or continue with email",
+      "emailSend": "Send link",
+      "sending": "Sending…",
+      "emailRequired": "Enter your email first.",
+      "signInFinePrint": "After you sign in, we’ll send you a one-time welcome email.",
+      "googleCancelled": "Google sign-in didn’t finish. Try again, or use your email."
+    },
+    "ready": {
+      "title": "Your gift link is ready",
+      "copy": "Copy link",
+      "copied": "Link copied",
+      "linkLabel": "Gift link",
+      "open": "Preview Santa’s video",
+      "another": "Send another",
+      "voiceLater": "Santa’s voice isn’t available right now, so the child will see Santa’s written message.",
+      "liveUnavailable": "Live chat for gifts is full for today. The child still gets Santa’s message.",
+      "sendTo": "Send it to {{name}}’s grown-up",
+      "previewCaption": "What they’ll see",
+      "shareNative": "Share…",
+      "sendWith": "Send with",
+      "orChooseApp": "Or pick an app",
+      "moreApps": "More apps",
+      "fewerApps": "Fewer apps",
+      "qrLabel": "QR code of the gift link for {{app}}",
+      "qrTitle": "Scan with {{app}}",
+      "qrBody": "Open {{app}}, scan this code, then forward the page to a chat.",
+      "copyMessage": "Copy message and link",
+      "copiedFor": "Message and link copied. Paste them in {{app}}.",
+      "openApp": "Open {{app}}",
+      "message": "Message",
+      "editMessage": "Edit",
+      "resetMessage": "Reset",
+      "messageHint": "The link is added at the end.",
+      "worksUntil": "Works until {{date}}",
+      "liveIncluded": "{{minutes}} min of live chat included",
+      "stored": "We keep the names until then. You can delete them any time."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, Santa has a little wish just for you! Open your video call to hear it. With love, {{sender}}",
+      "emailSubject": "A wish from Santa for {{name}}",
+      "emailTips": "Open the link with the sound on and sign in to answer.",
+      "emailSignoff": "With love,\n{{sender}}",
+      "ogTitle": "A wish from Santa for {{name}}",
+      "ogDescription": "Open your video call to hear Santa’s wish for you.",
+      "imageEyebrow": "Incoming call",
+      "imageTitle": "Santa is calling {{recipient}}!",
+      "imageCta": "Tap to answer",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "Messages",
+        "email": "Email"
+      }
+    },
+    "mine": {
+      "details": "View details",
+      "title": "Your Santa calls",
+      "empty": "Gifts you send will appear here.",
+      "unnamed": "Santa call",
+      "forName": "For {{name}}",
+      "sent": "Sent {{date}}",
+      "opened": "Opened",
+      "played": "Message heard",
+      "called": "Chatted live",
+      "waiting": "Not opened yet",
+      "expired": "Expired",
+      "minutesLeft": "{{time}} live chat left",
+      "storedNames": "Names and messages are deleted when each link expires. Delete a gift to remove them sooner.",
+      "deleted": "Gift deleted. Its link no longer works.",
+      "deleteFailed": "We couldn’t delete it. Please try again.",
+      "delete": "Delete",
+      "deleteFor": "Delete the gift for {{name}}",
+      "deleteConfirm": "Delete this gift? Its link will stop working."
+    },
+    "blessing": {
+      "listenRecording": "Listen to the recording",
+      "audioPlay": "Play recording",
+      "audioPause": "Pause recording",
+      "audioProgress": "Playback position",
+      "shareLink": "Share this link",
+      "prompt": "Share Santa’s Christmas wish with someone you love. Add a few words of your own.",
+      "saveVideo": "Download video",
+      "uploadVideo": "Upload the downloaded video to {{app}}.",
+      "callAgain": "Talk to Santa again",
+      "shareTitle": "I got a Christmas wish from Santa!",
+      "shareDescription": "Surprise someone you love with a personalized video call from Santa.",
+      "shareCta": "Send a Santa Call",
+      "message": "May your Christmas be filled with laughter, warm hugs, and a little North Pole magic.",
+      "signature": "With love, Santa",
+      "exchange": "You’ve already chatted with Santa!",
+      "greeting": "A keepsake from Santa’s special greeting for you.",
+      "gift": "Santa left you a special Christmas wish.",
+      "save": "Save picture",
+      "share": "Share blessing",
+      "copied": "Copied. You can paste it into a message.",
+      "saveFailed": "Couldn’t save the picture. Please try again.",
+      "shareFailed": "Couldn’t share the blessing. You can save the picture instead.",
+      "videoPending": "Preparing Santa’s video…",
+      "videoUnavailable": "Santa’s video is unavailable right now.",
+      "videoShareFailed": "Couldn’t share the video. You can download it instead.",
+      "videoReady": "Santa’s video is ready."
+    },
+    "receive": {
+      "loading": "Opening your call from Santa…",
+      "waitingTitle": "{{from}} prepared a call from Santa for {{name}}",
+      "waitingBody": "Get {{name}} ready and turn the sound up. When you tap the button, Santa’s call starts ringing.",
+      "ring": "Let Santa call",
+      "incoming": "Santa Claus",
+      "incomingStatus": "is calling {{name}}…",
+      "incomingFrom": "A gift from {{from}}",
+      "answer": "Answer",
+      "decline": "Not now",
+      "preparing": "Santa is picking up…",
+      "playing": "Santa is talking",
+      "replay": "Hear it again",
+      "showText": "Read Santa’s words",
+      "textOnly": "Santa’s voice can’t play right now. Here is his message:",
+      "talkLive": "Talk with Santa live",
+      "talkLiveIncluded": "{{time}} of live chat are included with this gift.",
+      "talkLiveOwn": "This gift’s live minutes are used up. The chat uses this browser’s free minutes.",
+      "liveCapacity": "Live chat for gifts is full today. Please try again tomorrow, or call Santa with this browser’s free minutes.",
+      "endTitle": "Merry Christmas, {{name}}!",
+      "endBody": "What would you like to do next?",
+      "thank": "Tell {{from}} {{name}} got it",
+      "thankText": "{{name}} got the call from Santa! Thank you, {{from}} 🎅",
+      "thankCopied": "Message copied. Paste it to {{from}}.",
+      "sendAnother": "Send a Santa call to another child",
+      "callSanta": "Call Santa with your free minutes",
+      "invalidTitle": "This Santa call link isn’t working",
+      "invalidBody": "Part of the link may be missing. Ask the sender to share it again, or call Santa yourself.",
+      "expiredTitle": "This Santa call has expired",
+      "expiredBody": "Ask the sender for a new link, or call Santa yourself.",
+      "removedTitle": "This Santa call was deleted",
+      "removedBody": "The sender deleted this link. Ask them for a new one, or call Santa yourself.",
+      "limitedBody": "Too many links were opened from this network. Please wait a minute and open it again."
+    },
+    "script": {
+      "hello": "Ho ho ho! Hello, {{name}}! It’s Santa Claus, calling all the way from the North Pole.",
+      "from": "{{from}} asked me to give you a very special call.",
+      "senderWithRelation": "Your {{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "Christmas is nearly here, and the elves are busy in the workshop.",
+        "birthday": "And I hear it’s your birthday! Happy birthday from everyone at the North Pole.",
+        "hello": "I just wanted to send you a warm hello from the snowy North Pole."
+      },
+      "topic": {
+        "wish": "{{from}} tells me you have a special Christmas wish. I love hearing children’s wishes!",
+        "wishDetail": "{{from}} tells me you’re wishing for {{detail}}. What a wonderful wish to dream about!",
+        "proud": "{{from}} is so proud of you this year, and so am I.",
+        "proudDetail": "{{from}} is so proud of you for {{detail}}. That made the elves cheer!",
+        "cheer": "{{from}} wants you to know how much you are loved.",
+        "cheerDetail": "{{from}} asked me to tell you this: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Keep being wonderful, {{name}}. Merry Christmas!",
+        "birthday": "Have a magical birthday, {{name}}. Ho ho ho!",
+        "hello": "Keep shining, {{name}}. Ho ho ho!"
+      }
+    },
+    "account": {
+      "title": "Gift sender account",
+      "body": "Sign in before making or answering a Santa call. We keep your email and, for each gift, what you entered (the child’s first name, your name and relation, the topic, the short message, the occasion and language) plus its status (opened, message heard, chatted live). Gift details are deleted when the link expires, 30 days after you make it, or as soon as you delete the gift. Deleting your account deletes all of them. Sign-in emails are sent through Resend.",
+      "notSignedIn": "Sign in before making or answering a Santa call.",
+      "signedInAs": "Signed in as {{email}}",
+      "signOut": "Sign out",
+      "delete": "Delete account",
+      "deleteConfirm": "Delete your account, gifts and their links?",
+      "deleted": "Your account has been deleted.",
+      "deleteFailed": "We couldn’t delete your account. Please try again."
+    },
+    "errors": {
+      "invalid": "Something in this gift isn’t right. Please check it and try again.",
+      "required": "Please fill this in.",
+      "length": "Please keep this to {{max}} characters.",
+      "characters": "Please use letters only, like a first name.",
+      "link": "Links aren’t allowed here.",
+      "contact": "Please leave out phone numbers, emails and usernames.",
+      "blocked": "Santa can’t say that. Please write something kind.",
+      "tooMany": "Too many requests right now. Please try again later.",
+      "accountLimit": "Submit my post",
+      "accountSeason": "You’ve sent all your Santa calls for this season.",
+      "accountDay": "You’ve sent today’s Santa calls. You can send more tomorrow.",
+      "signIn": "Please sign in to send a Santa call.",
+      "voiceUnavailable": "Santa’s voice isn’t available right now.",
+      "expired": "This Santa call link has expired.",
+      "removed": "This Santa call is no longer available.",
+      "liveCapacity": "Live chat for gifts is full today.",
+      "liveBusy": "Someone is already talking with Santa on this gift. Please try again in a few minutes.",
+      "email": "Please enter a valid email address."
+    },
+    "welcomeEmail": {
+      "subject": "Welcome to Call Santa Claus",
+      "title": "A greeting from Santa, made for your family",
+      "body": "Your first gift link is free. Choose a child’s first name and one thing Santa should mention, then send the link to their grown-up. They can open it together when the moment is right."
+    },
+    "email": {
+      "subject": "Your Call Santa Claus sign-in link",
+      "heading": "Your Call Santa Claus sign-in link",
+      "body": "Tap the button to sign in. The link works once and expires in {{minutes}} minutes.",
+      "button": "Sign in",
+      "ignore": "If you didn’t ask for this, you can ignore this email."
+    }
   }
 }

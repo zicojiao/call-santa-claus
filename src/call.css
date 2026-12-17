@@ -143,22 +143,20 @@ dialog.call-dialog.phone-dialog::before { display: none; }
 }
 .call-dialog.phone-dialog .call-action[aria-pressed=true]:not(:disabled):hover .control-disc { background: #fff3dc; color: #17392f; }
 /* Native radios preserve keyboard behavior inside a compact app-style selector. */
-.preflight-scroll .call-mode-picker { min-width: 0; margin: 18px 0; padding: 0; border: 0; text-align: left; }
-.call-mode-picker legend { padding: 0; margin-bottom: 10px; color: #526458; font-size: 12px; font-weight: 600; line-height: 1.4; }
-.call-mode-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; padding: 5px; border-radius: 20px; background: #e8ecdf; border: 1px solid #dce2d3; }
-.call-mode-options .call-mode-option { position: relative; display: block; min-width: 0; margin: 0; cursor: pointer; }
-.call-mode-option input { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.call-mode-option .call-mode-surface { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 64px; padding: 10px 12px; margin: 0; border-radius: 15px; color: #496052; font-size: 15px; font-weight: 600; line-height: 1.2; transition: background-color .16s, color .16s, box-shadow .16s; }
-.call-mode-surface > svg { flex: 0 0 auto; stroke-width: 1.8; }
-.call-mode-label { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
-.call-mode-label small { font-size: 10px; font-weight: 500; line-height: 1.2; }
-.call-mode-option:hover .call-mode-surface { background: #f4f6ed; }
-.call-mode-option input:checked + .call-mode-surface { color: #fffaf0; background: #174b3b; box-shadow: 0 2px 5px #143b2924; }
-.call-mode-option input:focus-visible + .call-mode-surface { outline: 3px solid #98713a; outline-offset: 3px; }
-@media (prefers-reduced-motion: reduce) { .call-mode-option .call-mode-surface { transition: none; } }
 .santa-video { position: absolute; inset: 0; opacity: 0; overflow: hidden; border-radius: inherit; background: #0a1c19; }
 [data-video-ready=true] .santa-video { opacity: 1; }
 .spatius-avatar { width: 100%; height: 100%; }
+.spatius-still {
+  position: absolute;
+  inset: 0;
+  background: url('/images/santa-call-smile.webp') center / auto 100% no-repeat;
+}
+/* Keep the preview visible while the closed-mouth listening animation loads. */
+.spatius-still picture { visibility: hidden; }
+.spatius-still[data-listening=true] { background-image: none; }
+.spatius-still[data-listening=true] picture { visibility: visible; }
+.spatius-still picture img { position: absolute; top: 0; left: 50%; height: 100%; width: auto; max-width: none; transform: translateX(-50%); }
+.phone-call[data-live=true] .spatius-still { opacity: 0; }
 /* Video is the entire call surface; controls stay readable above the live scene. */
 dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(940px, calc(100% - 40px)); max-width: min(940px, calc(100% - 40px)); background: #101917; border-color: #ffffff22; }
 .call-dialog.phone-dialog:has(.phone-call[data-video=true]) .modal-inner { padding: 0; border-top: 0; }
@@ -167,40 +165,46 @@ dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(9
 .call-dialog.phone-dialog .phone-call[data-video=true] .call-portrait,
 .call-dialog.phone-dialog .phone-call[data-video=true][data-captions=true] .call-portrait,
 .call-dialog.phone-dialog .phone-call[data-video=true][data-problem=true] .call-portrait { display: block; position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; min-height: 0; max-height: none; margin: 0; border: 0; border-radius: 0; box-shadow: none; aspect-ratio: auto; }
-.call-dialog.phone-dialog .phone-call[data-video=true] .call-portrait > img { width: 100%; height: 100%; object-fit: cover; object-position: 68% 50%; }
+.call-dialog.phone-dialog .call-portrait:has(.spatius-still) {
+  background: #271e1a url('/images/santa-call-winter-room.webp') 78% 50% / cover no-repeat;
+}
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-portrait > img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .call-dialog.phone-dialog .phone-call[data-video=true][data-live=true] .call-portrait > img { filter: blur(24px); opacity: .3; }
 .call-dialog.phone-dialog .phone-call[data-video=true] .voice-ripple { display: none; }
 .phone-call[data-video=true] .santa-video { background: transparent; }
 .phone-call[data-video=true] .santa-video video { object-position: 68% 50%; }
 .phone-call[data-video=true][data-framing=scene] .santa-video video { object-position: center; }
-.call-dialog.phone-dialog .phone-call[data-video=true][data-framing=scene] .call-portrait > img { object-fit: contain; object-position: center; }
-.phone-call[data-video=true][data-framing=scene] .spatius-avatar {
+.phone-call[data-video=true] :is(.spatius-avatar, .spatius-still) {
   transform: scale(1.2);
   transform-origin: center top;
 }
+@media (max-width: 600px) and (min-height: 501px) {
+  .phone-call[data-video=true] :is(.spatius-avatar, .spatius-still) {
+    transform: translateY(4%) scale(1.07);
+  }
+}
 @media (max-height: 500px) {
-  .phone-call[data-video=true][data-framing=scene] .spatius-avatar {
+  .phone-call[data-video=true] :is(.spatius-avatar, .spatius-still) {
     transform: scale(1.1);
   }
 }
 /* Tuned against live Santa Fireplace Front: keep the face close without a new stream. */
-.phone-call[data-video=true][data-framing=portrait] .santa-video,
-.phone-call[data-video=true][data-framing=portrait] .call-portrait > img { transform: scale(1.25); transform-origin: 68% 35%; }
+.phone-call[data-video=true][data-framing=portrait] .santa-video { transform: scale(1.25); transform-origin: 68% 35%; }
 @media (min-width: 601px) and (min-height: 501px) {
-  .phone-call[data-video=true][data-framing=portrait] .santa-video,
-.phone-call[data-video=true][data-framing=portrait] .call-portrait > img { transform: scale(1.45); }
+  .phone-call[data-video=true][data-framing=portrait] .santa-video { transform: scale(1.45); }
 }
 @media (max-height: 500px) {
-  .phone-call[data-video=true][data-framing=portrait] .santa-video,
-.phone-call[data-video=true][data-framing=portrait] .call-portrait > img { transform: none; }
+  .phone-call[data-video=true][data-framing=portrait] .santa-video { transform: none; }
 }
 
-.phone-call[data-video=true] .phone-identity { padding-right: 140px; text-shadow: 0 2px 12px #0008; }
-.phone-call[data-video=true] .phone-identity h3 { font-family: var(--sans, system-ui, sans-serif); font-size: 32px; letter-spacing: -.03em; }
+.phone-call[data-video=true] .phone-identity { max-width: 100%; text-shadow: 0 2px 12px #0008; }
+.phone-call[data-video=true]:has(.local-camera) .phone-identity { max-width: calc(100% - 124px); }
+.phone-call[data-video=true] .phone-identity h3 { font-family: var(--sans, system-ui, sans-serif); font-size: clamp(22px, 5vw, 28px); letter-spacing: -.03em; }
 .phone-call[data-video=true] .phone-origin { display: none; }
 .phone-call[data-video=true] .phone-disclosure { color: #f4eee3; }
-.call-dialog.phone-dialog .phone-call[data-video=true] .call-status { font-size: 13px; margin-top: 16px; max-width: calc(100% - 130px); text-shadow: 0 1px 8px #000; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-status { font-size: 13px; margin-top: 8px; text-shadow: 0 1px 8px #000; }
 .call-dialog.phone-dialog .phone-call[data-video=true] .call-clock { color: #fff3dc; font-size: 11px; margin-top: 4px; }
+.call-dialog.phone-dialog .phone-identity .call-clock { justify-content: flex-start; }
 .call-dialog.phone-dialog .phone-call[data-video=true] .call-clock .call-timer { color: inherit; font-variant-numeric: tabular-nums; }
 .call-dialog.phone-dialog .phone-call[data-video=true] .call-limit-hint { font-size: 11px; max-width: calc(100% - 130px); }
 .call-dialog.phone-dialog .phone-call[data-video=true] .call-actions { flex: 0 0 auto; width: 100%; margin-top: 12px; padding-top: 0; text-align: center; }
@@ -211,19 +215,18 @@ dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(9
 .call-dialog.phone-dialog .phone-call[data-video=true]:not([data-captions=true]) .call-actions { margin-top: auto; }
 .call-dialog.phone-dialog .phone-call[data-video=true][data-problem=true] .call-actions { margin-top: 16px; }
 .call-dialog.phone-dialog .phone-call[data-video=true] .call-problem { margin: auto auto 0; width: min(100%, 500px); background: #10221bef; }
-.phone-call[data-video=true] .video-fallback, .phone-call[data-video=true] .reply-delay { max-width: calc(100% - 130px); color: #fff3dc; background: #10221bdd; padding: 8px 12px; border-radius: 10px; font-size: 12px; }
+.phone-call[data-video=true] .reply-delay { max-width: min(100%, 260px); color: #fff3dc; background: #10221bdd; padding: 8px 12px; border-radius: 10px; font-size: 12px; }
+.phone-call[data-video=true]:has(.local-camera) .reply-delay { max-width: calc(100% - 124px); }
+.call-camera-control { display: contents; }
 .local-camera { position: absolute; z-index: 2; top: 24px; right: 24px; width: 112px; display: flex; flex-direction: column; align-items: stretch; gap: 4px; text-align: center; }
 .local-camera video { width: 112px; height: 150px; object-fit: cover; transform: scaleX(-1); background: #17211c; border: 1px solid #ffffff70; border-radius: 16px; box-shadow: 0 8px 24px #0005; }
-.camera-toggle { display: flex; align-items: center; justify-content: center; gap: 5px; min-height: 44px; border-radius: 14px; padding: 7px; background: #17211cdd; color: #fff; border: 1px solid #ffffff44; font: inherit; font-size: 11px; cursor: pointer; }
-.local-camera small { color: #fff3dc; text-shadow: 0 1px 5px #000; font-size: 10px; }
 .local-camera p { font-size: 11px; line-height: 1.4; background: #17211cef; color: #fff3dc; padding: 8px; border-radius: 10px; margin: 2px 0; }
 @media (max-width: 600px) {
   dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; }
   .call-dialog.phone-dialog .phone-call[data-video=true] { padding: max(24px, env(safe-area-inset-top)) 20px max(12px, env(safe-area-inset-bottom)); }
   .local-camera { top: max(24px, env(safe-area-inset-top)); right: 16px; width: 96px; }
   .local-camera video { width: 96px; height: 128px; }
-  .phone-call[data-video=true] .phone-identity { padding-right: 110px; }
-  .call-dialog.phone-dialog .phone-call[data-video=true] .call-status { max-width: calc(100% - 110px); }
+  .phone-call[data-video=true]:has(.local-camera) :is(.phone-identity, .reply-delay) { max-width: calc(100% - 108px); }
 }
 @media (max-height: 500px) {
   .call-dialog.phone-dialog .phone-call[data-video=true] { padding: 12px 18px; }
@@ -263,7 +266,7 @@ dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(9
 .call-dialog.phone-dialog .call-action.hangup .control-disc svg { transform: rotate(135deg); }
 .call-dialog.phone-dialog .call-action:not(:disabled):hover .control-disc { transform: none; background: #ffffff38; }
 .call-dialog.phone-dialog .call-action.hangup:not(:disabled):hover .control-disc { background: #ff5562; }
-.call-dialog.phone-dialog .call-action:active .control-disc, .camera-toggle:active { scale: .94; }
+.call-dialog.phone-dialog .call-action:active .control-disc { scale: .94; }
 .call-dialog.phone-dialog .phone-more { margin: 0; flex: 0 0 auto; }
 .call-dialog.phone-dialog .phone-more summary { width: 56px; min-width: 56px; height: 56px; min-height: 56px; border-radius: 50%; background: #ffffff20; color: #fff; }
 .phone-more[open] summary { background: #ffffff38; }
@@ -275,9 +278,6 @@ dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(9
 .call-dialog.phone-dialog .phone-call[data-video=true] .hangup .control-disc { background: #f04452; }
 .call-dialog.phone-dialog .phone-call[data-video=true] { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
 .local-camera { align-items: flex-end; }
-.camera-toggle { width: 48px; height: 48px; min-height: 48px; border-radius: 50%; padding: 0; background: #202322aa; border: 1px solid #ffffff30; backdrop-filter: blur(20px); }
-.camera-toggle svg { width: 22px; height: 22px; stroke-width: 1.8; }
-.local-camera[data-active=true] .camera-toggle { position: absolute; right: 6px; bottom: 6px; width: 44px; height: 44px; min-height: 44px; }
 .local-camera p { position: absolute; top: 100%; right: 0; width: 180px; text-align: left; }
 @media (max-width: 360px) {
   .call-dialog.phone-dialog .call-controls { gap: 10px; padding: 10px; }
@@ -297,4 +297,4 @@ dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(9
 .preflight-summary > div > p { margin: 0 0 6px; color: #173e31; font-size: 21px; font-weight: 700; line-height: 1.3; }
 .preflight-summary > div > span { display: block; color: #526458; font-size: 12px; line-height: 1.5; }
 .preflight-scroll .preflight-disclosure { margin: 12px 0; line-height: 1.6; }
-.preflight-summary + .call-mode-picker { margin-top: 0; }
+.preflight-action .preflight-disclosure { margin: 0 0 10px; font-size: 12px; line-height: 1.5; }

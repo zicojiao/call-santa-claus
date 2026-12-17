@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { CallData } from "./CallData";
 import { site, pageUpdated } from "../lib/site";
 export type LegalKind = "privacy" | "terms";
 export { pageHead as legalHead } from "../lib/seo";
@@ -20,6 +21,7 @@ export function LegalPage({ kind }: { kind: LegalKind }) {
         })}
       </p>
       <p className="legal-intro">{t(`legal.${kind}.intro`)}</p>
+      {kind === "privacy" && <a href="#manage-data">{t("parents.privacyAndData")}</a>}
       {sections.map((section, i) => (
         <section key={i}>
           <h2>{section.title}</h2>
@@ -33,6 +35,7 @@ export function LegalPage({ kind }: { kind: LegalKind }) {
           <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
         </p>
       </section>
+      {kind === "privacy" && <CallData />}
     </article>
   );
 }

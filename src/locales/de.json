@@ -1,0 +1,951 @@
+{
+  "callCredits": {
+    "voice": "Sprachagent",
+    "avatar": "Digitaler Avatar"
+  },
+  "launch": {
+    "starting": "Call Santa Claus wird gestartet",
+    "poweredBy": "Bereitgestellt von"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Etwas ist schiefgelaufen. Bitte versuche es noch einmal.",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "Hauptnavigation",
+    "aDirectLineToTheNorthPole": "Ein direkter Draht zum Nordpol",
+    "available": "verfügbar",
+    "closeDialog": "Dialog schließen",
+    "navCalls": "Anrufe",
+    "navMinutes": "Minuten",
+    "navSettings": "Einstellungen",
+    "skipToContent": "Zum Inhalt springen",
+    "settingsNotStored": "Deine Änderungen gelten für diesen Besuch, aber dieser Browser konnte die Einstellungen nicht speichern oder löschen. Erlaube den Website-Speicher und versuche es noch einmal.",
+    "tryAgain": "Erneut versuchen",
+    "requestTimedOut": "Das dauert zu lange. Prüfe deine Verbindung und versuche es noch einmal.",
+    "networkUnavailable": "Du scheinst offline zu sein. Verbinde dich wieder mit dem Internet und versuche es noch einmal.",
+    "close": "Schließen",
+    "websiteLanguage": "Sprache"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "Der Nordpol wird angerufen…",
+    "connectedToTheNorthPole": "Mit dem Nordpol verbunden",
+    "audioCouldNotStartPleaseEndThe": "Der Ton des Anrufs konnte nicht abgespielt werden. Prüfe den Ton und rufe noch einmal an.",
+    "theConnectionWasLostPleaseTryAgain": "Die Leitung zum Nordpol ist abgebrochen. Du kannst noch einmal anrufen.",
+    "theNorthPoleConnectionHadAProblem": "Bei der Verbindung zum Nordpol gab es ein Problem. Bitte versuche einen neuen Anruf.",
+    "waitingForAMerryHello": "Warten, bis der Nordpol abnimmt…",
+    "yourCallHasEnded": "Dein Anruf ist beendet.",
+    "theCallHasEnded": "Der Anruf ist beendet.",
+    "thankYouForALittleChristmasMagic": "Danke für ein bisschen Weihnachtszauber.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Bitte erlaube den Mikrofonzugriff und versuche es noch einmal.",
+    "weCouldntConnectThisCallCheckYour": "Dieser Anruf konnte nicht verbunden werden. Prüfe dein Mikrofon und deine Verbindung und versuche es noch einmal.",
+    "microphoneControlFailedPleaseEndTheCall": "Die Mikrofonsteuerung ist fehlgeschlagen. Bitte beende den Anruf.",
+    "liveVoice": "LIVE",
+    "sayHelloTheyreListening": "Sag Hallo! Sie hören dir zu.",
+    "yourMicrophoneConnectsSecurely": "Dein Mikrofon wird sicher verbunden.",
+    "unmuteMicrophone": "Mikrofon einschalten",
+    "muteMicrophone": "Mikrofon stummschalten",
+    "endCall": "Auflegen",
+    "yourMicrophoneIsMuted": "Dein Mikrofon ist stummgeschaltet.",
+    "aiVoiceConversation": "KI-Sprachgespräch",
+    "connecting": "WIRD VERBUNDEN",
+    "playAudio": "Nichts zu hören? Audio abspielen",
+    "preparingMicrophone": "Dein Mikrofon wird vorbereitet…",
+    "microphoneDenied": "Der Mikrofonzugriff ist blockiert. Erlaube das Mikrofon in den Website-Einstellungen deines Browsers und versuche es noch einmal.",
+    "microphoneMissing": "Kein Mikrofon gefunden. Schließe ein Mikrofon an oder nutze ein Gerät mit Mikrofon.",
+    "microphoneBusy": "Dein Mikrofon ist belegt oder nicht verfügbar. Schließe andere Apps, die es nutzen, und versuche es noch einmal.",
+    "browserUnsupported": "Sprachanrufe brauchen einen unterstützten Browser mit Mikrofonzugriff. Öffne diese Website in Safari, Chrome oder Edge.",
+    "connectionTimeout": "Der Nordpol war nicht erreichbar. Bitte ruf noch einmal an.",
+    "permissionHelp": "Wenn dein Browser fragt, wähle Erlauben, um dein Mikrofon zu nutzen. Du kannst jederzeit abbrechen.",
+    "thinking": "{{name}} denkt nach…",
+    "speaking": "{{name}} spricht",
+    "listening": "{{name}} hört zu",
+    "you": "Du",
+    "timeLeft": "verbleibend in diesem Anruf",
+    "lastThirtySeconds": "Noch etwa 30 Sekunden. Zeit für einen letzten Weihnachtswunsch!",
+    "callStopped": "ANRUF BEENDET",
+    "ending": "Dein Anruf wird beendet…",
+    "backToFriends": "Schließen",
+    "cancelCall": "Anruf abbrechen",
+    "interruptHint": "Sprich oder tippe auf Unterbrechen, um die Antwort zu stoppen. Kopfhörer helfen gegen Echo.",
+    "captions": "Live-Untertitel des Gesprächs",
+    "transcribing": "Hört zu…",
+    "interrupted": "Unterbrochen",
+    "stopSpeaking": "Unterbrechen",
+    "interrupting": "Wird gestoppt…",
+    "interruptFailed": "Das hat nicht geklappt. Versuche es noch einmal oder sprich, um zu unterbrechen.",
+    "mute": "Mikro aus",
+    "unmute": "Mikro an",
+    "muteRinging": "Klingeln stummschalten",
+    "unmuteRinging": "Klingeln einschalten",
+    "audioBlocked": "Tippen, um den Anruf zu hören",
+    "noFirstAudio": "Wir konnten den Nordpol nicht hören. Bitte ruf noch einmal an.",
+    "noReply": "Am Nordpol ist es still geworden. Bitte ruf noch einmal an.",
+    "playbackTimedOut": "Der Ton blieb blockiert, deshalb haben wir den Anruf beendet. Prüfe die Toneinstellungen deines Browsers, bevor du es erneut versuchst.",
+    "replyDelayed": "Warten auf eine Antwort vom Nordpol…",
+    "failureUsage": "Genutzte Zeit: {{time}}.",
+    "failurePending": "Der Anruf wurde auf diesem Gerät beendet. Die Nutzung wird noch bestätigt.",
+    "northPole": "Der Nordpol",
+    "more": "Mehr",
+    "captionsButton": "Untertitel",
+    "reconnecting": "Verbindung zum Nordpol wird wiederhergestellt…",
+    "microphoneDisconnected": "Dein Mikrofon wurde getrennt. Bitte schließe es wieder an und versuche es noch einmal.",
+    "callAgain": "Erneut anrufen",
+    "speaking_santa": "Der {{name}} spricht",
+    "thinking_santa": "Der {{name}} denkt nach…",
+    "listening_santa": "Der {{name}} hört zu"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "Sieh einen von KI animierten Weihnachtsmann, während du sprichst – bis zu 2 Minuten. Deine Kamera ist standardmäßig aus. Während des Anrufs kannst du eine private Vorschau von dir einschalten; nur du siehst sie.",
+    "findYourChristmasFriend": "Finde deinen Weihnachtsfreund",
+    "meetYourChristmasFriends": "Sprich mit dem Weihnachtsmann und seinen Freunden vom Nordpol",
+    "readyToChat": "Bereit zum Plaudern",
+    "aChristmasClassic": "EIN WEIHNACHTSKLASSIKER",
+    "cozyConversations": "GEMÜTLICHE GESPRÄCHE",
+    "aLittleAdventure": "EIN KLEINES ABENTEUER",
+    "youreInOnTheMagic": "Gemeinsam schnell vorbereitet",
+    "yourFavoriteCharactersReadyToChat": "Füge einen Vornamen oder Weihnachtswunsch hinzu, wenn du möchtest. Das ist optional.",
+    "realConversationLittleWonders": "Echte Gespräche, kleine Wunder",
+    "aiVoiceCharactersWhoListenAndRespond": "KI-Sprachfiguren, die zuhören und antworten.",
+    "personalizeYourCalls": "Personalisiere deine Anrufe",
+    "yourMicrophoneIsNeededNoCameraIs": "Mach es deinem Kind gemütlich und halte das Gerät nah genug, um es zu hören. Anrufe nutzen dein Mikrofon. Eine optionale Kamera-Vorschau von dir gibt es nur bei Videoanrufen; sie bleibt auf deinem Gerät.",
+    "characterArtworkIsAnIllustrationThisIs": "Ein Live-Gespräch mit einer KI-Figur und einem illustrierten Porträt. Dies ist kein Videoanruf.",
+    "startOurCall": "Anruf starten",
+    "aCallIsAlreadyActiveItWill": "Es läuft bereits ein Anruf. Er wird kurz nach dem Trennen freigegeben.",
+    "viewYourMinutes": "Deine Minuten ansehen",
+    "callCharacter": "{{name}} anrufen",
+    "callingCharacter": "{{name}} wird angerufen",
+    "helloCharacter": "{{name}} anrufen",
+    "personalizedFor": "Für {{names}}.",
+    "heroTitle": "Ruf den Weihnachtsmann an<lineBreak/><emphasis>und erlebe Weihnachtszauber.</emphasis>",
+    "northPoleSeal": "VOM<lineBreak/><bold>NORDPOL</bold>",
+    "portraitButton": "{{label}} — {{name}} anrufen",
+    "callAllowance": "Bis zu {{time}}",
+    "responseHint": "Lass dein Kind in seinem Tempo antworten. Eine kurze Antwort ist in Ordnung, und es darf unterbrechen.",
+    "headphoneHint": "Prüfe den Ton und bleib in der Nähe. Wenn du ein Echo hörst, stell den Lautsprecher leiser oder nutze Kopfhörer.",
+    "checkingMinutes": "Deine Minuten werden geprüft…",
+    "notEnoughMinutes": "Du brauchst mindestens 15 Sekunden, um einen Anruf zu starten. Zusätzliche Minuten sind noch nicht verfügbar.",
+    "afterCallTitle": "Ein kleiner Moment mit {{name}}",
+    "afterCallThanks": "Eine kleine Erinnerung vom Nordpol zum Teilen. Nimm dir einen Moment, um zu hören, wie es deinem Kind gefallen hat.",
+    "limitReached": "Die Zeit für diesen Anruf ist um. Danke, dass ihr ein bisschen Weihnachtszauber geteilt habt.",
+    "timeUsed": "genutzte Anrufzeit",
+    "estimatedTime": "geschätzte Anrufzeit",
+    "settlementPending": "Dein Anruf wurde auf diesem Gerät beendet. Das endgültige Guthaben konnten wir noch nicht bestätigen; sieh nach dem Wiederverbinden unter Minuten nach.",
+    "browserBalance": "Deine restlichen Minuten und letzten Anrufe findest du im Tab Minuten dieses Browsers.",
+    "tryVoiceCall": "Sprachanruf versuchen",
+    "callAgain": "Erneut anrufen",
+    "heroCallSanta": "Ruf den Weihnachtsmann für dein Kind an",
+    "familyStepsLabel": "Den Anruf deines Kindes vorbereiten",
+    "familySteps": [
+      {
+        "title": "Mach ihn persönlich",
+        "body": "Füge einen Vornamen oder Weihnachtswunsch hinzu, wenn du möchtest. Das ist optional."
+      },
+      {
+        "title": "Macht es euch gemütlich",
+        "body": "Such dir einen ruhigen Ort, prüfe den Ton und erlaube das Mikrofon."
+      },
+      {
+        "title": "Lass dein Kind Hallo sagen",
+        "body": "Bleib in der Nähe, während dein Kind plaudert, staunt und unterbricht."
+      }
+    ],
+    "santaFeature": "Ein sanftes Gespräch im Tempo deines Kindes.",
+    "optionalPersonalization": "Namen oder Wunsch hinzufügen (optional)",
+    "editPersonalization": "Optionale Anrufdetails bearbeiten",
+    "soundCheck": "Testton abspielen",
+    "soundPlaying": "Testton wird abgespielt…",
+    "soundCheckBefore": "Ein kurzer Lautsprechertest. Kein Mikrofon und keine Minuten nötig.",
+    "soundCheckAfter": "Testton gehört? Dann bist du bereit. Wenn nicht, prüfe die Lautstärke oder die Audioausgabe.",
+    "soundCheckError": "Der Testton konnte nicht abgespielt werden. Prüfe die Lautstärke deines Geräts und versuche es noch einmal.",
+    "connectedTimeOnly": "Die Minuten laufen ab dem Verbinden.",
+    "preflightDisclosure": "KI-Stimme · Mikrofon erforderlich",
+    "noMinutesTitle": "Nicht genug Anrufzeit",
+    "afterCallTitle_santa": "Ein kleiner Moment mit dem {{name}}",
+    "callingCharacter_santa": "Der {{name}} wird angerufen",
+    "callsInEnglishNotice": "Die Anrufe finden vorerst auf Englisch statt.",
+    "signInRequired": "Anmelden und den Weihnachtsmann anrufen"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "Deine Minuten sind bereit. Genieß noch ein bisschen mehr Zauber!",
+    "timeForALittleWonder": "ANRUFMINUTEN",
+    "moreMomentsMoreMagic": "Deine Anrufminuten",
+    "yourFamilysTimeWithTheNorthPole": "Sieh dir deine verbleibende Zeit und frühere Anrufe an.",
+    "yourCallTime": "DEINE ANRUFZEIT",
+    "minutesAvailable": "Minuten verfügbar",
+    "onlyConnectedCallTimeIsCounted": "Nur verbundene Anrufzeit wird gezählt.",
+    "aLittleMoreTimeTogether": "Ein bisschen mehr Zeit zusammen",
+    "noSubscriptionsJustMoments": "Keine Abos. Nur Momente.",
+    "aFamilyFavorite": "EIN FAMILIENLIEBLING",
+    "minutes": "Minuten",
+    "addMinutes": "Minuten hinzufügen",
+    "comingSoon": "Demnächst",
+    "oneTimePurchase": "Einmaliger Kauf",
+    "minutePacksAreNotOnSaleYet": "Minutenpakete sind noch nicht erhältlich. Genieß deine kostenlosen Willkommensminuten.",
+    "yourLittleMoments": "Anrufverlauf",
+    "yourFirstMemoryIsJustACall": "Deine erste Erinnerung ist nur einen Anruf entfernt.",
+    "freePreviewTitle": "10 Willkommensminuten pro Browser",
+    "freePreviewBody": "Willkommensminuten werden nicht täglich aufgefüllt. Zusätzliche Minuten sind noch nicht erhältlich.",
+    "startAnotherCall": "Triff deine Weihnachtsfreunde"
+  },
+  "parents": {
+    "makeYourselfAtHome": "FÜHL DICH WIE ZU HAUSE",
+    "yourCallSettings": "Mach den Anruf ein bisschen persönlicher",
+    "chooseALanguageOrAddOptionalDetails": "Bereite eine kleine Weihnachtsüberraschung vor. Gib nur an, was die Figur wissen soll.",
+    "loadingSettings": "Einstellungen werden geladen…",
+    "yourFamilyDetailsAndCallHistoryHave": "Deine Familienangaben und der Anrufverlauf wurden gelöscht.",
+    "pleaseCheckEachNameAndAge3": "Bitte prüfe jeden Namen und jedes Alter (3–17).",
+    "savedTheNorthPoleIsReadyFor": "Gespeichert. Der Nordpol ist bereit für deine Familie.",
+    "personalizeYourCalls": "Personalisiere deine Anrufe",
+    "optionalAddUpToFourProfilesOr": "Optional. Ein Vorname und ein kleines Detail können beim Einstieg ins Gespräch helfen. Du kannst auch ohne Angaben anrufen.",
+    "youCanCallWithoutAddingAProfile": "Du kannst auch ohne Profil anrufen.",
+    "firstName": "Vorname",
+    "whatDoTheyGoBy": "Wie wird das Kind genannt?",
+    "age": "Alter",
+    "aChristmasWish": "Ein Weihnachtswunsch",
+    "optional": "Optional",
+    "aToyTrainASnowyAdventure": "Eine Spielzeugeisenbahn, ein Schneeabenteuer…",
+    "somethingToCelebrate": "Etwas zum Feiern",
+    "theyHelpedTheirLittleSisterThisWeek": "Hat diese Woche der kleinen Schwester geholfen.",
+    "addAChild": "Kind hinzufügen",
+    "makeYourselvesAtHome": "Fühlt euch wie zu Hause",
+    "conversationLanguage": "Gesprächssprache",
+    "callProcessingServices": "Anrufe nutzen Agora, Deepgram, OpenAI und ElevenLabs. Teile nur Informationen, die du in einem Gespräch erwähnen möchtest.",
+    "saveSettings": "Einstellungen speichern",
+    "youreInControl": "Du hast die Kontrolle.",
+    "theseAreAiStoryCharactersTheyCan": "Das sind KI-Geschichtenfiguren. Sie können Fehler machen. Beende den Anruf, wann du willst.",
+    "noCameraRequired": "Keine Kamera nötig.",
+    "noRecordingsSavedByThisApp": "Diese App speichert keine Aufnahmen.",
+    "namesAndWishesStayInThisBrowser": "Namen und Wünsche bleiben in diesem Browser, bis du einen Anruf startest.",
+    "callDurationAndMinuteBalanceAreSaved": "Anrufdauer und Minutenguthaben werden auf dem Server gespeichert.",
+    "aNoteAboutYourMinutes": "Ein Hinweis zu deinen Minuten",
+    "yourBalanceBelongsToThisBrowserClearing": "Dein Guthaben gehört zu diesem Browser. Beim Löschen von Cookies oder einem Gerätewechsel wird es nicht übertragen. Käufe sind derzeit nicht möglich.",
+    "clearFamilyData": "Familiendaten löschen",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "Dadurch werden Familienprofile, Anrufverlauf und restliche Minuten aus dem Konto dieses Browsers entfernt.",
+    "keepMyData": "Meine Daten behalten",
+    "yesClearIt": "Ja, löschen",
+    "childNumber": "Kind {{number}}",
+    "removeChild": "Kind {{number}} entfernen",
+    "settingsTitle": "Anrufeinstellungen",
+    "settingsIntro": "Ein paar Angaben für ein persönlicheres Hallo.",
+    "childrenTitle": "Kinder",
+    "childrenHint": "Optional. Füge bis zu vier Kinder hinzu.",
+    "installApp": "Zum Home-Bildschirm hinzufügen",
+    "nameExample": "Vorname",
+    "wishExample": "Eine Spielzeugeisenbahn",
+    "deedExample": "Hat einem Freund geholfen",
+    "optionalAge": "Alter (optional, 3–17)",
+    "unsaved": "Nicht gespeicherte Änderungen",
+    "saved": "Alle Änderungen gespeichert",
+    "privacyAndData": "Datenschutz & Daten",
+    "localDetails": "Angaben werden in diesem Browser gespeichert und nur beim Anruf mit unseren KI-Diensten geteilt.",
+    "browserBalance": "Minuten bleiben in diesem Browser. Diese App speichert keine Anrufaufnahmen.",
+    "leaveTitle": "Ohne Speichern verlassen?",
+    "leaveHint": "Deine Änderungen wurden nicht gespeichert.",
+    "keepEditing": "Weiter bearbeiten",
+    "discardChanges": "Änderungen verwerfen"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — Ein bisschen Weihnachtszauber",
+    "makeALittleChristmasMagicPersonalizedConversations": "Schenk deinem Kind ein bisschen Weihnachtszauber mit einem Live-Sprachanruf beim KI-Weihnachtsmann. Optionale Personalisierung, natürliche Antworten und keine Kamera nötig.",
+    "thisPathIsALittleSnowy": "Dieser Weg ist ein bisschen verschneit.",
+    "backToTheNorthPole": "Zurück zum Nordpol",
+    "shareAlt": "Der Weihnachtsmann lächelt in einem goldenen Ring über einem verschneiten Dorf.",
+    "operatingSystem": "Webbrowser",
+    "browserRequirements": "Erfordert JavaScript, Internetzugang und Mikrofonberechtigung für Anrufe"
+  },
+  "characters": {
+    "santa": {
+      "name": "Weihnachtsmann",
+      "short": "Weihnachtsmann",
+      "tag": "Ein Moment nur für dein Kind",
+      "description": "Ein vertrautes „Ho ho ho“, Weihnachtswünsche und Raum für die Fantasie deines Kindes.",
+      "greeting": "Ein herzliches Hallo vom Weihnachtsmann – bereit, sobald dein Kind es ist."
+    },
+    "mrsClaus": {
+      "name": "Frau Weihnachtsmann",
+      "short": "Frau Weihnachtsmann",
+      "tag": "Ein herzliches Willkommen am Nordpol",
+      "description": "Gemütliche Geschichten, Plätzchengeheimnisse und ein bisschen Freundlichkeit.",
+      "greeting": "Komm herein, mein Schatz. Für noch eine Geschichte ist immer Platz."
+    },
+    "comet": {
+      "name": "Komet",
+      "short": "Komet",
+      "tag": "Dein neuer Rentierfreund",
+      "description": "Schlittenabenteuer und Kichern mit der Nordpol-Crew.",
+      "greeting": "Bereit für ein kleines Rentierabenteuer?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "Ein kleines Hallo",
+      "caption": "Ein schöner Weihnachtsmoment."
+    },
+    "moments": {
+      "title": "Mehr zu erzählen",
+      "caption": "Ein paar Wünsche. Ein paar Lächeln mehr."
+    },
+    "magic": {
+      "title": "Der Zauber geht weiter",
+      "caption": "Mehr Nordpolzeit für die Familie."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Bitte nutze diese Website für Anfragen.",
+    "minutePurchasesAreNotAvailableYetYour": "Minutenkäufe sind noch nicht möglich. Deine Willkommensminuten sind bereit.",
+    "chooseAValidMinutePack": "Wähle ein gültiges Minutenpaket.",
+    "checkoutIsTemporarilyUnavailable": "Der Bezahlvorgang ist vorübergehend nicht verfügbar.",
+    "purchasesAreUnavailable": "Käufe sind nicht verfügbar.",
+    "invalidReceipt": "Ungültiger Beleg.",
+    "paymentHasNotBeenVerifiedPleaseTry": "Die Zahlung wurde noch nicht bestätigt. Bitte versuche es gleich noch einmal.",
+    "notFound": "Nicht gefunden",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuche es noch einmal.",
+    "todaysCallLimitHasBeenReachedPlease": "Du hast die 12 Anrufe für heute in diesem Browser genutzt. Deine restlichen Minuten sind noch da, wenn das Limit zurückgesetzt wird.",
+    "aCallIsAlreadyOpenEndIt": "Es ist bereits ein Anruf offen. Beende ihn, bevor du einen neuen startest.",
+    "youNeedMoreCallMinutes": "Du brauchst mehr Anrufminuten.",
+    "callDoesNotMatchThisBrowser": "Der Anruf passt nicht zu diesem Browser.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Bitte prüfe die Familienangaben und versuche es noch einmal.",
+    "theNorthPoleCouldNotConnectPlease": "Der Nordpol konnte nicht verbunden werden. Bitte versuche es noch einmal. Vor dem Verbinden werden keine Minuten verbraucht.",
+    "networkCallLimit": "Dieses gemeinsame Netzwerk hat sein tägliches Anruflimit erreicht. Deine restlichen Minuten sind sicher; versuche es nach dem Zurücksetzen erneut.",
+    "videoUnavailable": "Das Bild vom Weihnachtsmann kommt nicht an. Erneut versuchen",
+    "videoCapacityUnavailable": "Die Videoleitung des Weihnachtsmanns ist gerade ausgelastet."
+  },
+  "footer": {
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontakt",
+    "navigation": "Nützliche Links",
+    "how": "So funktioniert’s"
+  },
+  "legal": {
+    "updated": "Zuletzt aktualisiert: {{date}}",
+    "contactTitle": "Kontakt",
+    "contactText": "Fragen oder Datenanfragen:",
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "description": "Wie Call Santa Claus mit Anrufaudio, optionalen Angaben zu Kindern, Browserspeicher, Statistiken und Datenlöschung umgeht.",
+      "intro": "Wie wir mit deinen Informationen umgehen, wenn du den Weihnachtsmann anrufst.",
+      "sections": [
+        {
+          "title": "Angaben, die du teilst",
+          "body": "Profile sind optional. Namen, Alter, Wünsche und Anrufeinstellungen bleiben in diesem Browser, bis du einen Anruf startest; dann werden ausgewählte Angaben mit unseren KI-Diensten geteilt. Gib keine Adressen, Schulnamen oder andere sensible Informationen an."
+        },
+        {
+          "title": "Stimme und Video",
+          "body": "Anrufe senden Mikrofonaudio und Gesprächstext an Kommunikations- und KI-Dienste. Videoanrufe nutzen zusätzlich einen Avatar-Dienst. Deine Kamera ist standardmäßig aus; die optionale Vorschau von dir bleibt auf deinem Gerät. Diese App speichert keine Anrufaufnahmen oder vollständigen Transkripte. Die Anbieter wenden ihre eigenen Aufbewahrungsregeln an. Das Beenden eines Anrufs stoppt den Zugriff auf Mikrofon und Kamera."
+        },
+        {
+          "title": "Geschenkanrufe und Absenderkonten",
+          "body": "Um einen Anruf vom Weihnachtsmann zu verschenken, meldest du dich mit Google oder einer einmaligen E-Mail über Resend an. Wir speichern das Konto und die E-Mail-Adresse der absendenden Person. Zu jedem Geschenk speichern wir ihre Angaben: Vorname des Kindes, Name und Beziehung der absendenden Person, Thema, kurze Nachricht, Anlass und Sprache, dazu Limits und Status. Wer den Link hat, sieht den Vornamen des Kindes und den Absender in der Linkvorschau und die ganze Nachricht auf der Geschenkseite. Die Angaben werden gelöscht, wenn der Link abläuft (30 Tage nach dem Erstellen), oder sobald der Absender das Geschenk löscht; mit dem Konto werden alle seine Geschenke gelöscht. Unsere Sprach- und KI-Dienstleister verarbeiten die Angaben, damit der Weihnachtsmann die Begrüßung im Anruf spricht. Melde dich an, um den Weihnachtsmann anzurufen oder seinen Anruf anzunehmen. Der Absender sieht, ob das Geschenk geöffnet, die Begrüßung angehört oder ein Anruf geführt wurde, nie das Gespräch des Kindes. Nach der Anmeldung erhältst du einmalig eine Willkommens-E-Mail."
+        },
+        {
+          "title": "Speicherung und Sicherheit",
+          "body": "Ein Sitzungscookie mit einer Laufzeit von bis zu einem Jahr verknüpft diesen Browser mit deinen Minuten und deinem Verlauf. Wenn du eine Sprache für die Website wählst, merkt sich ein Präferenz-Cookie diese bis zu einem Jahr. Wir speichern dein Guthaben, bis zu 50 letzte Anrufe und Informationen zur aktiven Sitzung. Hosting- und Verarbeitungsdienste erhalten die für den Betrieb nötigen technischen Daten; ein aus der IP-Adresse abgeleiteter Wert hilft, Missbrauch zu verhindern."
+        },
+        {
+          "title": "Deine Wahl",
+          "body": "Unter Datenschutz & Daten kannst du Familienprofile, Anrufverlauf und verbleibende Minuten löschen oder dein Konto samt Geschenken entfernen. Notwendige Sicherheitsaufzeichnungen und etwaige Zahlungsidentifikatoren werden separat aufbewahrt. Der Browserspeicher kann ebenfalls gelöscht werden, die Minuten werden jedoch nicht zwischen Browsern übertragen. Analytics-Berichte sind separat und werden durch das Löschen von Familiendaten nicht gelöscht. Wir aktualisieren diese Richtlinie, wenn sich der Service ändert."
+        },
+        {
+          "title": "Anrufdiagnose",
+          "body": "Zur Überwachung des Dienstes und zur Fehlerbehebung senden wir Anrufphasen, Herkunftskategorien und das ungefähre Land oder die Region an einen zugriffsbeschränkten Feishu-Betriebskanal. Bei angemeldeten Personen können Hinweise den Kontonamen, die Konto-ID dieser Website und die bestätigte E-Mail-Adresse enthalten. Bei Gästen können sie eine temporäre Besuchskennung anzeigen. Wenn Do Not Track oder Global Privacy Control aktiviert ist, lassen wir Identität, Herkunft und Standort weg. Die Hinweise enthalten keine Anrufaufnahmen, Transkripte oder Kinderprofildaten. Dieselben Kontodaten können in Benachrichtigungen über Klicks auf Agora-Recipes-Links erscheinen."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "description": "Bedingungen für Call Santa Claus: KI-Gespräche, faire Nutzung, Anrufminuten, Verfügbarkeit des Dienstes und Datenschutz.",
+      "intro": "Mit der Nutzung von Call Santa Claus stimmst du diesen Bedingungen zu.",
+      "sections": [
+        {
+          "title": "Das Erlebnis",
+          "body": "Der Weihnachtsmann und die anderen Figuren sind KI, keine echten Menschen. Antworten können ungenau oder unpassend sein und sind weder fachliche Beratung noch Nothilfe noch Geschenkversprechen. Du kannst einen Anruf jederzeit beenden."
+        },
+        {
+          "title": "Faire Nutzung",
+          "body": "Nutzen Sie den Dienst rechtmäßig. Umgehen Sie keine Beschränkungen, missbrauchen Sie keine Anmeldeinformationen, stören Sie keine Anrufe und geben Sie Inhalte nicht ohne Erlaubnis weiter. Senden Sie Geschenkanrufe nur an Kinder, deren Erwachsene sie willkommen heißen, und halten Sie die Nachrichten freundlich: keine Streiche, Beleidigungen oder persönliche Informationen. Vermeiden Sie private oder sensible Informationen über sich selbst oder andere."
+        },
+        {
+          "title": "Minuten und Verfügbarkeit",
+          "body": "Nur verbundene Zeit verbraucht deine Minuten. Es gelten Anruf- und Nutzungslimits. Minuten bleiben in diesem Browser und werden beim Löschen von Cookies oder einem Gerätewechsel nicht übertragen. Minutenpakete sind derzeit nicht erhältlich. Anrufe benötigen Mikrofonberechtigung und Internetzugang; Netzwerke, Dienstkapazität oder Wartung können sie unterbrechen."
+        },
+        {
+          "title": "Datenschutz und Änderungen",
+          "body": "Unsere Datenschutzerklärung erklärt den Umgang mit Daten. Verlinkte Websites haben eigene Richtlinien. Wir können Funktionen oder diese Bedingungen ändern; das Datum oben zeigt die letzte Aktualisierung. Nutze den Dienst nicht weiter, wenn du nicht einverstanden bist."
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "EIN BISSCHEN NORDPOL-WISSEN",
+    "title": "So rufst du den Weihnachtsmann online an",
+    "intro": "Sieh einen von KI animierten Weihnachtsmann, während du sprichst – bis zu 2 Minuten. Deine Kamera ist standardmäßig aus. Während des Anrufs kannst du eine private Vorschau von dir einschalten; nur du siehst sie.",
+    "howTitle": "In drei Schritten den Weihnachtsmann anrufen",
+    "steps": [
+      {
+        "title": "Eine kleine Überraschung vorbereiten",
+        "body": "Melde dich an, um den Weihnachtsmann anzurufen oder seinen Anruf anzunehmen. Füge einen Vornamen oder Weihnachtswunsch hinzu, wenn du möchtest. Das ist optional."
+      },
+      {
+        "title": "Gemeinsam den Ton prüfen",
+        "body": "Such dir einen ruhigen Ort und spiel vor dem Anruf den Testton ab. Erlaube das Mikrofon, wenn du gefragt wirst. Die Kamera ist standardmäßig aus; die optionale Vorschau von dir bleibt auf deinem Gerät."
+      },
+      {
+        "title": "Lass dein Kind Hallo sagen",
+        "body": "Bleib in der Nähe, während dein Kind spricht. Kurze Antworten sind willkommen, und es darf unterbrechen. Du kannst jederzeit stummschalten oder auflegen."
+      }
+    ],
+    "faqTitle": "Häufige Fragen zum Weihnachtsmann-Anruf",
+    "faq": [
+      {
+        "question": "Kann mein Kind in Echtzeit mit dem Weihnachtsmann sprechen?",
+        "answer": "Es ist ein Live-Gespräch mit einer KI-Rollenspielfigur, nicht mit einem Menschen oder dem echten Weihnachtsmann. Die Figuren hören zu, antworten mit generierter Stimme und können Fehler machen."
+      },
+      {
+        "question": "Kann ich den Weihnachtsmann kostenlos anrufen?",
+        "answer": "Dein Browser erhält bei der ersten Nutzung 10 kostenlose Willkommensminuten, mit Nutzungslimits. Ein erneuter Besuch der Seite füllt dein Guthaben nicht auf. Zusätzliche Minutenpakete sind derzeit nicht erhältlich."
+      },
+      {
+        "question": "Brauche ich die Telefonnummer des Weihnachtsmanns?",
+        "answer": "Nein. Starte den Anruf hier in deinem Browser mit Mikrofon und Internetverbindung. Diese Website bietet keine Telefonnummer und führt keine normalen Telefonanrufe. Es können die üblichen Kosten deines Internetanbieters anfallen."
+      },
+      {
+        "question": "Ist das ein Video- oder FaceTime-Anruf mit dem Weihnachtsmann?",
+        "answer": "Sieh einen von KI animierten Weihnachtsmann, während du sprichst – bis zu 2 Minuten. Deine Kamera ist standardmäßig aus. Während des Anrufs kannst du eine private Vorschau von dir einschalten; nur du siehst sie."
+      },
+      {
+        "question": "Kann ich den Weihnachtsmann ohne App-Download online anrufen?",
+        "answer": "Ja. Öffne einen Geschenklink vom Weihnachtsmann in einem unterstützten Browser, melde dich an und erlaube beim Annehmen den Mikrofonzugriff. Du brauchst eine Internetverbindung. Die App musst du nicht installieren."
+      },
+      {
+        "question": "Kann der Weihnachtsmann mein Kind anrufen?",
+        "answer": "Ja, mit einem Geschenklink. Füllen Sie das Formular auf der Startseite aus, melden Sie sich an und senden Sie den Link. Wenn der Erwachsene des Kindes es öffnet, sieht das Kind einen eingehenden Anruf vom Weihnachtsmann, antwortet und hört eine kurze persönliche Nachricht. Auf dieser Website werden keine Telefonanrufe getätigt oder Termine vereinbart."
+      },
+      {
+        "question": "Wie sende ich einen Anruf vom Weihnachtsmann an ein Kind?",
+        "answer": "Geben Sie den Vornamen des Kindes, den Namen und die Verwandtschaft des Absenders, eine Sache, die der Weihnachtsmann erwähnen soll, und den Anlass ein. Melden Sie sich mit Google oder einem E-Mail-Link an und teilen Sie den Link dann mit dem Erwachsenen des Kindes. Zu jedem Geschenk gehört eine kurze persönliche Nachricht vom Weihnachtsmann und ein 3-minütiger Live-Chat, den jeder, der den Link öffnet, mit anderen teilt. Dein erster Geschenklink ist kostenlos. Damit der Weihnachtsmann noch mehr Kinder grüßen kann, hilf uns, die Aktion bekannt zu machen. Teile den Gruß, den du vom Weihnachtsmann bekommen hast, in den sozialen Medien. Wenn dein Kind gerne vor der Kamera ist, würden wir uns freuen, seine Reaktion beim Anschauen zu sehen. Blende den Hashtag #agora direkt im Video ein. Schick uns den Link zu deinem Beitrag. Für jeden neuen Beitrag, den wir freigeben, kannst du 3 weitere Geschenklinks erstellen."
+      },
+      {
+        "question": "Was sieht das Kind, wenn es einen Geschenklink öffnet?",
+        "answer": "Melde dich an, um den Weihnachtsmann anzurufen oder seinen Anruf anzunehmen. Ein eingehender Anruf vom Weihnachtsmann. Nachdem der Weihnachtsmann geantwortet hat, nennt er ihren Namen, nennt den Absender des Anrufs und übermittelt eine kurze Nachricht. Das Kind kann dann mit einem KI-Weihnachtsmann in der Geschenksprache sprechen, wenn die Stimme verfügbar ist. Der Absender sieht, ob das Geschenk geöffnet, die Begrüßung angehört oder ein Anruf geführt wurde, nie das Gespräch des Kindes."
+      },
+      {
+        "question": "Wie lange dauert ein Anruf beim Weihnachtsmann?",
+        "answer": "Sieh einen von KI animierten Weihnachtsmann, während du sprichst – bis zu 2 Minuten. Deine Kamera ist standardmäßig aus. Während des Anrufs kannst du eine private Vorschau von dir einschalten; nur du siehst sie. Die Minuten laufen ab dem Verbinden."
+      },
+      {
+        "question": "Kann ich einen Anruf beim Weihnachtsmann personalisieren?",
+        "answer": "Ja. Optionale Vornamen, Alter, Wünsche und gute Taten können das Gespräch persönlicher machen. Du kannst auch ohne Angaben anrufen. Bitte teile keine sensiblen Informationen."
+      },
+      {
+        "question": "In welchen Sprachen kann ich mit dem Weihnachtsmann sprechen?",
+        "answer": "Die Anrufe finden vorerst auf Englisch statt."
+      },
+      {
+        "question": "Werden Anrufe beim Weihnachtsmann aufgezeichnet?",
+        "answer": "Diese Anwendung speichert keine Audioaufnahmen oder vollständigen Transkripte in deinem Konto. Live-Audio und Gesprächstext werden von Kommunikations- und KI-Diensten verarbeitet. Die Datenschutzerklärung beschreibt Browserspeicher, Anrufdaten und Verarbeitung."
+      },
+      {
+        "question": "Warum funktioniert mein Anruf beim Weihnachtsmann nicht?",
+        "answer": "Prüfe die Mikrofonberechtigung, die Tonausgabe und deine Internetverbindung. Im Vorbereitungsbereich siehst du deine verfügbaren Minuten und dein tägliches Anrufkontingent. Wenn bereits ein Anruf läuft, beende ihn, bevor du es erneut versuchst. Nutze die Aktion in der Fehlermeldung; bei einem Tageslimit musst du eventuell bis zur angezeigten Rücksetzzeit warten."
+      },
+      {
+        "question": "Kann ich meine Minuten auf einem anderen Gerät oder offline nutzen?",
+        "answer": "Sprachanrufe brauchen eine Internetverbindung. Die installierte App kann eine Offline-Hilfeseite anzeigen, aber keine Anrufe offline führen. Das Minutenguthaben gehört zur Sitzung dieses Browsers und wird nicht automatisch zwischen Geräten übertragen."
+      }
+    ],
+    "helpTitle": "Hilfe zu deinem Weihnachtsmann-Anruf",
+    "helpBody": "Wenn dein Mikrofon blockiert ist, erlaube den Zugriff in den Website-Einstellungen deines Browsers und versuche es noch einmal. Prüfe deine Internetverbindung, schließe doppelte aktive Anrufe und nutze Kopfhörer, wenn du ein Echo hörst.",
+    "contact": "Kontakt aufnehmen",
+    "learnMore": "So funktioniert’s & FAQ",
+    "shortFaq": "Fragen zum Anruf beim Weihnachtsmann",
+    "allQuestions": "Anleitung und alle Fragen zum Weihnachtsmann-Anruf lesen",
+    "backToCalls": "Weihnachtsmann online anrufen"
+  },
+  "offline": {
+    "title": "Der Nordpol ist gerade etwas außer Reichweite.",
+    "description": "Du scheinst offline zu sein. Verbinde dich mit dem Internet, um einen Sprachanruf zu starten oder die Seite neu zu laden.",
+    "privacy": "Deine Anrufe, Profilangaben und dein Minutenguthaben werden nicht im Offline-Cache gespeichert.",
+    "retry": "Erneut versuchen",
+    "pageTitle": "Offline — Call Santa Claus",
+    "home": "Zurück zum Nordpol",
+    "online": "Dein Gerät ist wieder online. Versuch es erneut, wenn du bereit bist."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "OPEN SOURCE",
+    "title": "Open Source auf Agora Recipes",
+    "body": "Lust, so etwas selbst zu bauen? Entdecke Open-Source-Beispiele und Schritt-für-Schritt-Anleitungen auf Agora Recipes, um ein weihnachtliches Sprachspielzeug für Freunde und Kinder zu bauen und bereitzustellen.",
+    "cta": "Selbst bauen",
+    "newTab": "Öffnet sich in einem neuen Tab.",
+    "headerLabel": "Open Source auf <brand/> Recipes",
+    "capacityBody": "Dieses Projekt ist Open Source. Bau deine eigene Weihnachtsmann-Anruf-App mit Agora Recipes.",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "Mit Liebe vom Nordpol."
+  },
+  "feedback": {
+    "notifications": "Benachrichtigungen",
+    "dismiss": "Benachrichtigung schließen",
+    "offlineTitle": "Du bist offline",
+    "offlineBody": "Anrufe brauchen eine Internetverbindung. Verbinde dich wieder und versuche es noch einmal.",
+    "onlineTitle": "Du bist wieder online",
+    "onlineBody": "Deine Verbindung ist wiederhergestellt. Du kannst deinen Anruf erneut versuchen.",
+    "actionFailed": "Das hat nicht geklappt",
+    "checkDetails": "Prüfe deine Angaben",
+    "settingsSaved": "Einstellungen gespeichert",
+    "dataCleared": "Deine Daten wurden gelöscht",
+    "accountFailed": "Dein Anrufguthaben konnte nicht geladen werden",
+    "progressNotSaved": "Der Fortschritt wurde nicht gespeichert",
+    "dailyLimitTitle": "Die heutigen Anrufe sind aufgebraucht",
+    "resetsAt": "Wieder verfügbar: {{time}}.",
+    "callsRemaining_one": "Tageskontingent: noch {{count}} Anruf. Außerdem sind verfügbare Minuten nötig.",
+    "callsRemaining_other": "Tageskontingent: noch {{count}} Anrufe. Außerdem sind verfügbare Minuten nötig.",
+    "networkRemaining_one": "Kontingent des gemeinsamen Netzwerks: heute noch {{count}} Anruf. Außerdem sind verfügbare Minuten nötig.",
+    "networkRemaining_other": "Kontingent des gemeinsamen Netzwerks: heute noch {{count}} Anrufe. Außerdem sind verfügbare Minuten nötig.",
+    "callFailed": "Dein Anruf konnte nicht fortgesetzt werden",
+    "tryAgainHint": "Du kannst es nach dem Prüfen deiner Verbindung erneut versuchen.",
+    "noRetryHint": "Sieh unter Minuten nach, wie viel Anrufzeit du noch hast.",
+    "audioNeedsTap": "Tippen, um deine Figur zu hören",
+    "audioNeedsTapBody": "Dein Browser hat die Audiowiedergabe pausiert. Nutze im Anruf die Schaltfläche zum Abspielen.",
+    "interruptFailed": "Die Antwort konnte nicht gestoppt werden",
+    "micFailed": "Dein Mikrofon konnte nicht umgeschaltet werden",
+    "settlementPending": "Deine Minuten werden noch aktualisiert",
+    "checkingAvailability": "Anrufverfügbarkeit wird geprüft…",
+    "preparingCall": "Dein Anruf wird vorbereitet…",
+    "callDownloadFailed": "Dein Anruf konnte nicht vorbereitet werden. Prüfe deine Verbindung und lade die Seite neu.",
+    "reloadPage": "Seite neu laden",
+    "dailyPolicy": "Bis zu 12 verbundene Anrufe pro Browser und Tag. Zusätzlich gilt ein Limit für gemeinsame Netzwerke. Fehlgeschlagene Verbindungen zählen nicht als Anruf.",
+    "videoCapacityTitle": "Die Videoleitung des Weihnachtsmanns ist voll"
+  },
+  "preparation": {
+    "personalize": "Namen oder Wunsch hinzufügen (optional)",
+    "scope": "Wähle, wer dabei ist, oder füge einen Namen und einen Wunsch hinzu. Diese Änderungen gelten nur für diesen Anruf; deine gespeicherten Einstellungen bleiben gleich.",
+    "who": "Wer ist bei diesem Anruf dabei?",
+    "nameHint": "Füge einen Vornamen hinzu oder entferne diese Person, um ohne ihre Angaben anzurufen.",
+    "selected_zero": "Keine Namen ausgewählt — du kannst einfach so anrufen.",
+    "selected_one": "1 Person für diesen Anruf ausgewählt.",
+    "selected_other": "{{count}} Personen für diesen Anruf ausgewählt.",
+    "tips": "Tipps für den Anruf"
+  },
+  "video": {
+    "choose": "Anrufart",
+    "voiceShort": "Audio",
+    "videoShort": "Video",
+    "voice": "Sprachanruf",
+    "video": "Videoanruf",
+    "start": "Videoanruf starten",
+    "disclosure": "KI-Weihnachtsmann · animiertes Live-Video",
+    "explanation": "Sieh einen von KI animierten Weihnachtsmann, während du sprichst – bis zu 2 Minuten. Deine Kamera ist standardmäßig aus. Während des Anrufs kannst du eine private Vorschau von dir einschalten; nur du siehst sie.",
+    "pictureUnavailable": "Das Bild vom Weihnachtsmann kommt nicht an.",
+    "unavailable": "Das Bild vom Weihnachtsmann kommt nicht an. Erneut versuchen",
+    "localPreview": "Deine private Kameravorschau",
+    "cameraOn": "Kamera an",
+    "cameraOff": "Kamera aus",
+    "cameraWaiting": "Wird geöffnet…",
+    "onlyYou": "Nur auf deinem Gerät",
+    "cameraError": "Kamera nicht verfügbar. Erlaube den Kamerazugriff in deinem Browser, um es erneut zu versuchen. Du kannst weitersprechen.",
+    "focusSanta": "Auf den Weihnachtsmann fokussieren",
+    "fullScene": "Ganze Szene zeigen",
+    "preflightDisclosure": "KI-Video · Mikrofon erforderlich · Kamera standardmäßig aus"
+  },
+  "pwa": {
+    "title": "Ein bisschen näher am Nordpol",
+    "description": "Füge Call Santa zu deinem Home-Bildschirm hinzu. Mit einem Tipp öffnen und ein volles App-Fenster genießen.",
+    "install": "Zum Home-Bildschirm hinzufügen",
+    "installedTitle": "Deine Nordpol-App ist bereit",
+    "installedDescription": "Öffne Call Santa über deinen Home-Bildschirm. Anrufe brauchen eine Internetverbindung.",
+    "close": "Installationsanleitung schließen",
+    "done": "Verstanden",
+    "offline": "Du bist offline. Anrufe brauchen eine Internetverbindung.",
+    "updateTitle": "Eine neue Version von Call Santa ist bereit.",
+    "updateAfterCall": "Die App wird nach dem Anruf aktualisiert.",
+    "updateAfterSave": "Die App wird aktualisiert, sobald du deine Änderungen gespeichert hast.",
+    "browserNote": "Wenn du keine Installationsoption siehst, öffne diese Website in Safari auf dem iPhone oder in Chrome auf Android. Die Installation ist optional; du kannst die Website weiter nutzen.",
+    "balanceNote": "Anrufe brauchen weiterhin Internet. Die Installation fügt keine Minuten hinzu. Manche Browser trennen Guthaben und Einstellungen der installierten App von der Website.",
+    "steps": {
+      "ios": [
+        "Öffne das Teilen-Menü des Browsers.",
+        "Wähle Zum Home-Bildschirm. Aktiviere Als Web-App öffnen, falls angezeigt.",
+        "Tippe auf Hinzufügen und öffne Call Santa über deinen Home-Bildschirm."
+      ],
+      "android": [
+        "Öffne das Menü deines Browsers.",
+        "Wähle App installieren oder Zum Startbildschirm hinzufügen und folge den Anweisungen.",
+        "Öffne Call Santa über deinen Startbildschirm."
+      ],
+      "desktop": [
+        "Such in der Adressleiste oder im Menü des Browsers nach Installieren.",
+        "Wähle Installieren und folge den Anweisungen des Browsers.",
+        "Öffne Call Santa über deine Apps. Wenn dein Browser keine Installation anbietet, nutze einfach weiter diese Website."
+      ]
+    },
+    "later": "Später",
+    "installUnavailable": "Dein Browser konnte die Installation nicht öffnen. Du kannst stattdessen den Schritten unten folgen."
+  },
+  "seo": {
+    "home": {
+      "title": "Kostenlos mit dem Weihnachtsmann per Video telefonieren · Einen Anruf vom Weihnachtsmann verschenken",
+      "description": "Teilen Sie es dem Erwachsenen des Kindes per Nachricht oder WhatsApp mit. Das Kind antwortet, hört, wie der Weihnachtsmann seinen Namen sagt, und kann dann live chatten.",
+      "shareTitle": "Verschenke einen Videoanruf vom Weihnachtsmann",
+      "shareImageTitle": "Videoanruf vom Weihnachtsmann",
+      "shareImageCta": "Anruf verschenken",
+      "shareDescription": "Teile einen Geschenklink. Der Weihnachtsmann begrüßt dein Kind mit seinem Namen, verrät, von wem die Überraschung kommt, und plaudert live mit ihm."
+    },
+    "how": {
+      "title": "Weihnachtsmann online anrufen: So geht’s — Minuten & FAQ",
+      "description": "Sieh einen von KI animierten Weihnachtsmann, während du sprichst – bis zu 2 Minuten. Deine Kamera ist standardmäßig aus. Während des Anrufs kannst du eine private Vorschau von dir einschalten; nur du siehst sie."
+    },
+    "minutes": {
+      "title": "Ihre Anrufminuten — Call Santa Claus",
+      "description": "Sieh dir die verbleibende Anrufzeit dieses Browsers und deine letzten Weihnachtsgespräche an. Minuten kann man derzeit nicht kaufen."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung — Call Santa Claus",
+      "description": "Wie Call Santa Claus mit Anrufaudio, optionalen Angaben zum Kind, Browserspeicher, Statistik und dem Löschen von Daten umgeht."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen — Call Santa Claus",
+      "description": "Bedingungen für Call Santa Claus: KI-Gespräche, faire Nutzung, Anrufminuten, Verfügbarkeit des Dienstes und Datenschutz."
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "Ein Anruf vom Weihnachtsmann wartet – Rufen Sie den Weihnachtsmann an",
+      "description": "Jemand hat einen Anruf vom Weihnachtsmann vorbereitet. Öffnen Sie es, wenn das Kind bereit ist, den Weihnachtsmann „Hallo“ sagen zu hören.",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "Füge den Link zu deinem öffentlichen Beitrag auf Facebook, Instagram, YouTube, TikTok oder einem anderen sozialen Netzwerk ein.",
+      "morePlatforms": "Weitere Plattformbeispiele",
+      "url": "Beitragslink",
+      "submit": "Zur Prüfung senden",
+      "submitting": "Wird gesendet…",
+      "pending": "Dein Beitrag wird geprüft",
+      "sent": "Sobald die Prüfung abgeschlossen ist, schicken wir das Ergebnis an die E-Mail-Adresse deines Kontos.",
+      "invalid": "Gib einen gültigen HTTPS-Link zum Beitrag ein.",
+      "title": "Dein erster Geschenklink ist kostenlos.",
+      "reward": "Schick uns den Link zu deinem Beitrag. Für jeden neuen Beitrag, den wir freigeben, kannst du 3 weitere Geschenklinks erstellen.",
+      "instructions": "Damit der Weihnachtsmann noch mehr Kinder grüßen kann, hilf uns, die Aktion bekannt zu machen. Teile den Gruß, den du vom Weihnachtsmann bekommen hast, in den sozialen Medien. Wenn dein Kind gerne vor der Kamera ist, würden wir uns freuen, seine Reaktion beim Anschauen zu sehen. Blende den Hashtag #agora direkt im Video ein."
+    },
+    "home": {
+      "title": "Schenk deinem Kind einen<lineBreak/><emphasis>kostenlosen Videoanruf vom Weihnachtsmann.</emphasis>",
+      "mobileIntro": "Der Weihnachtsmann begrüßt dein Kind mit Namen.",
+      "body": "Teilen Sie es dem Erwachsenen des Kindes per Nachricht oder WhatsApp mit. Das Kind antwortet, hört, wie der Weihnachtsmann seinen Namen sagt, und kann dann live chatten.",
+      "callNow": "Jetzt kostenlos den Weihnachtsmann anrufen",
+      "sendCta": "Einen Anruf vom Weihnachtsmann verschenken",
+      "disclosure": "AI Santa · 10 kostenlose Willkommensminuten · Es gelten Einschränkungen",
+      "stepsLabel": "So funktioniert ein Anruf vom Weihnachtsmann",
+      "steps": [
+        {
+          "title": "Erzähl es dem Weihnachtsmann ein wenig",
+          "body": "Der Vorname des Kindes, von wem es stammt und eine Sache, die es zu erwähnen gilt."
+        },
+        {
+          "title": "Senden Sie den Link",
+          "body": "Teilen Sie es dem Erwachsenen des Kindes per Nachricht oder WhatsApp mit."
+        },
+        {
+          "title": "Der Weihnachtsmann ruft",
+          "body": "Das Kind antwortet, hört, wie der Weihnachtsmann seinen Namen sagt, und kann dann live chatten."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "EIN GESCHENK VOM NORDPOL",
+      "title": "Einen Anruf vom Weihnachtsmann verschenken",
+      "intro": "Der Weihnachtsmann sagt den Namen des Kindes, erwähnt Sie und fügt eine kleine Nachricht hinzu. Sie erhalten einen Link, den Sie an den Erwachsenen des Kindes senden können.",
+      "name": "Vorname des Kindes",
+      "namePlaceholder": "Lilie",
+      "from": "Name oder Spitzname des Absenders",
+      "fromPlaceholder": "Oma May",
+      "topic": "Was soll der Weihnachtsmann erwähnen?",
+      "topics": {
+        "wish": "Ihr Weihnachtswunsch",
+        "proud": "Etwas, das sie gut gemacht haben",
+        "cheer": "Etwas Ermutigung"
+      },
+      "detail": {
+        "wish": "Was sie sich wünschen",
+        "proud": "Was sie getan haben",
+        "cheer": "Deine Worte für sie"
+      },
+      "detailPlaceholder": {
+        "wish": "ein rotes Fahrrad",
+        "proud": "zu Hause helfen",
+        "cheer": "Wir glauben an Sie!"
+      },
+      "occasion": "Occasion",
+      "occasions": {
+        "christmas": "Weihnachten",
+        "birthday": "Geburtstag",
+        "hello": "Nur um Hallo zu sagen"
+      },
+      "language": "Sprache",
+      "languageHint": "Wählen Sie die Sprache für die Begrüßung und den Live-Anruf des Geschenks.",
+      "rules": "Der Weihnachtsmann liest einem Kind diese Worte vor, seien Sie also freundlich. Keine Links, Telefonnummern oder Adressen.",
+      "preview": "Sehen Sie sich die Worte des Weihnachtsmanns an",
+      "previewNote": "Wenn kein Ton verfügbar ist, kann das Kind diese Nachricht lesen.",
+      "create": "Erstellen Sie den Link",
+      "creating": "Zum Abschluss…",
+      "signInTitle": "Melden Sie sich an, um Ihr Geschenk zu versenden",
+      "signInBody": "Der Weihnachtsmann möchte nur wissen, wer dieses Geschenk schickt. Kostenlos – und Ihr Formular bleibt ausgefüllt.",
+      "signInGoogle": "Weiter mit Google",
+      "signInUnavailable": "Die Anmeldung ist derzeit nicht verfügbar. Bitte versuchen Sie es später noch einmal.",
+      "signingIn": "Google wird geöffnet…",
+      "signedInAs": "Angemeldet als {{email}}",
+      "signOut": "Abmelden",
+      "freeAllowance": "Dein erster Geschenklink ist kostenlos.",
+      "allowance": "Verfügbare Geschenklinks · {{remaining}}",
+      "cancel": "Nicht jetzt",
+      "email": "Ihre E-Mail-Adresse",
+      "emailSent": "Wir haben einen Anmeldelink an {{email}} gesendet. Er funktioniert einmal, 15 Minuten lang.",
+      "relation": "Beziehung zum Kind",
+      "relationPlaceholder": "Großmutter",
+      "bengaliHint": "Der bengalische Gruß ist geschrieben. Der optionale Live-Anruf erfolgt auf Englisch.",
+      "storageNeeded": "Erlaube dem Browser, dein Formular während der Anmeldung zu speichern.",
+      "stepFor": "Für wen?",
+      "stepFrom": "Von wem?",
+      "stepMessage": "Was soll der Weihnachtsmann sagen?",
+      "relations": {
+        "grandma": "Oma",
+        "grandpa": "Opa",
+        "mom": "Mama",
+        "dad": "Papa",
+        "aunt": "Tante",
+        "uncle": "Onkel",
+        "other": "Andere"
+      },
+      "relationCustom": "Beziehung in eigenen Worten",
+      "more": "Weitere Optionen",
+      "previewTitle": "Der Weihnachtsmann sagt",
+      "previewSample": "Beispielnamen, bis Sie Ihre eintragen.",
+      "submitNote": "Kostenlos. Vor dem Erstellen des Links melden Sie sich an; das Formular bleibt ausgefüllt.",
+      "emailPlaceholder": "name@beispiel.de",
+      "emailSentTitle": "Schauen Sie in Ihr Postfach",
+      "resendIn": "Erneut senden in {{seconds}} s",
+      "resend": "Link erneut senden",
+      "changeEmail": "Andere E-Mail verwenden",
+      "orEmail": "Oder weiter mit E-Mail",
+      "emailSend": "Link senden",
+      "sending": "Wird gesendet…",
+      "emailRequired": "Bitte geben Sie zuerst Ihre E-Mail-Adresse ein.",
+      "signInFinePrint": "Nach der Anmeldung erhältst du einmalig eine Willkommens-E-Mail.",
+      "googleCancelled": "Die Google-Anmeldung wurde nicht abgeschlossen. Versuchen Sie es erneut oder nutzen Sie Ihre E-Mail."
+    },
+    "ready": {
+      "title": "Dein Geschenklink ist bereit",
+      "copy": "Link kopieren",
+      "copied": "Link kopiert",
+      "linkLabel": "Geschenklink",
+      "open": "Video vom Weihnachtsmann ansehen",
+      "another": "Schicken Sie noch einen",
+      "voiceLater": "Da die Stimme des Weihnachtsmanns derzeit nicht verfügbar ist, sieht das Kind die schriftliche Nachricht des Weihnachtsmanns.",
+      "liveUnavailable": "Der Live-Chat für Geschenke ist heute ausgebucht. Das Kind erhält immer noch die Botschaft des Weihnachtsmanns.",
+      "sendTo": "Schick ihn an die Eltern von {{name}}",
+      "previewCaption": "So sieht es aus",
+      "shareNative": "Teilen…",
+      "sendWith": "Senden mit",
+      "orChooseApp": "Oder wähle eine App",
+      "moreApps": "Weitere Apps",
+      "fewerApps": "Weniger Apps",
+      "qrLabel": "QR-Code des Geschenklinks für {{app}}",
+      "qrTitle": "Mit {{app}} scannen",
+      "qrBody": "Öffne {{app}}, scanne diesen Code und leite die Seite in einen Chat weiter.",
+      "copyMessage": "Nachricht und Link kopieren",
+      "copiedFor": "Nachricht und Link kopiert. Füge sie in {{app}} ein.",
+      "openApp": "{{app}} öffnen",
+      "message": "Nachricht",
+      "editMessage": "Bearbeiten",
+      "resetMessage": "Zurücksetzen",
+      "messageHint": "Der Link wird am Ende angehängt.",
+      "worksUntil": "Gültig bis {{date}}",
+      "liveIncluded": "{{minutes}} Min. Live-Gespräch inklusive",
+      "stored": "Wir speichern die Namen bis dahin. Du kannst sie jederzeit löschen."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, der Weihnachtsmann hat einen Gruß nur für dich! Öffne den Videoanruf und hör selbst. Alles Liebe, {{sender}}",
+      "emailSubject": "Ein Gruß vom Weihnachtsmann für {{name}}",
+      "emailTips": "Öffne den Link, schalte den Ton ein und melde dich an, um abzuheben.",
+      "emailSignoff": "Alles Liebe,\n{{sender}}",
+      "ogTitle": "Ein Gruß vom Weihnachtsmann für {{name}}",
+      "ogDescription": "Öffne den Videoanruf und hör dir seinen Gruß an.",
+      "imageEyebrow": "Eingehender Anruf",
+      "imageTitle": "{{recipient}}, der Weihnachtsmann ruft an!",
+      "imageCta": "Anruf annehmen",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "Nachrichten",
+        "email": "E-Mail"
+      }
+    },
+    "mine": {
+      "details": "Details ansehen",
+      "title": "Dein Weihnachtsmann ruft",
+      "empty": "Von Ihnen gesendete Geschenke werden hier angezeigt.",
+      "unnamed": "Anruf vom Weihnachtsmann",
+      "forName": "Für {{name}}",
+      "sent": "Gesendet {{date}}",
+      "opened": "Geöffnet",
+      "played": "Nachricht gehört",
+      "called": "Live gechattet",
+      "waiting": "Noch nicht geöffnet",
+      "expired": "Abgelaufen",
+      "minutesLeft": "{{time}} Live-Chat verlassen",
+      "storedNames": "Namen und Nachrichten werden gelöscht, wenn der jeweilige Link abläuft. Lösche ein Geschenk, um sie früher zu entfernen.",
+      "deleted": "Geschenk gelöscht. Sein Link funktioniert nicht mehr.",
+      "deleteFailed": "Das Löschen hat nicht geklappt. Bitte versuche es noch einmal.",
+      "delete": "Löschen",
+      "deleteFor": "Geschenk für {{name}} löschen",
+      "deleteConfirm": "Dieses Geschenk löschen? Sein Link funktioniert dann nicht mehr."
+    },
+    "blessing": {
+      "listenRecording": "Aufnahme anhören",
+      "audioPlay": "Aufnahme abspielen",
+      "audioPause": "Aufnahme pausieren",
+      "audioProgress": "Wiedergabeposition",
+      "shareLink": "Diesen Link teilen",
+      "prompt": "Teile den Weihnachtsgruß mit deinen Liebsten und schreibe ein paar persönliche Worte dazu.",
+      "saveVideo": "Video herunterladen",
+      "uploadVideo": "Lade das gespeicherte Video bei {{app}} hoch.",
+      "callAgain": "Noch mal mit dem Weihnachtsmann sprechen",
+      "shareTitle": "Der Weihnachtsmann hat mir frohe Weihnachten gewünscht!",
+      "shareDescription": "Überrasche einen lieben Menschen mit einem persönlichen Videoanruf vom Weihnachtsmann.",
+      "shareCta": "Weihnachtsanruf verschenken",
+      "message": "Ich wünsche dir ein Weihnachtsfest voller Lachen, herzlicher Umarmungen und ein bisschen Magie vom Nordpol.",
+      "signature": "Alles Liebe, dein Weihnachtsmann",
+      "exchange": "Du hast schon mit dem Weihnachtsmann gesprochen!",
+      "greeting": "Eine Erinnerung an den besonderen Gruß des Weihnachtsmanns.",
+      "gift": "Der Weihnachtsmann hat dir einen besonderen Weihnachtsgruß hinterlassen.",
+      "save": "Bild speichern",
+      "share": "Gruß teilen",
+      "copied": "Kopiert. Du kannst den Gruß in eine Nachricht einfügen.",
+      "saveFailed": "Das Bild konnte nicht gespeichert werden. Versuche es erneut.",
+      "shareFailed": "Der Gruß konnte nicht geteilt werden. Du kannst das Bild speichern.",
+      "videoPending": "Das Video vom Weihnachtsmann wird vorbereitet …",
+      "videoUnavailable": "Das Video vom Weihnachtsmann ist gerade nicht verfügbar.",
+      "videoShareFailed": "Das Teilen ist fehlgeschlagen. Du kannst das Video herunterladen.",
+      "videoReady": "Das Video vom Weihnachtsmann ist fertig."
+    },
+    "receive": {
+      "loading": "Öffnen Sie Ihren Anruf vom Weihnachtsmann…",
+      "waitingTitle": "{{from}} hat einen Anruf vom Weihnachtsmann für {{name}} vorbereitet",
+      "waitingBody": "Bereiten Sie den {{name}} vor und drehen Sie den Ton auf. Wenn Sie auf die Schaltfläche tippen, ertönt der Anruf des Weihnachtsmanns.",
+      "ring": "Lass den Weihnachtsmann anrufen",
+      "incoming": "Weihnachtsmann",
+      "incomingStatus": "ruft {{name}} an…",
+      "incomingFrom": "Ein Geschenk von {{from}}",
+      "answer": "Abheben",
+      "decline": "Nicht jetzt",
+      "preparing": "Der Weihnachtsmann holt ab…",
+      "playing": "Der Weihnachtsmann redet",
+      "replay": "Hören Sie es noch einmal",
+      "showText": "Lesen Sie die Worte des Weihnachtsmanns",
+      "textOnly": "Die Stimme des Weihnachtsmanns kann momentan nicht abgespielt werden. Hier ist seine Botschaft:",
+      "talkLive": "Sprechen Sie live mit dem Weihnachtsmann",
+      "talkLiveIncluded": "{{time}} Live-Chat sind in diesem Geschenk enthalten.",
+      "talkLiveOwn": "Die Live-Minuten dieses Geschenks sind aufgebraucht. Der Chat nutzt die Freiminuten dieses Browsers.",
+      "liveCapacity": "Der Live-Chat für Geschenke ist heute voll. Bitte versuchen Sie es morgen noch einmal oder rufen Sie den Weihnachtsmann mit den Freiminuten dieses Browsers an.",
+      "endTitle": "Frohe Weihnachten, {{name}}!",
+      "endBody": "Was möchten Sie als Nächstes tun?",
+      "thank": "Sagen Sie {{from}}, {{name}} habe es bekommen",
+      "thankText": "{{name}} hat den Anruf vom Weihnachtsmann erhalten! Vielen Dank, {{from}} 🎅",
+      "thankCopied": "Nachricht kopiert. Fügen Sie es in {{from}} ein.",
+      "sendAnother": "Senden Sie einen Weihnachtsmann-Anruf an ein anderes Kind",
+      "callSanta": "Rufen Sie den Weihnachtsmann mit Ihren Freiminuten an",
+      "invalidTitle": "Dieser Link zum Weihnachtsmann-Anruf funktioniert nicht",
+      "invalidBody": "Möglicherweise fehlt ein Teil des Links. Bitten Sie den Absender, es noch einmal zu teilen, oder rufen Sie selbst den Weihnachtsmann an.",
+      "expiredTitle": "Dieser Weihnachtsmann-Aufruf ist abgelaufen",
+      "expiredBody": "Bitten Sie den Absender um einen neuen Link oder rufen Sie den Weihnachtsmann selbst an.",
+      "removedTitle": "Dieser Anruf vom Weihnachtsmann wurde gelöscht",
+      "removedBody": "Der Absender hat diesen Link gelöscht. Bitte um einen neuen oder ruf den Weihnachtsmann selbst an.",
+      "limitedBody": "Aus diesem Netzwerk wurden zu viele Links geöffnet. Warte eine Minute und öffne ihn dann erneut."
+    },
+    "script": {
+      "hello": "Ho ho ho! Hallo, {{name}}! Es ist der Weihnachtsmann, der vom Nordpol aus ruft.",
+      "from": "{{from}} hat mich um einen ganz besonderen Anruf gebeten.",
+      "senderWithRelation": "{{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "Weihnachten steht vor der Tür und die Elfen sind in der Werkstatt beschäftigt.",
+        "birthday": "Und ich habe gehört, dass du Geburtstag hast! Herzlichen Glückwunsch zum Geburtstag von allen am Nordpol.",
+        "hello": "Ich wollte dir nur ein herzliches Hallo vom verschneiten Nordpol schicken."
+      },
+      "topic": {
+        "wish": "{{from}} erzählt mir, dass Sie einen besonderen Weihnachtswunsch haben. Ich liebe es, die Wünsche von Kindern zu hören!",
+        "wishDetail": "{{from}} sagt mir, dass Sie sich {{detail}} wünschen. Was für ein wunderbarer Wunsch zum Träumen!",
+        "proud": "{{from}} ist dieses Jahr so stolz auf dich, und ich auch.",
+        "proudDetail": "{{from}} ist so stolz auf Sie für {{detail}}. Das hat die Elfen zum Jubeln gebracht!",
+        "cheer": "{{from}} möchte, dass Sie wissen, wie sehr Sie geliebt werden.",
+        "cheerDetail": "{{from}} hat mich gebeten, Ihnen Folgendes zu sagen: {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Bleib weiterhin wunderbar, {{name}}. Frohe Weihnachten!",
+        "birthday": "Ich wünsche dir einen magischen Geburtstag, {{name}}. Ho ho ho!",
+        "hello": "Leuchten Sie weiter, {{name}}. Ho ho ho!"
+      }
+    },
+    "account": {
+      "title": "Konto des Geschenksenders",
+      "body": "Melde dich an, um den Weihnachtsmann anzurufen oder seinen Anruf anzunehmen. Wir speichern deine E-Mail-Adresse und zu jedem Geschenk deine Angaben (Vorname des Kindes, dein Name und deine Beziehung, Thema, kurze Nachricht, Anlass und Sprache) sowie den Status (geöffnet, Nachricht gehört, live gesprochen). Die Angaben werden gelöscht, wenn der Link abläuft – 30 Tage nach dem Erstellen – oder sobald du das Geschenk löschst. Wenn du dein Konto löschst, wird alles gelöscht. Anmelde-E-Mails werden über Resend versendet.",
+      "notSignedIn": "Melde dich an, um den Weihnachtsmann anzurufen oder seinen Anruf anzunehmen.",
+      "signedInAs": "Angemeldet als {{email}}",
+      "signOut": "Abmelden",
+      "delete": "Konto löschen",
+      "deleteConfirm": "Konto, Geschenke und deren Links löschen?",
+      "deleted": "Ihr Konto wurde gelöscht.",
+      "deleteFailed": "Wir konnten Ihr Konto nicht löschen. Bitte versuchen Sie es erneut."
+    },
+    "errors": {
+      "invalid": "Etwas an diesem Geschenk stimmt nicht. Bitte überprüfen Sie es und versuchen Sie es erneut.",
+      "required": "Bitte füllen Sie dies aus.",
+      "length": "Bitte beschränken Sie sich dabei auf die Zeichen {{max}}.",
+      "characters": "Bitte verwenden Sie nur Buchstaben, z. B. einen Vornamen.",
+      "link": "Links sind hier nicht erlaubt.",
+      "contact": "Bitte lassen Sie Telefonnummern, E-Mail-Adressen und Benutzernamen weg.",
+      "blocked": "Der Weihnachtsmann kann das nicht sagen. Bitte schreiben Sie etwas Nettes.",
+      "tooMany": "Im Moment gibt es zu viele Anfragen. Bitte versuchen Sie es später noch einmal.",
+      "accountLimit": "Meinen Beitrag einreichen",
+      "accountSeason": "Sie haben alle Weihnachtsanrufe für diese Saison verschickt.",
+      "accountDay": "Sie haben die heutigen Weihnachtsanrufe verschickt. Sie können morgen mehr senden.",
+      "signIn": "Bitte melden Sie sich an, um einen Weihnachtsmann-Anruf zu senden.",
+      "voiceUnavailable": "Die Stimme des Weihnachtsmanns ist derzeit nicht verfügbar.",
+      "expired": "Dieser Link zum Weihnachtsmann-Anruf ist abgelaufen.",
+      "removed": "Dieser Weihnachtsmann-Anruf ist nicht mehr verfügbar.",
+      "liveCapacity": "Der Live-Chat für Geschenke ist heute voll.",
+      "liveBusy": "Jemand spricht bereits mit dem Weihnachtsmann über dieses Geschenk. Bitte versuchen Sie es in ein paar Minuten noch einmal.",
+      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+    },
+    "welcomeEmail": {
+      "subject": "Willkommen bei Call Santa Claus",
+      "title": "Ein Weihnachtsgruß für deine Familie",
+      "body": "Dein erster Geschenklink ist kostenlos. Gib den Vornamen des Kindes an und verrate, was der Weihnachtsmann erwähnen soll. Schick den Link dann an eine Bezugsperson, damit beide den Gruß in Ruhe gemeinsam öffnen können."
+    },
+    "email": {
+      "subject": "Ihr Call Santa Claus-Anmeldelink",
+      "heading": "Ihr Call Santa Claus-Anmeldelink",
+      "body": "Tippen Sie auf die Schaltfläche, um sich anzumelden. Der Link funktioniert einmal und läuft in {{minutes}} Minuten ab.",
+      "button": "Anmelden",
+      "ignore": "Wenn Sie nicht danach gefragt haben, können Sie diese E-Mail ignorieren."
+    }
+  }
+}

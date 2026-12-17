@@ -1,41 +1,25 @@
-import { modelChoice } from "./agent-settings";
-import { ElevenLabsTTS, MiniMaxTTS } from "agora-agents";
+import { ElevenLabsTTS } from "agora-agents";
 import type { CharacterId } from "../lib/model";
 
-export interface TtsSecrets {
-  ELEVENLABS_API_KEY?: string;
-  TTS_PROVIDER?: "elevenlabs" | "minimax";
-  // Select a voice available to your account for the configured provider.
-  TTS_MODEL?: string;
-  SANTA_VOICE_ID?: string;
-  MRS_VOICE_ID?: string;
-  COMET_VOICE_ID?: string;
+export const ELEVENLABS_MODEL = "eleven_flash_v2_5";
+
+/** Santa's avatar consumes 24 kHz audio. Use the same sample rate for voice sessions. */
+export const AVATAR_SAMPLE_RATE = 24000;
+
+export type VoiceSettings = { SANTA_VOICE_ID?: string; MRS_VOICE_ID?: string; COMET_VOICE_ID?: string };
+
+export function voiceId(env: VoiceSettings, character: CharacterId) {
+  const configured = character === "santa" ? env.SANTA_VOICE_ID : character === "mrs-claus" ? env.MRS_VOICE_ID : env.COMET_VOICE_ID;
+  if (!configured?.trim()) throw new Error("ElevenLabs voice is not configured");
+  return configured.trim();
 }
 
-function voiceId(env: TtsSecrets, character: CharacterId) {
-  const id = (character === "santa" ? env.SANTA_VOICE_ID : character === "mrs-claus" ? env.MRS_VOICE_ID : env.COMET_VOICE_ID)?.trim();
-  if (!id) throw new Error("Character voice is not configured");
-  return id;
-}
-
-export function characterTts(env: TtsSecrets, character: CharacterId) {
-  const provider = env.TTS_PROVIDER ?? "elevenlabs";
-  if (provider === "minimax") {
-    return new MiniMaxTTS({
-      model: modelChoice(env.TTS_MODEL, ["speech_2_6_turbo", "speech_2_8_turbo"] as const, "speech_2_6_turbo"),
-      voiceId: voiceId(env, character),
-    });
-  }
-  if (provider !== "elevenlabs") throw new Error("Unsupported TTS provider");
-  return elevenLabsTts(env, character);
-}
-export function elevenLabsTts(env: TtsSecrets, character: CharacterId) {
-  if (!env.ELEVENLABS_API_KEY?.trim()) throw new Error("ElevenLabs calling is not configured");
+export function elevenLabsTts(key: string, character: CharacterId, env: VoiceSettings) {
   return new ElevenLabsTTS({
-    key: env.ELEVENLABS_API_KEY,
-    modelId: env.TTS_MODEL?.trim() || "eleven_flash_v2_5",
+    key,
+    modelId: ELEVENLABS_MODEL,
     voiceId: voiceId(env, character),
     baseUrl: "wss://api.elevenlabs.io/v1",
-    sampleRate: 24000,
+    sampleRate: AVATAR_SAMPLE_RATE,
   });
 }

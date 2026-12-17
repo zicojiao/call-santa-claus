@@ -1,0 +1,955 @@
+{
+  "callCredits": {
+    "voice": "Agent vocal",
+    "avatar": "Avatar numérique"
+  },
+  "launch": {
+    "starting": "Ouverture de Call Santa Claus",
+    "poweredBy": "Propulsé par"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Un problème est survenu. Veuillez réessayer.",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "Navigation principale",
+    "aDirectLineToTheNorthPole": "Une ligne directe avec le pôle Nord",
+    "available": "disponibles",
+    "closeDialog": "Fermer la fenêtre",
+    "navCalls": "Appels",
+    "navMinutes": "Minutes",
+    "navSettings": "Réglages",
+    "skipToContent": "Aller au contenu",
+    "settingsNotStored": "Vos modifications fonctionnent pour cette visite, mais ce navigateur n’a pas pu enregistrer ni supprimer les réglages. Autorisez le stockage du site et réessayez.",
+    "tryAgain": "Réessayer",
+    "requestTimedOut": "Cela prend trop de temps. Vérifiez votre connexion et réessayez.",
+    "networkUnavailable": "Vous semblez hors ligne. Reconnectez-vous à Internet, puis réessayez.",
+    "close": "Fermer",
+    "websiteLanguage": "Langue"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "Appel vers le pôle Nord…",
+    "connectedToTheNorthPole": "Connecté au pôle Nord",
+    "audioCouldNotStartPleaseEndThe": "Impossible de lire le son de l’appel. Vérifiez votre son, puis rappelez.",
+    "theConnectionWasLostPleaseTryAgain": "La ligne du pôle Nord a été coupée. Vous pouvez rappeler.",
+    "theNorthPoleConnectionHadAProblem": "La connexion avec le pôle Nord a rencontré un problème. Essayez un autre appel.",
+    "waitingForAMerryHello": "En attente de la réponse du pôle Nord…",
+    "yourCallHasEnded": "Votre appel est terminé.",
+    "theCallHasEnded": "L’appel est terminé.",
+    "thankYouForALittleChristmasMagic": "Merci pour ce petit moment de magie de Noël.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Autorisez l’accès au micro, puis réessayez.",
+    "weCouldntConnectThisCallCheckYour": "Impossible de connecter cet appel. Vérifiez votre micro et votre connexion, puis réessayez.",
+    "microphoneControlFailedPleaseEndTheCall": "Le contrôle du micro a échoué. Veuillez terminer l’appel.",
+    "liveVoice": "VOIX EN DIRECT",
+    "sayHelloTheyreListening": "Dites bonjour ! On vous écoute.",
+    "yourMicrophoneConnectsSecurely": "Votre micro se connecte de façon sécurisée.",
+    "unmuteMicrophone": "Réactiver le micro",
+    "muteMicrophone": "Couper le micro",
+    "endCall": "Raccrocher",
+    "yourMicrophoneIsMuted": "Votre micro est coupé.",
+    "aiVoiceConversation": "Conversation vocale avec une IA",
+    "connecting": "CONNEXION",
+    "playAudio": "Pas de son ? Lire l’audio",
+    "preparingMicrophone": "Préparation de votre micro…",
+    "microphoneDenied": "L’accès au micro est bloqué. Autorisez le micro dans les réglages du site de votre navigateur, puis réessayez.",
+    "microphoneMissing": "Aucun micro trouvé. Branchez un micro ou utilisez un appareil qui en possède un.",
+    "microphoneBusy": "Votre micro est occupé ou indisponible. Fermez les autres applications qui l’utilisent, puis réessayez.",
+    "browserUnsupported": "Les appels vocaux nécessitent un navigateur compatible avec accès au micro. Ouvrez ce site dans Safari, Chrome ou Edge.",
+    "connectionTimeout": "Impossible de joindre le pôle Nord. Veuillez rappeler.",
+    "permissionHelp": "Si votre navigateur le demande, choisissez Autoriser pour utiliser le micro. Vous pouvez annuler à tout moment.",
+    "thinking": "{{name}} réfléchit…",
+    "speaking": "{{name}} parle",
+    "listening": "{{name}} écoute",
+    "you": "Vous",
+    "timeLeft": "restantes pour cet appel",
+    "lastThirtySeconds": "Plus que 30 secondes environ. Le temps d’un dernier vœu de Noël !",
+    "callStopped": "APPEL ARRÊTÉ",
+    "ending": "Fin de votre appel…",
+    "backToFriends": "Fermer",
+    "cancelCall": "Annuler l’appel",
+    "interruptHint": "Parlez ou touchez Interrompre pour couper la réponse. Un casque aide à réduire l’écho.",
+    "captions": "Sous-titres de la conversation en direct",
+    "transcribing": "Écoute…",
+    "interrupted": "Interrompu",
+    "stopSpeaking": "Interrompre",
+    "interrupting": "Arrêt…",
+    "interruptFailed": "Cela n’a pas fonctionné. Réessayez ou parlez pour interrompre.",
+    "mute": "Couper",
+    "unmute": "Réactiver",
+    "muteRinging": "Couper la sonnerie",
+    "unmuteRinging": "Réactiver la sonnerie",
+    "audioBlocked": "Touchez pour entendre l’appel",
+    "noFirstAudio": "Nous n’avons pas entendu le pôle Nord. Veuillez rappeler.",
+    "noReply": "La ligne du pôle Nord est devenue silencieuse. Veuillez rappeler.",
+    "playbackTimedOut": "Le son est resté bloqué, nous avons donc arrêté l’appel. Vérifiez les réglages audio de votre navigateur avant de réessayer.",
+    "replyDelayed": "En attente de nouvelles du pôle Nord…",
+    "failureUsage": "Temps utilisé : {{time}}.",
+    "failurePending": "L’appel s’est arrêté sur cet appareil. L’utilisation est en cours de confirmation.",
+    "northPole": "Le pôle Nord",
+    "more": "Plus",
+    "captionsButton": "Sous-titres",
+    "reconnecting": "Reconnexion au pôle Nord…",
+    "microphoneDisconnected": "Votre micro s’est déconnecté. Rebranchez-le et réessayez.",
+    "callAgain": "Rappeler",
+    "speaking_santa": "Le {{name}} parle",
+    "thinking_santa": "Le {{name}} réfléchit…",
+    "listening_santa": "Le {{name}} écoute",
+    "speaking_mrs-claus": "La {{name}} parle",
+    "thinking_mrs-claus": "La {{name}} réfléchit…",
+    "listening_mrs-claus": "La {{name}} écoute"
+  },
+  "calls": {
+    "santaAndHisFriendsAreOnlyA": "Voyez un Père Noël animé par une IA pendant que vous parlez, jusqu’à 2 minutes. Votre caméra est désactivée par défaut. Pendant l’appel, vous pouvez activer un aperçu privé de vous-même ; vous seul le voyez.",
+    "findYourChristmasFriend": "Trouvez votre ami de Noël",
+    "meetYourChristmasFriends": "Parlez au Père Noël et à ses amis du pôle Nord",
+    "readyToChat": "Prêt à discuter",
+    "aChristmasClassic": "UN CLASSIQUE DE NOËL",
+    "cozyConversations": "CONVERSATIONS DOUILLETTES",
+    "aLittleAdventure": "UNE PETITE AVENTURE",
+    "youreInOnTheMagic": "Facile à préparer ensemble",
+    "yourFavoriteCharactersReadyToChat": "Ajoutez un prénom ou un vœu de Noël si vous le souhaitez. C’est facultatif.",
+    "realConversationLittleWonders": "Une vraie conversation, de petites merveilles",
+    "aiVoiceCharactersWhoListenAndRespond": "Des personnages vocaux IA qui écoutent et répondent.",
+    "personalizeYourCalls": "Personnalisez vos appels",
+    "yourMicrophoneIsNeededNoCameraIs": "Installez votre enfant confortablement et gardez l’appareil assez près pour l’entendre. Les appels utilisent votre micro. Un aperçu facultatif de votre caméra n’est disponible que pendant les appels vidéo et reste sur votre appareil.",
+    "characterArtworkIsAnIllustrationThisIs": "Une conversation en direct avec un personnage IA et un portrait illustré. Ce n’est pas un appel vidéo.",
+    "startOurCall": "Lancer l’appel",
+    "aCallIsAlreadyActiveItWill": "Un appel est déjà en cours. Il se libérera peu après la déconnexion.",
+    "viewYourMinutes": "Voir vos minutes",
+    "callCharacter": "Appeler {{name}}",
+    "callingCharacter": "Appel en cours : {{name}}",
+    "helloCharacter": "Appeler {{name}}",
+    "personalizedFor": "Pour {{names}}.",
+    "heroTitle": "Appelez le Père Noël<lineBreak/><emphasis>et partagez la magie de Noël.</emphasis>",
+    "northPoleSeal": "DEPUIS LE<lineBreak/><bold>PÔLE NORD</bold>",
+    "portraitButton": "{{label}} — Appeler {{name}}",
+    "callAllowance": "Jusqu’à {{time}}",
+    "responseHint": "Laissez votre enfant répondre à son rythme. Une réponse courte suffit, et il peut interrompre.",
+    "headphoneHint": "Vérifiez le son et restez à proximité. En cas d’écho, baissez le volume du haut-parleur ou utilisez un casque.",
+    "checkingMinutes": "Vérification de vos minutes…",
+    "notEnoughMinutes": "Il vous faut au moins 15 secondes pour lancer un appel. Les minutes supplémentaires ne sont pas encore disponibles.",
+    "afterCallTitle": "Un petit moment avec {{name}}",
+    "afterCallThanks": "Un petit souvenir du pôle Nord à partager. Prenez un moment pour écouter ce que votre enfant en a pensé.",
+    "limitReached": "Le temps de cet appel est écoulé. Merci d’avoir partagé un peu de magie de Noël.",
+    "timeUsed": "temps d’appel utilisé",
+    "estimatedTime": "temps d’appel estimé",
+    "settlementPending": "Votre appel s’est arrêté sur cet appareil. Nous n’avons pas encore pu confirmer le solde final ; consultez Minutes après la reconnexion.",
+    "browserBalance": "Vos minutes restantes et vos appels récents sont dans l’onglet Minutes de ce navigateur.",
+    "tryVoiceCall": "Essayer l’appel vocal",
+    "callAgain": "Rappeler",
+    "heroCallSanta": "Appelez le Père Noël pour votre enfant",
+    "familyStepsLabel": "Préparer l’appel de votre enfant",
+    "familySteps": [
+      {
+        "title": "Personnalisez-le",
+        "body": "Ajoutez un prénom ou un vœu de Noël si vous le souhaitez. C’est facultatif."
+      },
+      {
+        "title": "Installez-vous",
+        "body": "Trouvez un endroit calme, vérifiez le son et autorisez le micro."
+      },
+      {
+        "title": "Laissez-le dire bonjour",
+        "body": "Restez à proximité pendant que votre enfant discute, rêve et interrompt."
+      }
+    ],
+    "santaFeature": "Une conversation douce, au rythme de votre enfant.",
+    "optionalPersonalization": "Ajouter un prénom ou un vœu (facultatif)",
+    "editPersonalization": "Modifier les détails facultatifs de l’appel",
+    "soundCheck": "Jouer un son test",
+    "soundPlaying": "Lecture du son…",
+    "soundCheckBefore": "Une vérification rapide du haut-parleur. Ni micro ni minutes nécessaires.",
+    "soundCheckAfter": "Vous avez entendu le son ? Tout est prêt. Sinon, vérifiez le volume ou la sortie audio.",
+    "soundCheckError": "Le son n’a pas pu être joué. Vérifiez le volume de l’appareil et réessayez.",
+    "connectedTimeOnly": "Les minutes commencent à la connexion.",
+    "preflightDisclosure": "Voix IA · Micro requis",
+    "noMinutesTitle": "Temps d’appel insuffisant",
+    "afterCallTitle_santa": "Un petit moment avec le {{name}}",
+    "afterCallTitle_mrs-claus": "Un petit moment avec la {{name}}",
+    "callsInEnglishNotice": "Pour l’instant, les appels se font en anglais.",
+    "signInRequired": "Connectez-vous pour appeler le Père Noël"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "Vos minutes sont prêtes. Profitez d’un peu plus de magie !",
+    "timeForALittleWonder": "MINUTES D’APPEL",
+    "moreMomentsMoreMagic": "Vos minutes d’appel",
+    "yourFamilysTimeWithTheNorthPole": "Consultez votre temps restant et vos appels précédents.",
+    "yourCallTime": "VOTRE TEMPS D’APPEL",
+    "minutesAvailable": "minutes disponibles",
+    "onlyConnectedCallTimeIsCounted": "Seul le temps d’appel connecté est décompté.",
+    "aLittleMoreTimeTogether": "Un peu plus de temps ensemble",
+    "noSubscriptionsJustMoments": "Pas d’abonnement. Juste des moments.",
+    "aFamilyFavorite": "LE PRÉFÉRÉ DES FAMILLES",
+    "minutes": "minutes",
+    "addMinutes": "Ajouter des minutes",
+    "comingSoon": "Bientôt disponible",
+    "oneTimePurchase": "Achat unique",
+    "minutePacksAreNotOnSaleYet": "Les packs de minutes ne sont pas encore en vente. Profitez de vos minutes de bienvenue offertes.",
+    "yourLittleMoments": "Historique des appels",
+    "yourFirstMemoryIsJustACall": "Votre premier souvenir n’est qu’à un appel.",
+    "freePreviewTitle": "10 minutes de bienvenue par navigateur",
+    "freePreviewBody": "Les minutes de bienvenue ne se renouvellent pas chaque jour. Les minutes supplémentaires ne sont pas encore en vente.",
+    "startAnotherCall": "Rencontrez vos amis de Noël"
+  },
+  "parents": {
+    "makeYourselfAtHome": "FAITES COMME CHEZ VOUS",
+    "yourCallSettings": "Rendez leur appel un peu plus personnel",
+    "chooseALanguageOrAddOptionalDetails": "Préparez une petite surprise de Noël. Ajoutez seulement ce que vous voulez que le personnage sache.",
+    "loadingSettings": "Chargement des réglages…",
+    "yourFamilyDetailsAndCallHistoryHave": "Les informations de votre famille et l’historique des appels ont été effacés.",
+    "pleaseCheckEachNameAndAge3": "Vérifiez chaque prénom et âge (3–17).",
+    "savedTheNorthPoleIsReadyFor": "Enregistré. Le pôle Nord est prêt pour votre famille.",
+    "personalizeYourCalls": "Personnalisez vos appels",
+    "optionalAddUpToFourProfilesOr": "Facultatif. Un prénom et un petit détail peuvent aider à lancer la conversation. Vous pouvez aussi appeler sans rien ajouter.",
+    "youCanCallWithoutAddingAProfile": "Vous pouvez appeler sans ajouter de profil.",
+    "firstName": "Prénom",
+    "whatDoTheyGoBy": "Comment l’appelle-t-on ?",
+    "age": "Âge",
+    "aChristmasWish": "Un vœu de Noël",
+    "optional": "Facultatif",
+    "aToyTrainASnowyAdventure": "Un train miniature, une aventure dans la neige…",
+    "somethingToCelebrate": "Quelque chose à fêter",
+    "theyHelpedTheirLittleSisterThisWeek": "A aidé sa petite sœur cette semaine.",
+    "addAChild": "Ajouter un enfant",
+    "makeYourselvesAtHome": "Faites comme chez vous",
+    "conversationLanguage": "Langue de la conversation",
+    "callProcessingServices": "Les appels utilisent Agora, Deepgram, OpenAI et ElevenLabs. Ne partagez que des informations que vous acceptez d’inclure dans une conversation.",
+    "saveSettings": "Enregistrer les réglages",
+    "youreInControl": "C’est vous qui décidez.",
+    "theseAreAiStoryCharactersTheyCan": "Ce sont des personnages de conte animés par une IA. Ils peuvent se tromper. Raccrochez quand vous voulez.",
+    "noCameraRequired": "Aucune caméra nécessaire.",
+    "noRecordingsSavedByThisApp": "Aucun enregistrement conservé par cette application.",
+    "namesAndWishesStayInThisBrowser": "Les prénoms et vœux restent dans ce navigateur jusqu’au lancement d’un appel.",
+    "callDurationAndMinuteBalanceAreSaved": "La durée des appels et le solde de minutes sont enregistrés sur le serveur.",
+    "aNoteAboutYourMinutes": "Une note sur vos minutes",
+    "yourBalanceBelongsToThisBrowserClearing": "Votre solde appartient à ce navigateur. Il n’est pas transféré si vous effacez les cookies ou changez d’appareil. Les achats sont actuellement indisponibles.",
+    "clearFamilyData": "Effacer les données de la famille",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "Cela supprime les profils de la famille, l’historique des appels et les minutes restantes du compte de ce navigateur.",
+    "keepMyData": "Garder mes données",
+    "yesClearIt": "Oui, effacer",
+    "childNumber": "Enfant {{number}}",
+    "removeChild": "Retirer l’enfant {{number}}",
+    "settingsTitle": "Réglages d’appel",
+    "settingsIntro": "Quelques détails pour un bonjour plus personnel.",
+    "childrenTitle": "Enfants",
+    "childrenHint": "Facultatif. Ajoutez jusqu’à quatre enfants.",
+    "installApp": "Ajouter à l’écran d’accueil",
+    "nameExample": "Prénom",
+    "wishExample": "Un train miniature",
+    "deedExample": "A aidé un ami",
+    "optionalAge": "Âge (facultatif, 3–17)",
+    "unsaved": "Modifications non enregistrées",
+    "saved": "Toutes les modifications sont enregistrées",
+    "privacyAndData": "Confidentialité et données",
+    "localDetails": "Les détails sont enregistrés dans ce navigateur et partagés avec nos services d’IA uniquement lors d’un appel.",
+    "browserBalance": "Les minutes restent dans ce navigateur. Cette application n’enregistre pas les appels.",
+    "leaveTitle": "Quitter sans enregistrer ?",
+    "leaveHint": "Vos modifications n’ont pas été enregistrées.",
+    "keepEditing": "Continuer à modifier",
+    "discardChanges": "Abandonner les modifications"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — Un peu de magie de Noël",
+    "makeALittleChristmasMagicPersonalizedConversations": "Offrez à votre enfant un peu de magie de Noël avec un appel vocal en direct avec un Père Noël IA. Personnalisation facultative, réponses naturelles et aucune caméra nécessaire.",
+    "thisPathIsALittleSnowy": "Ce chemin est un peu enneigé.",
+    "backToTheNorthPole": "Retour au pôle Nord",
+    "shareAlt": "Le Père Noël sourit dans un cercle doré au-dessus d’un village enneigé.",
+    "operatingSystem": "Navigateur web",
+    "browserRequirements": "Nécessite JavaScript, un accès à Internet et l’autorisation du micro pour les appels"
+  },
+  "characters": {
+    "santa": {
+      "name": "Père Noël",
+      "short": "Père Noël",
+      "tag": "Un moment rien que pour votre enfant",
+      "description": "Un « oh oh oh » bien connu, des vœux de Noël et de la place pour l’imagination de votre enfant.",
+      "greeting": "Un chaleureux bonjour du Père Noël, prêt quand votre enfant l’est."
+    },
+    "mrsClaus": {
+      "name": "Mère Noël",
+      "short": "Mère Noël",
+      "tag": "Un accueil chaleureux au pôle Nord",
+      "description": "Des histoires douillettes, des secrets de biscuits et un peu de gentillesse.",
+      "greeting": "Entre, mon trésor. Il y a toujours de la place pour une autre histoire."
+    },
+    "comet": {
+      "name": "Comète",
+      "short": "Comète",
+      "tag": "Votre nouvel ami renne",
+      "description": "Des aventures en traîneau et des fous rires avec l’équipe du pôle Nord.",
+      "greeting": "Prêt pour une petite aventure de renne ?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "Un petit bonjour",
+      "caption": "Un joli moment de Noël."
+    },
+    "moments": {
+      "title": "Plus de choses à se dire",
+      "caption": "Quelques vœux. Quelques sourires de plus."
+    },
+    "magic": {
+      "title": "Que la magie continue",
+      "caption": "Plus de temps au pôle Nord pour la famille."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Veuillez utiliser ce site pour effectuer vos demandes.",
+    "minutePurchasesAreNotAvailableYetYour": "L’achat de minutes n’est pas encore disponible. Vos minutes de bienvenue sont prêtes.",
+    "chooseAValidMinutePack": "Choisissez un pack de minutes valide.",
+    "checkoutIsTemporarilyUnavailable": "Le paiement est temporairement indisponible.",
+    "purchasesAreUnavailable": "Les achats sont indisponibles.",
+    "invalidReceipt": "Reçu non valide.",
+    "paymentHasNotBeenVerifiedPleaseTry": "Le paiement n’a pas été vérifié. Réessayez dans un instant.",
+    "notFound": "Introuvable",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "Le service est temporairement indisponible. Veuillez réessayer.",
+    "todaysCallLimitHasBeenReachedPlease": "Vous avez utilisé les 12 appels du jour dans ce navigateur. Vos minutes restantes seront toujours là après la réinitialisation de la limite.",
+    "aCallIsAlreadyOpenEndIt": "Un appel est déjà ouvert. Terminez-le avant d’en lancer un autre.",
+    "youNeedMoreCallMinutes": "Il vous faut plus de minutes d’appel.",
+    "callDoesNotMatchThisBrowser": "Cet appel ne correspond pas à ce navigateur.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Vérifiez les informations de la famille et réessayez.",
+    "theNorthPoleCouldNotConnectPlease": "Le pôle Nord n’a pas pu se connecter. Veuillez réessayer. Aucune minute n’est utilisée avant la connexion de l’appel.",
+    "networkCallLimit": "Ce réseau partagé a atteint sa limite quotidienne d’appels. Vos minutes restantes sont conservées ; réessayez après l’heure de réinitialisation.",
+    "videoUnavailable": "L’image du Père Noël n’arrive pas. Réessayer",
+    "videoCapacityUnavailable": "La ligne vidéo du Père Noël est saturée pour le moment."
+  },
+  "footer": {
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "contact": "Contact",
+    "navigation": "Liens utiles",
+    "how": "Comment ça marche"
+  },
+  "legal": {
+    "updated": "Dernière mise à jour : {{date}}",
+    "contactTitle": "Contact",
+    "contactText": "Questions ou demandes concernant les données :",
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Comment Call Santa Claus traite l’audio des appels, les informations facultatives sur les enfants, le stockage du navigateur, les statistiques et la suppression des données.",
+      "intro": "Comment nous traitons vos informations lorsque vous appelez le Père Noël.",
+      "sections": [
+        {
+          "title": "Les informations que vous partagez",
+          "body": "Les profils sont facultatifs. Les prénoms, âges, vœux et préférences d’appel restent dans ce navigateur jusqu’au lancement d’un appel ; les informations sélectionnées sont alors partagées avec nos services d’IA. Évitez de partager des adresses, des noms d’école ou d’autres informations sensibles."
+        },
+        {
+          "title": "Voix et vidéo",
+          "body": "Les appels envoient l’audio du micro et le texte de la conversation à des services de communication et d’IA. Les appels vidéo utilisent aussi un service d’avatar. Votre caméra est désactivée par défaut ; l’aperçu facultatif de vous-même reste sur votre appareil. Cette application n’enregistre ni les appels ni les transcriptions complètes. Les prestataires appliquent leurs propres règles de conservation. Terminer un appel arrête l’accès au micro et à la caméra."
+        },
+        {
+          "title": "Appels cadeaux et comptes d'expéditeur",
+          "body": "Pour envoyer un appel du Père Noël, connectez-vous avec Google ou un e-mail à usage unique envoyé par Resend. Nous gardons le compte et l’e-mail de l’expéditeur. Pour chaque cadeau, nous enregistrons ce qu’il a saisi : le prénom de l’enfant, son propre nom et son lien de parenté, le thème, le court message, l’occasion et la langue, ainsi que les limites et le statut. Toute personne qui a le lien voit le prénom de l’enfant et l’expéditeur dans l’aperçu du lien, et le message complet sur la page du cadeau. Ces informations sont supprimées à l’expiration du lien (30 jours après sa création) ou dès que l’expéditeur supprime le cadeau ; supprimer le compte supprime tous ses cadeaux. Nos prestataires de voix et d’IA traitent ces informations pour que le Père Noël dise le message pendant l’appel. Connectez-vous pour appeler le Père Noël ou répondre à son appel. L’expéditeur voit si le cadeau a été ouvert, si le message a été écouté ou si un appel a eu lieu, jamais la conversation de l’enfant. Après votre connexion, vous recevrez un seul e-mail de bienvenue."
+        },
+        {
+          "title": "Stockage et sécurité",
+          "body": "Un cookie de session, valable jusqu’à un an, relie ce navigateur à vos minutes et à votre historique. Si vous choisissez une langue pour le site, un cookie de préférence la mémorise jusqu’à un an. Nous conservons votre solde, jusqu’à 50 appels récents et les informations de la session active. Les services d’hébergement et de traitement reçoivent les données techniques nécessaires au fonctionnement ; une valeur dérivée de l’adresse IP aide à prévenir les abus."
+        },
+        {
+          "title": "Vos choix",
+          "body": "Dans Confidentialité et données, vous pouvez effacer les profils familiaux, l’historique des appels et les minutes restantes, ou supprimer votre compte et vos cadeaux. Les enregistrements de sécurité nécessaires et tous les identifiants de paiement sont conservés séparément. Le stockage du navigateur peut également être effacé, mais les minutes ne sont pas transférées entre les navigateurs. Les rapports analytiques sont distincts et ne sont pas effacés par la suppression des données familiales. Nous mettons à jour cette politique à mesure que le service change."
+        },
+        {
+          "title": "Diagnostic des appels",
+          "body": "Pour surveiller le service et résoudre les incidents, nous transmettons les étapes de l’appel, des catégories de provenance et le pays ou la région approximatifs à un canal Feishu à accès restreint. Si vous êtes connecté, les notifications peuvent inclure votre nom de compte, votre identifiant sur le site et votre adresse e-mail vérifiée. Pour les visiteurs, elles peuvent afficher une référence de visite temporaire. L’identité, la provenance et la localisation sont omises si Do Not Track ou Global Privacy Control est activé. Les notifications ne contiennent ni audio, ni transcription, ni informations du profil de l’enfant. Ces mêmes informations de compte peuvent figurer dans les notifications de clic sur les liens Agora Recipes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Conditions d’utilisation",
+      "description": "Conditions de Call Santa Claus : conversations avec une IA, usage raisonnable, minutes d’appel, disponibilité du service et confidentialité.",
+      "intro": "En utilisant Call Santa Claus, vous acceptez ces conditions.",
+      "sections": [
+        {
+          "title": "L’expérience",
+          "body": "Le Père Noël et les autres personnages sont des IA, pas de vraies personnes. Les réponses peuvent être inexactes ou inadaptées et ne constituent ni un conseil professionnel, ni une aide d’urgence, ni une promesse de cadeau. Vous pouvez mettre fin à un appel à tout moment."
+        },
+        {
+          "title": "Usage raisonnable",
+          "body": "Utilisez le service légalement. Ne contournez pas les limites, n'utilisez pas à mauvais escient les informations d'identification, n'interrompez pas les appels et ne partagez pas de contenu sans autorisation. Envoyez des appels cadeaux uniquement aux enfants dont les adultes les accueilleront, et gardez les messages gentils : pas de farce, d'insultes ou d'informations personnelles. Évitez les informations privées ou sensibles sur vous-même ou sur autrui."
+        },
+        {
+          "title": "Minutes et disponibilité",
+          "body": "Seul le temps connecté consomme vos minutes. Des limites d’appels et d’utilisation s’appliquent. Les minutes restent dans ce navigateur et ne sont pas transférées si vous effacez les cookies ou changez d’appareil. Les packs de minutes ne sont pas en vente actuellement. Les appels nécessitent l’autorisation du micro et un accès à Internet ; le réseau, la capacité du service ou la maintenance peuvent les interrompre."
+        },
+        {
+          "title": "Confidentialité et modifications",
+          "body": "Notre Politique de confidentialité explique le traitement des données. Les sites liés ont leurs propres politiques. Nous pouvons modifier les fonctionnalités ou ces conditions ; la date ci-dessus indique la dernière mise à jour. Cessez d’utiliser le service si vous n’êtes pas d’accord."
+        }
+      ]
+    }
+  },
+  "publicContent": {
+    "eyebrow": "UN PEU DE SAVOIR-FAIRE DU PÔLE NORD",
+    "title": "Comment appeler le Père Noël en ligne",
+    "intro": "Voyez un Père Noël animé par une IA pendant que vous parlez, jusqu’à 2 minutes. Votre caméra est désactivée par défaut. Pendant l’appel, vous pouvez activer un aperçu privé de vous-même ; vous seul le voyez.",
+    "howTitle": "Lancer un appel avec le Père Noël en trois étapes",
+    "steps": [
+      {
+        "title": "Préparez une petite surprise",
+        "body": "Connectez-vous pour appeler le Père Noël ou répondre à son appel. Ajoutez un prénom ou un vœu de Noël si vous le souhaitez. C’est facultatif."
+      },
+      {
+        "title": "Vérifiez le son ensemble",
+        "body": "Trouvez un endroit calme et jouez le son test avant d’appeler. Autorisez le micro quand on vous le demande. La caméra est désactivée par défaut ; l’aperçu facultatif de vous-même reste sur votre appareil."
+      },
+      {
+        "title": "Laissez votre enfant dire bonjour",
+        "body": "Restez à proximité pendant que votre enfant parle. Les réponses courtes sont les bienvenues, et il peut interrompre. Vous pouvez couper le micro ou raccrocher à tout moment."
+      }
+    ],
+    "faqTitle": "FAQ sur l’appel au Père Noël",
+    "faq": [
+      {
+        "question": "Mon enfant peut-il parler au Père Noël en temps réel ?",
+        "answer": "C’est une conversation en direct avec un personnage joué par une IA, pas avec une personne ni avec le vrai Père Noël. Les personnages écoutent et répondent avec une voix générée et peuvent se tromper."
+      },
+      {
+        "question": "Puis-je appeler le Père Noël gratuitement ?",
+        "answer": "Votre navigateur reçoit 10 minutes de bienvenue gratuites lors de sa première utilisation du service, sous réserve des limites d’utilisation. Revenir sur la page ne recharge pas votre solde. Aucun pack de minutes supplémentaire n’est en vente actuellement."
+      },
+      {
+        "question": "Faut-il le numéro de téléphone du Père Noël ?",
+        "answer": "Non. Lancez ici un appel avec le Père Noël dans votre navigateur, avec votre micro et votre connexion Internet. Ce site ne fournit pas de numéro de téléphone et ne passe pas d’appels téléphoniques classiques. Les frais habituels de votre fournisseur d’accès peuvent s’appliquer."
+      },
+      {
+        "question": "Est-ce un appel vidéo ou FaceTime avec le Père Noël ?",
+        "answer": "Voyez un Père Noël animé par une IA pendant que vous parlez, jusqu’à 2 minutes. Votre caméra est désactivée par défaut. Pendant l’appel, vous pouvez activer un aperçu privé de vous-même ; vous seul le voyez."
+      },
+      {
+        "question": "Puis-je appeler le Père Noël en ligne sans télécharger d’application ?",
+        "answer": "Oui. Ouvrez le lien cadeau du Père Noël dans un navigateur compatible, connectez-vous et autorisez l’accès au microphone en répondant. Une connexion Internet est nécessaire. L’installation de l’application est facultative."
+      },
+      {
+        "question": "Le Père Noël peut-il appeler mon enfant ?",
+        "answer": "Oui, avec un lien cadeau. Remplissez le formulaire sur la page d'accueil, connectez-vous et envoyez le lien. Lorsque l'adulte de l'enfant l'ouvre, l'enfant voit un appel entrant du Père Noël, répond et entend un court message personnel. Ce site Web ne passe pas d'appels téléphoniques ni ne planifie d'appels."
+      },
+      {
+        "question": "Comment envoyer un appel du Père Noël à un enfant ?",
+        "answer": "Entrez le prénom de l'enfant, le nom et la relation de l'expéditeur, une chose que le Père Noël doit mentionner et l'occasion. Connectez-vous avec Google ou un lien envoyé par e-mail, puis partagez le lien avec l'adulte de l'enfant. Chaque cadeau comprend un court message personnel du Père Noël et 3 minutes de chat en direct que partagent tous ceux qui ouvrent le lien. Votre premier lien cadeau est gratuit. Pour que davantage d’enfants reçoivent un message du Père Noël, aidez-nous à faire connaître l’initiative en partageant sur les réseaux sociaux le message que vous avez reçu. Si votre enfant a envie d’apparaître à l’écran, nous aimerions voir sa réaction au moment où il découvre le message. Faites apparaître le hashtag #agora dans la vidéo elle-même. Envoyez-nous le lien de votre publication. Pour chaque nouvelle publication validée, vous pourrez créer 3 liens cadeaux supplémentaires."
+      },
+      {
+        "question": "Que voit l'enfant lorsqu'il ouvre un lien cadeau ?",
+        "answer": "Connectez-vous pour appeler le Père Noël ou répondre à son appel. Un appel entrant du Père Noël. Après avoir répondu, le Père Noël prononce son nom, mentionne qui a envoyé l'appel et partage un court message. L'enfant peut alors parler avec un Père Noël IA dans la langue du cadeau lorsque la voix est disponible. L’expéditeur voit si le cadeau a été ouvert, si le message a été écouté ou si un appel a eu lieu, jamais la conversation de l’enfant."
+      },
+      {
+        "question": "Combien de temps dure un appel avec le Père Noël ?",
+        "answer": "Voyez un Père Noël animé par une IA pendant que vous parlez, jusqu’à 2 minutes. Votre caméra est désactivée par défaut. Pendant l’appel, vous pouvez activer un aperçu privé de vous-même ; vous seul le voyez. Les minutes commencent à la connexion."
+      },
+      {
+        "question": "Puis-je personnaliser un appel avec le Père Noël ?",
+        "answer": "Oui. Des prénoms, âges, vœux et bonnes actions facultatifs peuvent personnaliser la conversation. Vous pouvez aussi appeler sans rien ajouter. Évitez de partager des informations sensibles."
+      },
+      {
+        "question": "Dans quelles langues puis-je parler au Père Noël ?",
+        "answer": "Pour l’instant, les appels se font en anglais."
+      },
+      {
+        "question": "Les appels avec le Père Noël sont-ils enregistrés ?",
+        "answer": "Cette application n’enregistre ni l’audio ni les transcriptions complètes dans votre compte. L’audio en direct et le texte de la conversation sont traités par des services de communication et d’IA. La Politique de confidentialité décrit le stockage du navigateur, les enregistrements d’appels et le traitement."
+      },
+      {
+        "question": "Pourquoi mon appel avec le Père Noël ne fonctionne-t-il pas ?",
+        "answer": "Vérifiez l’autorisation du micro, la sortie audio et votre connexion Internet. Le panneau de préparation affiche vos minutes disponibles et votre quota d’appels quotidien. Si un appel est déjà en cours, terminez-le avant de réessayer. Utilisez l’action proposée dans le message d’erreur ; une limite quotidienne peut nécessiter d’attendre l’heure de réinitialisation indiquée."
+      },
+      {
+        "question": "Puis-je utiliser mes minutes sur un autre appareil ou hors ligne ?",
+        "answer": "Les appels vocaux nécessitent une connexion Internet. L’application installée peut afficher une page d’aide hors ligne, mais ne peut pas passer d’appels hors ligne. Le solde de minutes appartient à la session de ce navigateur et n’est pas transféré automatiquement entre appareils."
+      }
+    ],
+    "helpTitle": "Aide pour votre appel avec le Père Noël",
+    "helpBody": "Si votre micro est bloqué, autorisez l’accès dans les réglages du site de votre navigateur et réessayez. Vérifiez votre connexion Internet, fermez tout appel en double et utilisez un casque en cas d’écho.",
+    "contact": "Nous contacter",
+    "learnMore": "Comment ça marche et FAQ",
+    "shortFaq": "Questions sur l’appel au Père Noël",
+    "allQuestions": "Lire le guide d’appel au Père Noël et toutes les questions",
+    "backToCalls": "Appeler le Père Noël en ligne"
+  },
+  "offline": {
+    "title": "Le pôle Nord est un peu hors de portée.",
+    "description": "Vous semblez hors ligne. Connectez-vous à Internet pour lancer un appel vocal ou recharger le site.",
+    "privacy": "Vos appels, les informations de profil et le solde de minutes ne sont pas stockés dans le cache hors ligne.",
+    "retry": "Réessayer",
+    "pageTitle": "Hors ligne — Call Santa Claus",
+    "home": "Retour au pôle Nord",
+    "online": "Votre appareil est de nouveau en ligne. Réessayez quand vous êtes prêt."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "OPEN SOURCE",
+    "title": "Open source sur Agora Recipes",
+    "body": "Envie de créer le vôtre ? Découvrez des exemples open source et des guides pas à pas sur Agora Recipes pour créer et déployer un jouet vocal de Noël pour vos amis et vos enfants.",
+    "cta": "Créez le vôtre",
+    "newTab": "S’ouvre dans un nouvel onglet.",
+    "headerLabel": "Open source sur <brand/> Recipes",
+    "capacityBody": "Ce projet est open source. Créez votre propre application d’appel au Père Noël sur Agora Recipes.",
+    "capacityCta": "Agora Recipes"
+  },
+  "season": {
+    "signoff": "Avec amour, depuis le pôle Nord."
+  },
+  "feedback": {
+    "notifications": "Notifications",
+    "dismiss": "Fermer la notification",
+    "offlineTitle": "Vous êtes hors ligne",
+    "offlineBody": "Les appels nécessitent une connexion Internet. Reconnectez-vous, puis réessayez.",
+    "onlineTitle": "Vous êtes de nouveau en ligne",
+    "onlineBody": "Votre connexion est rétablie. Vous pouvez réessayer votre appel.",
+    "actionFailed": "Cela n’a pas fonctionné",
+    "checkDetails": "Vérifiez vos informations",
+    "settingsSaved": "Réglages enregistrés",
+    "dataCleared": "Vos données ont été effacées",
+    "accountFailed": "Impossible de charger votre solde d’appels",
+    "progressNotSaved": "La progression n’a pas été enregistrée",
+    "dailyLimitTitle": "Les appels du jour sont épuisés",
+    "resetsAt": "De nouveau disponible : {{time}}.",
+    "callsRemaining_one": "Quota quotidien : {{count}} appel restant. Des minutes disponibles sont aussi nécessaires.",
+    "callsRemaining_other": "Quota quotidien : {{count}} appels restants. Des minutes disponibles sont aussi nécessaires.",
+    "networkRemaining_one": "Quota du réseau partagé : {{count}} appel restant aujourd’hui. Des minutes disponibles sont aussi nécessaires.",
+    "networkRemaining_other": "Quota du réseau partagé : {{count}} appels restants aujourd’hui. Des minutes disponibles sont aussi nécessaires.",
+    "callFailed": "Votre appel n’a pas pu continuer",
+    "tryAgainHint": "Vous pouvez réessayer après avoir vérifié votre connexion.",
+    "noRetryHint": "Consultez Minutes pour voir votre temps d’appel restant.",
+    "audioNeedsTap": "Touchez pour entendre votre personnage",
+    "audioNeedsTapBody": "Votre navigateur a mis la lecture audio en pause. Utilisez le bouton de lecture audio dans l’appel.",
+    "interruptFailed": "Impossible d’arrêter la réponse",
+    "micFailed": "Impossible de modifier votre micro",
+    "settlementPending": "Vos minutes sont encore en cours de mise à jour",
+    "checkingAvailability": "Vérification de la disponibilité des appels…",
+    "preparingCall": "Préparation de votre appel…",
+    "callDownloadFailed": "Impossible de préparer votre appel. Vérifiez votre connexion et rechargez la page.",
+    "reloadPage": "Recharger la page",
+    "dailyPolicy": "Jusqu’à 12 appels connectés par navigateur et par jour. Une limite par réseau partagé s’applique aussi. Les connexions échouées ne comptent pas comme un appel.",
+    "videoCapacityTitle": "La ligne vidéo du Père Noël est saturée"
+  },
+  "preparation": {
+    "personalize": "Ajouter un prénom ou un vœu (facultatif)",
+    "scope": "Choisissez qui participe, ou ajoutez un prénom et un vœu. Ces changements ne valent que pour cet appel ; vos réglages enregistrés restent inchangés.",
+    "who": "Qui participe à cet appel ?",
+    "nameHint": "Ajoutez un prénom, ou retirez cette personne pour appeler sans ses informations.",
+    "selected_zero": "Aucun prénom sélectionné — vous pouvez appeler tel quel.",
+    "selected_one": "{{count}} personne sélectionnée pour cet appel.",
+    "selected_many": "{{count}} personnes sélectionnées pour cet appel.",
+    "selected_other": "{{count}} personnes sélectionnées pour cet appel.",
+    "tips": "Conseils pour l’appel"
+  },
+  "video": {
+    "choose": "Type d’appel",
+    "voiceShort": "Voix",
+    "videoShort": "Vidéo",
+    "voice": "Appel vocal",
+    "video": "Appel vidéo",
+    "start": "Lancer l’appel vidéo",
+    "disclosure": "Père Noël IA · vidéo animée en direct",
+    "explanation": "Voyez un Père Noël animé par une IA pendant que vous parlez, jusqu’à 2 minutes. Votre caméra est désactivée par défaut. Pendant l’appel, vous pouvez activer un aperçu privé de vous-même ; vous seul le voyez.",
+    "pictureUnavailable": "L’image du Père Noël n’arrive pas.",
+    "unavailable": "L’image du Père Noël n’arrive pas. Réessayer",
+    "localPreview": "Votre aperçu caméra privé",
+    "cameraOn": "Caméra activée",
+    "cameraOff": "Caméra désactivée",
+    "cameraWaiting": "Ouverture…",
+    "onlyYou": "Uniquement sur votre appareil",
+    "cameraError": "Caméra indisponible. Autorisez l’accès à la caméra dans votre navigateur pour réessayer. Vous pouvez continuer à parler.",
+    "focusSanta": "Centrer sur le Père Noël",
+    "fullScene": "Afficher toute la scène",
+    "preflightDisclosure": "Vidéo IA · Micro requis · Caméra désactivée par défaut"
+  },
+  "pwa": {
+    "title": "Un peu plus près du pôle Nord",
+    "description": "Ajoutez Call Santa à votre écran d’accueil. Ouvrez-le d’un geste et profitez d’une fenêtre d’application complète.",
+    "install": "Ajouter à l’écran d’accueil",
+    "installedTitle": "Votre application du pôle Nord est prête",
+    "installedDescription": "Ouvrez Call Santa depuis votre écran d’accueil. Les appels nécessitent une connexion Internet.",
+    "close": "Fermer le guide d’installation",
+    "done": "Compris",
+    "offline": "Vous êtes hors ligne. Les appels nécessitent une connexion Internet.",
+    "updateTitle": "Une nouvelle version de Call Santa est prête.",
+    "updateAfterCall": "L’application se mettra à jour après votre appel.",
+    "updateAfterSave": "L’application se mettra à jour après l’enregistrement de vos modifications.",
+    "browserNote": "Si vous ne voyez pas d’option d’installation, ouvrez ce site dans Safari sur iPhone ou dans Chrome sur Android. L’installation est facultative ; vous pouvez continuer à utiliser le site.",
+    "balanceNote": "Les appels nécessitent toujours Internet. L’installation n’ajoute pas de minutes. Certains navigateurs séparent le solde et les réglages de l’application installée de ceux du site.",
+    "steps": {
+      "ios": [
+        "Ouvrez le menu Partager du navigateur.",
+        "Choisissez Sur l’écran d’accueil. Activez Ouvrir en tant qu’app web si l’option apparaît.",
+        "Touchez Ajouter, puis ouvrez Call Santa depuis votre écran d’accueil."
+      ],
+      "android": [
+        "Ouvrez le menu de votre navigateur.",
+        "Choisissez Installer l’application ou Ajouter à l’écran d’accueil, puis suivez les instructions.",
+        "Ouvrez Call Santa depuis votre écran d’accueil."
+      ],
+      "desktop": [
+        "Cherchez Installer dans la barre d’adresse ou le menu du navigateur.",
+        "Choisissez Installer et suivez les instructions du navigateur.",
+        "Ouvrez Call Santa depuis vos applications. Si votre navigateur ne propose pas d’installation, continuez à utiliser ce site."
+      ]
+    },
+    "later": "Plus tard",
+    "installUnavailable": "Votre navigateur n’a pas pu ouvrir l’installation. Vous pouvez suivre les étapes ci-dessous."
+  },
+  "seo": {
+    "home": {
+      "title": "Appelez le Père Noël gratuitement en vidéo · Offrir un appel du Père Noël",
+      "description": "Partagez-le avec le grand de l'enfant par message ou WhatsApp. L'enfant répond, entend le Père Noël prononcer son nom, puis peut discuter en direct.",
+      "shareTitle": "Offrez un appel vidéo du Père Noël",
+      "shareImageTitle": "Un appel vidéo du Père Noël",
+      "shareImageCta": "Offrir un appel",
+      "shareDescription": "Partagez un lien cadeau. Le Père Noël appelle votre enfant par son prénom, lui dit qui a préparé la surprise et discute avec lui en direct."
+    },
+    "how": {
+      "title": "Comment appeler le Père Noël en ligne — Guide et FAQ",
+      "description": "Voyez un Père Noël animé par une IA pendant que vous parlez, jusqu’à 2 minutes. Votre caméra est désactivée par défaut. Pendant l’appel, vous pouvez activer un aperçu privé de vous-même ; vous seul le voyez."
+    },
+    "minutes": {
+      "title": "Vos minutes d’appel — Call Santa Claus",
+      "description": "Consultez le temps d’appel restant sur ce navigateur et vos conversations de Noël récentes. L’achat de minutes n’est pas encore disponible."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité — Call Santa Claus",
+      "description": "Comment Call Santa Claus gère l’audio des appels, les infos facultatives sur l’enfant, le stockage local, les statistiques et la suppression des données."
+    },
+    "terms": {
+      "title": "Conditions d’utilisation — Call Santa Claus",
+      "description": "Conditions de Call Santa Claus : conversations avec l’IA, usage raisonnable, minutes d’appel, disponibilité du service et confidentialité."
+    },
+    "gift": {
+      "path": "/gift",
+      "title": "Un appel du Père Noël attend — Appelez le Père Noël",
+      "description": "Quelqu'un a préparé un appel du Père Noël. Ouvrez-le lorsque l'enfant est prêt à entendre le Père Noël lui dire bonjour.",
+      "index": false
+    }
+  },
+  "gift": {
+    "review": {
+      "choice": "Collez le lien de votre publication publique sur Facebook, Instagram, YouTube, TikTok ou un autre réseau social.",
+      "morePlatforms": "Autres exemples de plateformes",
+      "url": "Lien de la publication",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours…",
+      "pending": "Votre publication est en cours de vérification",
+      "sent": "Nous vous enverrons le résultat à l’adresse e-mail de votre compte.",
+      "invalid": "Saisissez un lien HTTPS valide vers votre publication.",
+      "title": "Votre premier lien cadeau est gratuit.",
+      "reward": "Envoyez-nous le lien de votre publication. Pour chaque nouvelle publication validée, vous pourrez créer 3 liens cadeaux supplémentaires.",
+      "instructions": "Pour que davantage d’enfants reçoivent un message du Père Noël, aidez-nous à faire connaître l’initiative en partageant sur les réseaux sociaux le message que vous avez reçu. Si votre enfant a envie d’apparaître à l’écran, nous aimerions voir sa réaction au moment où il découvre le message. Faites apparaître le hashtag #agora dans la vidéo elle-même."
+    },
+    "home": {
+      "title": "Offrez à votre enfant<lineBreak/><emphasis>un appel vidéo gratuit du Père Noël.</emphasis>",
+      "mobileIntro": "Le Père Noël salue votre enfant par son prénom.",
+      "body": "Partagez-le avec le grand de l'enfant par message ou WhatsApp. L'enfant répond, entend le Père Noël prononcer son nom, puis peut discuter en direct.",
+      "callNow": "Appeler le Père Noël gratuitement",
+      "sendCta": "Offrir un appel du Père Noël",
+      "disclosure": "AI Santa · 10 minutes de bienvenue gratuites · Des limites s'appliquent",
+      "stepsLabel": "Comment fonctionne un appel du Père Noël",
+      "steps": [
+        {
+          "title": "Dis-le un peu au Père Noël",
+          "body": "Le prénom de l’enfant, de qui il vient et une chose à mentionner."
+        },
+        {
+          "title": "Envoyer le lien",
+          "body": "Partagez-le avec le grand de l'enfant par message ou WhatsApp."
+        },
+        {
+          "title": "Le Père Noël appelle",
+          "body": "L'enfant répond, entend le Père Noël prononcer son nom, puis peut discuter en direct."
+        }
+      ]
+    },
+    "form": {
+      "eyebrow": "UN CADEAU DU PÔLE NORD",
+      "title": "Offrir un appel du Père Noël",
+      "intro": "Le Père Noël prononce le nom de l'enfant, vous mentionne et ajoute un petit message. Vous recevez un lien à envoyer au grand de l’enfant.",
+      "name": "Prénom de l'enfant",
+      "namePlaceholder": "Lys",
+      "from": "Nom ou surnom de l'expéditeur",
+      "fromPlaceholder": "Grand-mère mai",
+      "topic": "Que voulez-vous lui faire dire ?",
+      "topics": {
+        "wish": "Leur souhait de Noël",
+        "proud": "Quelque chose qu'ils ont bien fait",
+        "cheer": "Quelques encouragements"
+      },
+      "detail": {
+        "wish": "Ce qu'ils souhaitent",
+        "proud": "Ce qu'ils ont fait",
+        "cheer": "Vos mots pour eux"
+      },
+      "detailPlaceholder": {
+        "wish": "un vélo rouge",
+        "proud": "aider à la maison",
+        "cheer": "Nous croyons en vous !"
+      },
+      "occasion": "Occasion",
+      "occasions": {
+        "christmas": "Noël",
+        "birthday": "Anniversaire",
+        "hello": "Juste pour dire bonjour"
+      },
+      "language": "Langue",
+      "languageHint": "Choisissez la langue du message d’accueil et de l’appel en direct du cadeau.",
+      "rules": "Le Père Noël lit ces mots à haute voix à un enfant, alors gardez-les gentils. Aucun lien, numéro de téléphone ou adresse.",
+      "preview": "Aperçu des paroles du Père Noël",
+      "previewNote": "Si l'audio n'est pas disponible, l'enfant peut lire ce message.",
+      "create": "Créer le lien",
+      "creating": "En conclusion…",
+      "signInTitle": "Connectez-vous pour envoyer votre cadeau",
+      "signInBody": "Le Père Noël a juste besoin de savoir qui envoie ce cadeau. C’est gratuit, et votre formulaire reste rempli.",
+      "signInGoogle": "Continuer avec Google",
+      "signInUnavailable": "La connexion n’est pas disponible pour le moment. Veuillez réessayer plus tard.",
+      "signingIn": "Ouverture de Google…",
+      "signedInAs": "Connecté sous le nom {{email}}",
+      "signOut": "Se déconnecter",
+      "freeAllowance": "Votre premier lien cadeau est gratuit.",
+      "allowance": "Liens cadeaux disponibles · {{remaining}}",
+      "cancel": "Pas maintenant",
+      "email": "Votre e-mail",
+      "emailSent": "Nous avons envoyé un lien de connexion à {{email}}. Il fonctionne une fois, pendant 15 minutes.",
+      "relation": "Relation avec l'enfant",
+      "relationPlaceholder": "Grand-mère",
+      "bengaliHint": "Le salut bengali est écrit. L’appel en direct facultatif est en anglais.",
+      "storageNeeded": "Autorisez le stockage dans le navigateur pour conserver le formulaire pendant la connexion.",
+      "stepFor": "Pour qui ?",
+      "stepFrom": "De la part de qui ?",
+      "stepMessage": "Que doit dire le Père Noël ?",
+      "relations": {
+        "grandma": "Mamie",
+        "grandpa": "Papi",
+        "mom": "Maman",
+        "dad": "Papa",
+        "aunt": "Tata",
+        "uncle": "Tonton",
+        "other": "Autre"
+      },
+      "relationCustom": "Lien, avec vos mots",
+      "more": "Plus d’options",
+      "previewTitle": "Le Père Noël dira",
+      "previewSample": "Prénoms d’exemple en attendant les vôtres.",
+      "submitNote": "Gratuit. Vous vous connecterez avant la création du lien ; le formulaire reste rempli.",
+      "emailPlaceholder": "vous@exemple.fr",
+      "emailSentTitle": "Consultez votre boîte mail",
+      "resendIn": "Renvoyer dans {{seconds}} s",
+      "resend": "Renvoyer le lien",
+      "changeEmail": "Utiliser une autre adresse",
+      "orEmail": "Ou continuez avec votre e-mail",
+      "emailSend": "Envoyer le lien",
+      "sending": "Envoi…",
+      "emailRequired": "Saisissez d’abord votre e-mail.",
+      "signInFinePrint": "Après votre connexion, vous recevrez un seul e-mail de bienvenue.",
+      "googleCancelled": "La connexion Google n’a pas abouti. Réessayez ou utilisez votre e-mail."
+    },
+    "ready": {
+      "title": "Votre lien cadeau est prêt",
+      "copy": "Copier le lien",
+      "copied": "Lien copié",
+      "linkLabel": "Lien cadeau",
+      "open": "Voir la vidéo du Père Noël",
+      "another": "En envoyer un autre",
+      "voiceLater": "La voix du Père Noël n’est pas disponible pour le moment, l’enfant verra donc le message écrit du Père Noël.",
+      "liveUnavailable": "Le chat en direct pour les cadeaux est complet pour aujourd'hui. L’enfant reçoit toujours le message du Père Noël.",
+      "sendTo": "Envoyez-le à l’adulte de {{name}}",
+      "previewCaption": "Ce qu’ils verront",
+      "shareNative": "Partager…",
+      "sendWith": "Envoyer avec",
+      "orChooseApp": "Ou choisissez une appli",
+      "moreApps": "Plus d’applis",
+      "fewerApps": "Moins d’applis",
+      "qrLabel": "QR code du lien du cadeau pour {{app}}",
+      "qrTitle": "Scannez avec {{app}}",
+      "qrBody": "Ouvrez {{app}}, scannez ce code, puis transférez la page dans une discussion.",
+      "copyMessage": "Copier le message et le lien",
+      "copiedFor": "Message et lien copiés. Collez-les dans {{app}}.",
+      "openApp": "Ouvrir {{app}}",
+      "message": "Message",
+      "editMessage": "Modifier",
+      "resetMessage": "Rétablir",
+      "messageHint": "Le lien est ajouté à la fin.",
+      "worksUntil": "Valable jusqu’au {{date}}",
+      "liveIncluded": "{{minutes}} min de discussion en direct incluses",
+      "stored": "Nous gardons les prénoms jusque-là. Vous pouvez les supprimer à tout moment."
+    },
+    "share": {
+      "sender": "{{relation}} {{name}}",
+      "message": "🎅 {{name}}, le Père Noël a un petit mot rien que pour toi ! Ouvre l’appel vidéo pour l’écouter. Bisous, {{sender}}",
+      "emailSubject": "Un petit mot du Père Noël pour {{name}}",
+      "emailTips": "Ouvre le lien, active le son et connecte-toi pour décrocher.",
+      "emailSignoff": "Avec tout mon amour,\n{{sender}}",
+      "ogTitle": "Un petit mot du Père Noël pour {{name}}",
+      "ogDescription": "Ouvre l’appel vidéo pour écouter son petit mot.",
+      "imageEyebrow": "Appel entrant",
+      "imageTitle": "{{recipient}}, le Père Noël t’appelle !",
+      "imageCta": "Décrocher",
+      "platforms": {
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "telegram": "Telegram",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "facebook": "Facebook",
+        "x": "X",
+        "threads": "Threads",
+        "bluesky": "Bluesky",
+        "reddit": "Reddit",
+        "pinterest": "Pinterest",
+        "linkedin": "LinkedIn",
+        "viber": "Viber",
+        "snapchat": "Snapchat",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "weibo": "Weibo",
+        "sms": "Messages",
+        "email": "E-mail"
+      }
+    },
+    "mine": {
+      "details": "Voir les détails",
+      "title": "Ton Père Noël appelle",
+      "empty": "Les cadeaux que vous envoyez apparaîtront ici.",
+      "unnamed": "Appel du Père Noël",
+      "forName": "Pour {{name}}",
+      "sent": "Envoyé {{date}}",
+      "opened": "Ouvert",
+      "played": "Message entendu",
+      "called": "Chatté en direct",
+      "waiting": "Pas encore ouvert",
+      "expired": "Expiré",
+      "minutesLeft": "Discussion en direct {{time}} à gauche",
+      "storedNames": "Les prénoms et messages sont supprimés à l’expiration de chaque lien. Supprimez un cadeau pour les effacer plus tôt.",
+      "deleted": "Cadeau supprimé. Son lien ne fonctionne plus.",
+      "deleteFailed": "Impossible de le supprimer. Réessayez.",
+      "delete": "Supprimer",
+      "deleteFor": "Supprimer le cadeau pour {{name}}",
+      "deleteConfirm": "Supprimer ce cadeau ? Son lien ne fonctionnera plus."
+    },
+    "blessing": {
+      "listenRecording": "Écouter l’enregistrement",
+      "audioPlay": "Lire l’enregistrement",
+      "audioPause": "Mettre l’enregistrement en pause",
+      "audioProgress": "Position de lecture",
+      "shareLink": "Partager ce lien",
+      "prompt": "Partage ce vœu de Noël avec tes proches et ajoute un petit mot.",
+      "saveVideo": "Télécharger la vidéo",
+      "uploadVideo": "Publie la vidéo téléchargée sur {{app}}.",
+      "callAgain": "Reparler au père Noël",
+      "shareTitle": "Le père Noël m’a souhaité un joyeux Noël !",
+      "shareDescription": "Surprenez un proche avec un appel vidéo personnalisé du père Noël.",
+      "shareCta": "Envoyer un appel du père Noël",
+      "message": "Que ton Noël soit rempli de rires, de câlins et d’un peu de magie du pôle Nord.",
+      "signature": "Avec tendresse, le Père Noël",
+      "exchange": "Tu as déjà parlé avec le père Noël !",
+      "greeting": "Un souvenir du petit mot que le Père Noël t’a adressé.",
+      "gift": "Le père Noël t’a laissé un vœu de Noël tout spécial.",
+      "save": "Enregistrer l’image",
+      "share": "Partager le vœu",
+      "copied": "Copié. Tu peux le coller dans un message.",
+      "saveFailed": "Impossible d’enregistrer l’image. Réessaie.",
+      "shareFailed": "Impossible de partager le vœu. Tu peux enregistrer l’image.",
+      "videoPending": "Préparation de la vidéo du Père Noël…",
+      "videoUnavailable": "La vidéo du Père Noël est indisponible pour le moment.",
+      "videoShareFailed": "Le partage a échoué. Vous pouvez télécharger la vidéo.",
+      "videoReady": "La vidéo du Père Noël est prête."
+    },
+    "receive": {
+      "loading": "Ouverture de votre appel du Père Noël…",
+      "waitingTitle": "{{from}} a préparé un appel du Père Noël pour {{name}}",
+      "waitingBody": "Préparez le {{name}} et augmentez le son. Lorsque vous appuyez sur le bouton, l'appel du Père Noël commence à sonner.",
+      "ring": "Laisse le Père Noël appeler",
+      "incoming": "Père Noël",
+      "incomingStatus": "appelle {{name}}…",
+      "incomingFrom": "Un cadeau de {{from}}",
+      "answer": "Décrocher",
+      "decline": "Pas maintenant",
+      "preparing": "Le Père Noël vient chercher…",
+      "playing": "Le Père Noël parle",
+      "replay": "Écoutez-le à nouveau",
+      "showText": "Lisez les mots du Père Noël",
+      "textOnly": "La voix du Père Noël ne peut pas être diffusée pour le moment. Voici son message :",
+      "talkLive": "Parlez avec le Père Noël en direct",
+      "talkLiveIncluded": "{{time}} de chat en direct sont inclus avec ce cadeau.",
+      "talkLiveOwn": "Les minutes live de ce cadeau sont épuisées. Le chat utilise les minutes gratuites de ce navigateur.",
+      "liveCapacity": "Le chat en direct pour les cadeaux est complet aujourd'hui. Veuillez réessayer demain ou appeler le Père Noël avec les minutes gratuites de ce navigateur.",
+      "endTitle": "Joyeux Noël, {{name}} !",
+      "endBody": "Qu’aimeriez-vous faire ensuite ?",
+      "thank": "Dites à {{from}} que {{name}} l'a compris",
+      "thankText": "{{name}} a reçu l'appel du Père Noël ! Merci, {{from}} 🎅",
+      "thankCopied": "Message copié. Collez-le dans {{from}}.",
+      "sendAnother": "Envoyez un appel du Père Noël à un autre enfant",
+      "callSanta": "Appelez le Père Noël avec vos minutes gratuites",
+      "invalidTitle": "Ce lien d'appel du Père Noël ne fonctionne pas",
+      "invalidBody": "Une partie du lien est peut-être manquante. Demandez à l'expéditeur de le partager à nouveau ou appelez vous-même le Père Noël.",
+      "expiredTitle": "Cet appel du Père Noël a expiré",
+      "expiredBody": "Demandez à l'expéditeur un nouveau lien ou appelez vous-même le Père Noël.",
+      "removedTitle": "Cet appel du Père Noël a été supprimé",
+      "removedBody": "La personne qui l’a envoyé a supprimé ce lien. Demandez-lui un nouveau lien ou appelez vous-même le Père Noël.",
+      "limitedBody": "Trop de liens ont été ouverts depuis ce réseau. Patientez une minute, puis rouvrez-le."
+    },
+    "script": {
+      "hello": "Ho ho ho ! Bonjour, {{name}} ! C’est le Père Noël qui appelle du pôle Nord.",
+      "from": "{{from}} m’a demandé de t’appeler pour te faire une petite surprise.",
+      "senderWithRelation": "{{relation}} {{name}}",
+      "senderName": "{{name}}",
+      "occasion": {
+        "christmas": "Noël approche et les lutins s'affairent dans l'atelier.",
+        "birthday": "Et j'ai entendu dire que c'était ton anniversaire ! Joyeux anniversaire à tous au pôle Nord.",
+        "hello": "Je voulais juste vous envoyer un bonjour chaleureux du pôle Nord enneigé."
+      },
+      "topic": {
+        "wish": "{{from}} me dit que vous avez un souhait spécial pour Noël. J’adore entendre les souhaits des enfants !",
+        "wishDetail": "{{from}} me dit que vous souhaitez {{detail}}. Quel merveilleux souhait de rêver !",
+        "proud": "{{from}} est très fier de vous cette année, et moi aussi.",
+        "proudDetail": "{{from}} est si fier de vous pour {{detail}}. Cela a fait applaudir les elfes !",
+        "cheer": "{{from}} veut que vous sachiez à quel point vous êtes aimé.",
+        "cheerDetail": "{{from}} m'a demandé de vous dire ceci : {{detail}}"
+      },
+      "goodbye": {
+        "christmas": "Continuez à être merveilleux, {{name}}. Joyeux noël!",
+        "birthday": "Passez un anniversaire magique, {{name}}. Ho ho ho !",
+        "hello": "Continuez à briller, {{name}}. Ho ho ho !"
+      }
+    },
+    "account": {
+      "title": "Compte de l'expéditeur du cadeau",
+      "body": "Connectez-vous pour appeler le Père Noël ou répondre à son appel. Nous gardons votre e-mail et, pour chaque cadeau, ce que vous avez saisi (le prénom de l’enfant, votre nom et votre lien de parenté, le thème, le court message, l’occasion et la langue) ainsi que son statut (ouvert, message écouté, discussion en direct). Ces informations sont supprimées à l’expiration du lien, 30 jours après sa création, ou dès que vous supprimez le cadeau. Supprimer votre compte les supprime toutes. Les e-mails de connexion sont envoyés via Resend.",
+      "notSignedIn": "Connectez-vous pour appeler le Père Noël ou répondre à son appel.",
+      "signedInAs": "Connecté sous le nom {{email}}",
+      "signOut": "Se déconnecter",
+      "delete": "Supprimer le compte",
+      "deleteConfirm": "Supprimer votre compte, vos cadeaux et leurs liens ?",
+      "deleted": "Votre compte a été supprimé.",
+      "deleteFailed": "Nous n'avons pas pu supprimer votre compte. Veuillez réessayer."
+    },
+    "errors": {
+      "invalid": "Quelque chose dans ce cadeau ne va pas. Veuillez le vérifier et réessayer.",
+      "required": "Veuillez remplir ceci.",
+      "length": "Veuillez conserver cela aux caractères {{max}}.",
+      "characters": "Veuillez utiliser uniquement des lettres, comme un prénom.",
+      "link": "Les liens ne sont pas autorisés ici.",
+      "contact": "Veuillez laisser de côté les numéros de téléphone, les e-mails et les noms d'utilisateur.",
+      "blocked": "Le Père Noël ne peut pas dire ça. S'il vous plaît, écrivez quelque chose de gentil.",
+      "tooMany": "Trop de demandes en ce moment. Veuillez réessayer plus tard.",
+      "accountLimit": "Envoyer ma publication",
+      "accountSeason": "Vous avez envoyé tous vos appels au Père Noël pour cette saison.",
+      "accountDay": "Vous avez envoyé les appels du Père Noël d'aujourd'hui. Vous pouvez en envoyer plus demain.",
+      "signIn": "Veuillez vous connecter pour envoyer un appel au Père Noël.",
+      "voiceUnavailable": "La voix du Père Noël n’est pas disponible pour le moment.",
+      "expired": "Ce lien d'appel du Père Noël a expiré.",
+      "removed": "Cet appel du Père Noël n'est plus disponible.",
+      "liveCapacity": "Le chat en direct pour les cadeaux est complet aujourd'hui.",
+      "liveBusy": "Quelqu'un parle déjà de ce cadeau avec le Père Noël. Veuillez réessayer dans quelques minutes.",
+      "email": "S'il vous plaît, mettez une adresse email valide."
+    },
+    "welcomeEmail": {
+      "subject": "Bienvenue sur Call Santa Claus",
+      "title": "Un petit mot du Père Noël pour votre famille",
+      "body": "Votre premier lien cadeau est gratuit. Indiquez le prénom de l’enfant et un détail que le Père Noël pourra évoquer. Envoyez ensuite le lien à son parent pour qu’ils le découvrent ensemble au bon moment."
+    },
+    "email": {
+      "subject": "Lien de connexion à Your Call Santa Claus",
+      "heading": "Lien de connexion à Your Call Santa Claus",
+      "body": "Appuyez sur le bouton pour vous connecter. Le lien fonctionne une fois et expire dans les minutes {{minutes}}.",
+      "button": "Connectez-vous",
+      "ignore": "Si vous ne l’avez pas demandé, vous pouvez ignorer cet e-mail."
+    }
+  }
+}
