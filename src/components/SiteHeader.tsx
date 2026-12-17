@@ -124,8 +124,8 @@ function SiteMenu({ user, onHome }: { user: SenderOptions["user"]; onHome: boole
     finally { setSigningOut(false); }
   }
   function returnToMenu() {
+    languageTrigger.current?.focus();
     setLanguagesOpen(false);
-    requestAnimationFrame(() => languageTrigger.current?.focus());
   }
   return <DropdownMenu.Root modal={false}>
     <DropdownMenu.Trigger className="site-menu-trigger" aria-label={[t("common.mainNavigation"), name].filter(Boolean).join(", ")}>
@@ -163,6 +163,11 @@ function SiteMenu({ user, onHome }: { user: SenderOptions["user"]; onHome: boole
           <DropdownMenu.Portal>
             <DropdownMenu.SubContent className="language-menu site-language-submenu" collisionPadding={12}
               sideOffset={languageTrigger.current && window.innerWidth < 600 ? -languageTrigger.current.offsetWidth : 4}
+              onKeyDown={event => {
+                if (event.key !== "Escape" || event.defaultPrevented) return;
+                event.preventDefault();
+                returnToMenu();
+              }}
               onEscapeKeyDown={event => { event.preventDefault(); returnToMenu(); }}>
               <DropdownMenu.Item className="site-menu-link site-menu-back" onSelect={event => { event.preventDefault(); returnToMenu(); }}>
                 <ChevronLeft size={16} aria-hidden="true" /> {t("common.mainNavigation")}
