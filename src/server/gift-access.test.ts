@@ -8,9 +8,9 @@ const { env } = vi.hoisted(() => ({ env: {} }));
 vi.mock("cloudflare:workers", () => ({ env, DurableObject: class {} }));
 import { api } from "./api";
 
-function post(path: string, body: unknown) {
+function post(path: string, body: unknown, cookie = "") {
   return api(new Request("https://preview.test/api" + path, {
-    method: "POST", headers: { Origin: "https://preview.test" }, body: JSON.stringify(body),
+    method: "POST", headers: { Origin: "https://preview.test", Cookie: cookie }, body: JSON.stringify(body),
   }));
 }
 
@@ -31,6 +31,8 @@ async function setup() {
   });
   const bindings = {
     SESSION_SECRET: "test-only-secret-for-this-request",
+    GOOGLE_CLIENT_ID: "",
+    GOOGLE_CLIENT_SECRET: "",
     DB,
     SANTA_VOICE_ID: "test-voice", SPATIUS_AVATAR_ID: "test-avatar", SPATIUS_APP_ID: "test-app",
     SPATIUS_API_KEY: "test-key",
@@ -54,11 +56,39 @@ it.each([
   ["/gift/greeting", { token: "gift" }, 400, "gift.errors.invalid"],
 ] as const)("checks access for %s before contacting TTS or reserving quota", async (path, body, status, errorKey) => {
   const { fetch, audio } = await setup();
+  Object.assign(env, { GOOGLE_CLIENT_ID: "test-client", GOOGLE_CLIENT_SECRET: "test-secret" });
   const response = await post(path, body);
   expect(response.status).toBe(status);
   expect(await response.json()).toMatchObject({ errorKey });
   expect(fetch).not.toHaveBeenCalled();
   expect(audio).not.toHaveBeenCalled();
+});
+
+it("uses the sender's signed browser cookie to create, list and delete a gift without login providers", async () => {
+  const { gift } = await setup();
+  const get = (path: string, cookie = "") => api(new Request("https://preview.test/api" + path, { headers: { Cookie: cookie } }));
+  const options = await get("/gift/options");
+  const setCookie = options.headers.get("Set-Cookie")!;
+  expect(setCookie).toContain("HttpOnly");
+  expect(setCookie).toContain("Secure");
+  const cookie = setCookie.split(";")[0];
+  expect(await options.json()).toMatchObject({ google: false, email: false, user: null });
+
+  const draft = { ...gift, requestId: crypto.randomUUID() };
+  const created = await post("/gift/create", draft, cookie);
+  expect(created.status).toBe(200);
+  const { id } = await created.json() as { id: string };
+  expect(await (await post("/gift/create", draft, cookie)).json()).toMatchObject({ id });
+  expect((await post("/gift/create", { ...gift, requestId: crypto.randomUUID() }, cookie)).status).toBe(429);
+  expect(await (await get("/gift/mine", cookie)).json()).toMatchObject({
+    gifts: [expect.objectContaining({ id })], limits: { remaining: 0 },
+  });
+
+  const otherCookie = (await get("/gift/options")).headers.get("Set-Cookie")!.split(";")[0];
+  expect(await (await get("/gift/mine", otherCookie)).json()).toMatchObject({ gifts: [] });
+  expect((await post("/gift/delete", { id }, otherCookie)).status).toBe(404);
+  expect((await post("/gift/delete", { id }, cookie)).status).toBe(200);
+  expect(await (await get("/gift/mine", cookie)).json()).toMatchObject({ gifts: [] });
 });
 
 it("allows a guest to start a call with the link's reserved minutes and greeting", async () => {

@@ -110,10 +110,10 @@ export async function greetingSynthesizer(env: ElevenLabsAccounts, language: str
 
 export type CreatedGift = { token: string; id: string; shortId: string; expires: number; voice: boolean; live: boolean; via: "direct" | "recipient" };
 /**
- * A signed-in sender creates a gift. The content is stored behind a random short id until the
+ * A sender creates a gift. The content is stored behind a random short id until the
  * link expires or the sender deletes it; the row also keeps limits, status and the script's keyed hash.
  */
-export async function createGift(env: GiftEnv, userId: string, body: unknown, options: { now?: number; shortId?: () => string; qa?: boolean; sourceToken?: string } = {}): Promise<Failure | CreatedGift> {
+export async function createGift(env: GiftEnv, userId: string, body: unknown, options: { now?: number; shortId?: () => string; qa?: boolean; sourceToken?: string; guest?: boolean } = {}): Promise<Failure | CreatedGift> {
   const { gift, errorKey } = parseGift(body);
   if (!gift) return { status: 400, errorKey: errorKey! };
   const now = options.now ?? Date.now();
@@ -123,6 +123,11 @@ export async function createGift(env: GiftEnv, userId: string, body: unknown, op
   const contentHash = toBase64Url(await hmac(env.SESSION_SECRET, encodeGift(gift)));
   const requestId = (body as { requestId?: string }).requestId;
   if (requestId !== undefined && (typeof requestId !== "string" || !/^[0-9a-f-]{36}$/i.test(requestId))) return { status: 400, errorKey: "gift.errors.invalid" };
+  // The existing gift foreign key also scopes ownership and allowance for browser guests.
+  if (options.guest) {
+    await env.DB.prepare("INSERT INTO user (id, name, email) VALUES (?, '', ?) ON CONFLICT(id) DO NOTHING")
+      .bind(userId, `${userId.replace(":", "-")}@example.invalid`).run();
+  }
   const content = storedContent(gift);
   const input = body as { qa?: unknown };
   const source = await verifyGiftToken(env.SESSION_SECRET, options.sourceToken, now);

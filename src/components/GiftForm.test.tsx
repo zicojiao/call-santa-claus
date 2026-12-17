@@ -40,6 +40,19 @@ beforeEach(() => { localStorage.clear(); history.replaceState(null, "", "/"); au
 afterEach(cleanup);
 
 describe("gift form", () => {
+  it("creates a gift and shows gift history when sign-in providers are unavailable", async () => {
+    auth.options = { google: false, email: false, user: null };
+    renderForm();
+    const user = userEvent.setup();
+    expect(await screen.findByText("Gifts you send will appear here.")).toBeTruthy();
+    await user.type(screen.getByLabelText("Child’s first name"), "Ava");
+    await user.type(screen.getByLabelText("Sender’s name or nickname"), "May");
+    await user.click(screen.getByRole("button", { name: /Create/ }));
+    expect(await screen.findByText("Your gift link is ready")).toBeTruthy();
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(api.created).toHaveLength(1);
+  });
+
   it("用完额度后显示审核入口，提额后返回页面即可创建", async () => {
     api.remaining = 0;
     auth.options.user = { name: "QA", email: "qa@example.test" };

@@ -58,7 +58,7 @@ export async function api(request: Request) {
   return new Response(response.body, { status: response.status, headers });
 }
 async function handleApi(request: Request) {
-  const env = bindings as unknown as Secrets & { QA_EGRESS_IPS?: string; DB: D1Database; GIFT_AUDIO: DurableObjectNamespace; BETTER_AUTH_SECRET?: string; GOOGLE_CLIENT_ID?: string; GOOGLE_CLIENT_SECRET?: string; RESEND_API_KEY?: string; GIFT_GREETING_VOICE?: string; ADMIN_EMAILS?: string };
+  const env = bindings as unknown as Secrets & { QA_EGRESS_IPS?: string; DB: D1Database; GIFT_AUDIO: DurableObjectNamespace; BETTER_AUTH_SECRET?: string; GOOGLE_CLIENT_ID?: string; GOOGLE_CLIENT_SECRET?: string; RESEND_API_KEY?: string; EMAIL_FROM?: string; GIFT_GREETING_VOICE?: string; ADMIN_EMAILS?: string };
   const url = new URL(request.url),
     path = url.pathname.replace("/api", "");
   if (request.method === "POST" && request.headers.get("origin") !== url.origin)
@@ -70,10 +70,13 @@ async function handleApi(request: Request) {
       { status: 403 },
     );
   const failure = (status: number, errorKey: string) => Response.json({ error: defaultT(errorKey), errorKey }, { status });
+  const providers = authOptions(env);
+  const guestMode = !providers.google && !providers.email;
+  const currentAccount = () => guestMode ? null : sessionUser(env, request);
   try {
     if (path === "/metrics" || path === "/admin/metrics") return failure(404, "errors.notFound");
     if (path === "/gift/review" && request.method === "POST") {
-      const user = await sessionUser(env, request);
+      const user = await currentAccount();
       return user ? submitGiftReview(request, env, user) : Response.json({ errorKey: "gift.errors.signIn" }, { status: 401 });
     }
     if (request.method === "GET" && /^\/gift\/review-image\/[0-9a-f-]{36}$/.test(path)) return reviewScreenshot(env.DB, path.split("/").pop()!);
@@ -137,8 +140,10 @@ async function handleApi(request: Request) {
       return await getAuth(env, url.origin).handler(request);
     }
     if (path === "/gift/options" && request.method === "GET") {
-      const user = await sessionUser(env, request);
-      return Response.json({ ...authOptions(env), user: user ? { name: user.name, email: user.email, image: user.image } : null });
+      const user = await currentAccount();
+      const cookie = guestMode ? (await identity(request, env)).cookie : null;
+      return Response.json({ ...providers, user: user ? { name: user.name, email: user.email, image: user.image } : null },
+        { headers: cookie ? { "Set-Cookie": cookie } : undefined });
     }
     const who = await identity(request, env),
       stub = env.FAMILIES.get(env.FAMILIES.idFromName(who.id));
@@ -156,10 +161,11 @@ async function handleApi(request: Request) {
       return { name: `limit-${key}`, stub: env.FAMILIES.get(env.FAMILIES.idFromName(`limit-${key}`)) };
     };
     if (path.startsWith("/gift/")) {
+      const senderId = async () => guestMode ? `guest:${who.id}` : (await currentAccount())?.id;
 
       if (path === "/gift/create" && request.method === "POST") {
-        const user = await sessionUser(env, request);
-        if (!user) response = failure(401, "gift.errors.signIn");
+        const owner = await senderId();
+        if (!owner) response = failure(401, "gift.errors.signIn");
         else {
           const body = await readSmallJson(request);
           const network = await networkLimiter();
@@ -170,19 +176,19 @@ async function handleApi(request: Request) {
             response = failure(429, "gift.errors.tooMany");
           } else {
             const sourceToken = requestOptsOut(request) ? undefined : /(?:^|;\s*)santa_gift_ref=([^;]+)/.exec(request.headers.get("cookie") ?? "")?.[1];
-            const result = await createGift(env, user.id, body, { qa, sourceToken });
+            const result = await createGift(env, owner, body, { qa, sourceToken, guest: guestMode });
             response = "errorKey" in result ? failure(result.status, result.errorKey) : Response.json(result);
             if (sourceToken && response.ok) response.headers.append("Set-Cookie", `santa_gift_ref=; ${referralCookie}; Max-Age=0`);
           }
         }
       } else if (path === "/gift/mine" && request.method === "GET") {
-        const user = await sessionUser(env, request);
-        response = user ? Response.json({ gifts: await senderGifts(env, user.id), limits: await senderAllowance(env.DB, user.id) }) : failure(401, "gift.errors.signIn");
+        const owner = await senderId();
+        response = owner ? Response.json({ gifts: await senderGifts(env, owner), limits: await senderAllowance(env.DB, owner) }) : failure(401, "gift.errors.signIn");
       } else if (path === "/gift/delete" && request.method === "POST") {
         // The sender erases a gift's names and message now; its link stops working.
-        const user = await sessionUser(env, request);
+        const owner = await senderId();
         const body = await readSmallJson(request) as { id?: unknown } | null;
-        response = !user ? failure(401, "gift.errors.signIn") : await deleteGift(env, user.id, body?.id) ? Response.json({ ok: true }) : failure(404, "gift.errors.removed");
+        response = !owner ? failure(401, "gift.errors.signIn") : await deleteGift(env, owner, body?.id) ? Response.json({ ok: true }) : failure(404, "gift.errors.removed");
       } else if (path === "/gift/greeting" && request.method === "POST") {
         const result = await greetingAudio(env, await readSmallJson(request));
         response = "errorKey" in result ? failure(result.status, result.errorKey) : new Response(result.audio, { headers: { "Content-Type": "audio/mpeg" } });
@@ -210,7 +216,7 @@ async function handleApi(request: Request) {
       const raw = await readSmallJson(request, 16_384) as Record<string, unknown> | null;
       if (!raw || typeof raw !== "object" || Array.isArray(raw)) return failure(400, "gift.errors.invalid");
       const { giftToken, callSource, ...input } = raw;
-      const caller = await sessionUser(env, request);
+      const caller = await currentAccount();
       if (!caller && giftToken === undefined && input.gift === undefined) return failure(401, "calls.signInRequired");
       if (input.character !== "santa" || input.mode !== "video") return failure(400, "errors.videoUnavailable");
       // Only the server writes the spoken greeting, from the validated gift.

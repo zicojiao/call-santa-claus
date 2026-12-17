@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 const { env, internal } = vi.hoisted(() => {
   const internal = vi.fn(async (_request: Request) => Response.json({}));
   const families = { idFromName: (name: string) => name, get: () => ({ fetch: internal }) };
-  return { env: { SANTA_VOICE_ID: 'test-voice', SPATIUS_AVATAR_ID: 'test-avatar', SPATIUS_APP_ID: 'test', SPATIUS_API_KEY: 'test', QA_EGRESS_IPS: '192.0.2.5, 192.0.2.10', FAMILIES: families, SESSION_SECRET: 'test-only' }, internal };
+  return { env: { SANTA_VOICE_ID: 'test-voice', SPATIUS_AVATAR_ID: 'test-avatar', SPATIUS_APP_ID: 'test', SPATIUS_API_KEY: 'test', QA_EGRESS_IPS: '192.0.2.5, 192.0.2.10', FAMILIES: families, SESSION_SECRET: 'test-only', GOOGLE_CLIENT_ID: 'test-client', GOOGLE_CLIENT_SECRET: 'test-secret' }, internal };
 });
 vi.mock('cloudflare:workers', () => ({ env, DurableObject: class {} }));
 vi.mock('./auth', async importOriginal => ({

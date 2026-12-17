@@ -2,9 +2,9 @@
 
 [English](configuration.md) · **简体中文**
 
-本地从 [配置模板](../.env.example) 复制到 .dev.vars。正式环境用 Cloudflare Worker secrets。SESSION_SECRET 与 BETTER_AUTH_SECRET 使用不同随机值，轮换前保留备份。
+本地从 [配置模板](../.env.example) 复制到 .dev.vars。正式环境用 Cloudflare Worker secrets。SESSION_SECRET 使用随机值。启用登录时单独设置 BETTER_AUTH_SECRET，轮换前保留备份。
 
-配置自己的 Agora 项目、ElevenLabs Key 和 Voice ID，以及 Spatius App ID、Avatar ID 和 API Key。发送方登录至少启用一项：Google OAuth 或 Resend 邮件链接。使用 Resend 时设置已验证的 EMAIL_FROM。使用 Google 时授权正式域名的 /api/auth/callback/google 回调。
+配置自己的 Agora 项目、ElevenLabs Key 和 Voice ID，以及 Spatius App ID、Avatar ID 和 API Key。Google OAuth 和 Resend 邮件链接均为可选。启用任一方式后，发送方需要登录。两种方式都留空时，礼物由原浏览器创建和管理。使用 Resend 时设置已验证的 EMAIL_FROM。使用 Google 时授权正式域名的 /api/auth/callback/google 回调。
 
 ## 首次部署
 

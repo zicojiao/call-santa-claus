@@ -4,7 +4,7 @@
 
 [![Agora Conversational AI](https://img.shields.io/badge/Agora-Conversational%20AI-00B4E5)](https://docs.agora.io/en/ai/build/managed-mode?utm_source=santa-readme)
 
-Send a personalized Santa video call. The sender signs in and creates a gift link. The recipient can answer without an account and revisit the blessing afterward. Agora Conversational AI handles the conversation, ElevenLabs provides the voice, and Spatius renders Santa.
+Send a personalized Santa video call. Create a gift link directly when sign-in providers are unset. The recipient can answer without an account and revisit the blessing afterward. Agora Conversational AI handles the conversation, ElevenLabs provides the voice, and Spatius renders Santa.
 
 [Try the hosted app](https://callsanta.agora.io/) · [Explore Agora Recipes](https://recipes.agora.io/recipes/call-santa-claus?utm_source=santa-readme) · [Call lifecycle guide](docs/ai/RECIPE.md)
 
@@ -15,7 +15,7 @@ Send a personalized Santa video call. The sender signs in and creates a gift lin
 - In [Agora Console](https://console.agora.io/), create a Conversational AI project and copy its App ID and primary App Certificate. This sample uses Agora-managed speech recognition and language models.
 - Get an [ElevenLabs text-to-speech key](https://elevenlabs.io/app/developers/api-keys) and the ID of a voice available to your account.
 - In [Spatius Studio](https://docs.spatius.ai/agora-convoai/convo-ai-agent), copy the avatar ID from Avatar Library and the App ID and API key from your application.
-- For sender sign-in, configure Google OAuth, Resend email magic links, or both. Add `http://127.0.0.1:5178/api/auth/callback/google` to the Google OAuth client's authorized redirect URIs. For Resend, set `EMAIL_FROM` to an address on a domain verified in your account.
+- Google OAuth and Resend email links are optional. Configuring either enables sender sign-in. Add `http://127.0.0.1:5178/api/auth/callback/google` to the Google OAuth client's authorized redirect URIs. For Resend, set `EMAIL_FROM` to an address on a domain verified in your account.
 
 ## 2. Run a video call locally
 
@@ -27,14 +27,13 @@ cd call-santa-claus
 npm ci
 cp .env.example .dev.vars
 openssl rand -hex 32
-openssl rand -hex 32
 npm run db:local
 npm run dev
 ```
 
-Fill the values in `.dev.vars` before starting the server. Use distinct random values for `SESSION_SECRET` and `BETTER_AUTH_SECRET`. Local Wrangler creates the D1, R2 and Durable Object state.
+Fill the values in `.dev.vars` before starting the server. Use the random value for `SESSION_SECRET`. If you enable sign-in, generate a separate `BETTER_AUTH_SECRET`. Local Wrangler creates the D1, R2 and Durable Object state.
 
-Open [the local app](http://127.0.0.1:5178/), complete the gift form and sign in. Create a gift and open its link in a second browser context to try the recipient flow. Allow microphone access to answer. Hang up to see the blessing card.
+Open [the local app](http://127.0.0.1:5178/), complete the gift form, create a gift, and open its link in a second browser context to try the recipient flow. Allow microphone access to answer. Hang up to see the blessing card. With providers unset, the sender's gift history and allowance belong to the original browser via a signed cookie.
 
 ## Deploy
 

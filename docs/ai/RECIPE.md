@@ -2,11 +2,11 @@
 
 **English** · [简体中文](RECIPE.zh-CN.md)
 
-Follow the [account setup and local run guide](../../README.md) to start the app. A signed-in sender submits the gift form, then opens the returned link in a separate browser context to test the recipient flow.
+Follow the [account setup and local run guide](../../README.md) to start the app. A sender submits the gift form, then opens the returned link in a separate browser context to test the recipient flow.
 
 ## Gift creation and answering
 
-[GiftForm](../../src/components/GiftForm.tsx) sends the gift to [the Worker](../../src/server/api.ts). [Better Auth](../../src/server/auth.ts) authenticates senders. D1 stores gift data, expiry, quota and call status. [Gift links](../../src/server/gift-links.ts) resolve the short code without requiring the recipient to sign in.
+[GiftForm](../../src/components/GiftForm.tsx) sends the gift to [the Worker](../../src/server/api.ts). A signed browser cookie identifies senders in the default setup. [Better Auth](../../src/server/auth.ts) handles accounts when a sign-in provider is configured. D1 stores gift data, expiry, quota and call status. [Gift links](../../src/server/gift-links.ts) resolve the short code without requiring the recipient to sign in.
 
 The recipient presses Answer to start microphone capture and request a call. The server verifies the gift, reserves its available time, and asks [Family](../../src/server/family.ts) to start the session. [Agora integration](../../src/server/agora.ts) creates the Conversational AI agent and issues a scoped RTC/RTM token. Spatius publishes motion data and synthesized speech. [AvatarKit](../../src/lib/spatius-video.ts) renders the avatar in the browser.
 

@@ -4,11 +4,12 @@
 
 ## Runtime configuration
 
-Copy [the environment template](../.env.example) to .dev.vars for development. Use Cloudflare Worker secrets in production.
+Copy [the environment template](../.env.example) to .dev.vars for development. Use Cloudflare Worker secrets in production. Leave both sign-in providers unset to let senders create and manage gifts from their original browser. Configuring either provider requires sender sign-in.
 
 | Configuration | Purpose |
 | --- | --- |
-| SESSION_SECRET, BETTER_AUTH_SECRET | Separate random secrets for signed gift links, browser identity and account sessions. Back them up before rotating because existing tokens depend on them. |
+| SESSION_SECRET | Random secret for signed gift links and browser identity. |
+| BETTER_AUTH_SECRET | Separate random secret for account sessions when sign-in is enabled. |
 | AGORA_APP_ID, AGORA_APP_CERTIFICATE | Agora Conversational AI project credentials. |
 | ELEVENLABS_API_KEY, SANTA_VOICE_ID | Speech synthesis key and accessible voice. Additional keys can use ELEVENLABS_API_KEY_<LABEL> and ELEVENLABS_ACTIVE_ACCOUNTS. |
 | SPATIUS_APP_ID, SPATIUS_AVATAR_ID, SPATIUS_API_KEY, SANTA_VIDEO_ENABLED | Select an avatar and enable video. |

@@ -133,7 +133,7 @@ export function GiftForm() {
       if (!resuming) {
         // Back from Google without the back/forward cache: the page reloads, so restore the
         // form from the sign-in draft and offer sign-in again.
-        const back = nav?.type === "back_forward" && !next.user && !listingSignIn.current ? peekDraft<SavedDraft>() : null;
+        const back = nav?.type === "back_forward" && (next.google || next.email) && !next.user && !listingSignIn.current ? peekDraft<SavedDraft>() : null;
         if (back) {
           restore(back);
           trackEvent("signin_return_without_login", { method: back.signIn ?? "google", placement: "gift_form" });
@@ -151,7 +151,7 @@ export function GiftForm() {
       if (next.user) {
         if (saved.signIn) trackEvent("signin_success", { method: saved.signIn, placement: "gift_form" });
         void create(await savedGift(saved), next);
-      } else {
+      } else if (next.google || next.email) {
         // Back without an account: keep the form and offer sign-in again.
         trackEvent("signin_return_without_login", { method: saved.signIn ?? "google", placement: "gift_form" });
         if (failed) setSignInNotice(t("gift.form.googleCancelled"));
@@ -196,7 +196,9 @@ export function GiftForm() {
     const found = giftProblems(next);
     setProblems(found);
     if (found.length) { document.getElementById(`${formId}-${found[0].field}`)?.focus(); return; }
-    if (!sender?.user) { setSignInNotice(""); setAskSignIn(true); trackEvent("gift_signin_prompt", { placement: "gift_form" }); return; }
+    if (!sender) return;
+    const requiresSignIn = sender.google || sender.email;
+    if (requiresSignIn && !sender.user) { setSignInNotice(""); setAskSignIn(true); trackEvent("gift_signin_prompt", { placement: "gift_form" }); return; }
     setBusy(true); setErrorKey("");
     try {
       requestId.current ||= crypto.randomUUID();
@@ -209,7 +211,7 @@ export function GiftForm() {
       trackEvent("gift_created", { gift: created.id, placement: "gift_form", lang: next.lang, occasion: next.occasion, topic: next.topic, via: created.via ?? "direct" });
       requestAnimationFrame(() => document.getElementById(`${formId}-ready`)?.focus());
     } catch (e) {
-      if (e instanceof RequestError && e.status === 401) { setOptions(o => o && { ...o, user: null }); setAskSignIn(true); }
+      if (e instanceof RequestError && e.status === 401 && requiresSignIn) { setOptions(o => o && { ...o, user: null }); setAskSignIn(true); }
       else if (e instanceof RequestError && e.status === 429) {
         if (e.errorKey === "gift.errors.accountLimit") setRemaining(0);
         trackEvent("gift_quota_blocked", { placement: "gift_form", scope: e.errorKey === "gift.errors.accountLimit" ? "account" : "network" });
@@ -255,7 +257,10 @@ export function GiftForm() {
   const draftChanged = busy || lang !== current || !!relationChoice ||
     Object.keys(emptyDraft).some(key => draft[key as keyof Draft] !== emptyDraft[key as keyof Draft]);
 
-  const needsReview = !!options?.user && remaining === 0;
+  const guestMode = !!options && !options.google && !options.email;
+  const canManageGifts = guestMode || !!options?.user;
+  const exhausted = canManageGifts && remaining === 0;
+  const needsReview = exhausted && !guestMode;
 
   return <section ref={sectionRef} className="gift-section" data-pwa-hold={!!ready || undefined} id="send-a-call" aria-labelledby={`${formId}-title`}>
     <header className="gift-section-head">
@@ -264,7 +269,7 @@ export function GiftForm() {
       <p>{t("gift.form.intro")}</p>
       {!ready && remaining !== 0 && <p>{t("gift.form.freeAllowance")}</p>}
     </header>
-    {!ready && !needsReview && <div className="gift-compose">
+    {!ready && !exhausted && <div className="gift-compose">
       <form className="gift-form panel" data-pwa-draft={draftChanged || undefined} onSubmit={(e: FormEvent) => { e.preventDefault(); if (!busy) void buildGift().then(next => create(next)); }} noValidate>
         <fieldset className="gift-step">
           <legend><span className="gift-step-num" aria-hidden="true">1</span>{t("gift.form.stepFor")}</legend>
@@ -329,14 +334,14 @@ export function GiftForm() {
         {errorKey && <p className="ui-notice" role="alert">
           {t(errorKey)}
         </p>}
-        {options && !options.user && <p className="gift-submit-note">{t("gift.form.submitNote")}</p>}
+        {options && !canManageGifts && <p className="gift-submit-note">{t("gift.form.submitNote")}</p>}
         <div className="gift-submit-bar">
           <button ref={submitRef} className="button primary gift-submit" type="submit" disabled={busy || !options} aria-busy={busy}>
             <Sparkles size={17} aria-hidden="true" /> {t(busy ? "gift.form.creating" : "gift.form.create")}
           </button>
         </div>
       </form>
-      <GiftSignIn open={askSignIn && !options?.user} onOpenChange={open => {
+      <GiftSignIn open={askSignIn && !canManageGifts && !!options} onOpenChange={open => {
         // Closed without signing in (Not now, ×, Esc or the backdrop).
         if (!open && askSignIn && !options?.user) trackEvent("signin_return_without_login", { placement: "gift_form" });
         setAskSignIn(open);
@@ -344,7 +349,7 @@ export function GiftForm() {
         notice={signInNotice} prepare={prepareSignIn} returnFocusRef={submitRef} />
       <aside className="gift-preview-card gift-preview-aside" aria-label={t("gift.form.previewTitle")}>{preview}</aside>
     </div>}
-    {ready && <SharePanel exhausted={needsReview} ready={ready} giftT={ready.shareT} panelId={`${formId}-ready`}
+    {ready && <SharePanel exhausted={exhausted} ready={ready} giftT={ready.shareT} panelId={`${formId}-ready`}
       onAnother={() => {
         setReady(null);
         requestId.current = "";
@@ -362,11 +367,11 @@ export function GiftForm() {
           setSessionAttempt(attempt => attempt + 1);
         }}>{t("offline.retry")}</button>
       </div>}
-      {options && (options.user
+      {options && (canManageGifts
         ? <MyGifts refresh={refreshMine} onRemaining={setRemaining} />
         : <button ref={listSignInRef} type="button" className="button secondary small" onClick={() => { listingSignIn.current = true; setMineSignIn(true); }}>{t("gift.email.button")}</button>)}
     </section>
-    {mineSignIn && !options?.user && <GiftSignIn open onOpenChange={setMineSignIn} google={!!options?.google} email={!!options?.email}
+    {mineSignIn && !canManageGifts && <GiftSignIn open onOpenChange={setMineSignIn} google={!!options?.google} email={!!options?.email}
       forGiftList returnFocusRef={listSignInRef} prepare={() => saveDraft(saved(), undefined, GIFT_HISTORY_DRAFT)
         ? returnPath(location.pathname, location.search, "#my-gifts", "history") : null} />}
   </section>;
